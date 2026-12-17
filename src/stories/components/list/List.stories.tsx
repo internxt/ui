@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { List, ListProps } from '@/components/list';
 import { useState } from 'react';
+import { fn } from 'storybook/test';
 import { MenuItemType } from '@/components/menu';
 
 type DriveItemData = {
@@ -46,7 +47,11 @@ const ListWrapper = (props: ListWrapperProps) => {
   };
 
   const handleSelectedItems = (changes: { props: DriveItemData; value: boolean }[]) => {
-    setSelectedItems(changes.filter((item) => item.value).map((item) => item.props));
+    setSelectedItems((previous) => {
+      const byId = new Map(previous.map((item) => [item.id, item]));
+      changes.forEach(({ props, value }) => (value ? byId.set(props.id, props) : byId.delete(props.id)));
+      return Array.from(byId.values());
+    });
   };
 
   return (
@@ -54,6 +59,7 @@ const ListWrapper = (props: ListWrapperProps) => {
       <List
         {...args}
         selectedItems={selectedItems}
+        onClick={(item) => setSelectedItems([item])}
         onSelectedItemsChanged={handleSelectedItems}
         items={sortedItems}
         orderBy={orderBy}
@@ -63,6 +69,53 @@ const ListWrapper = (props: ListWrapperProps) => {
     </div>
   );
 };
+
+const header: ListWrapperProps['header'] = [
+  {
+    label: 'Name',
+    width: 'flex grow min-w-driveNameHeader',
+    name: 'name',
+    orderable: true,
+    defaultDirection: 'ASC',
+  },
+  {
+    label: 'Power',
+    width: 'flex grow min-w-driveNameHeader',
+    name: 'power',
+    orderable: true,
+    defaultDirection: 'ASC',
+  },
+  {
+    label: 'Type',
+    width: 'flex grow w-size',
+    name: 'type',
+    orderable: true,
+    defaultDirection: 'ASC',
+  },
+];
+
+const itemComposition: ListWrapperProps['itemComposition'] = [
+  (props: any) => (
+    <div
+      style={{
+        textAlign: 'left',
+        fontWeight: 'bold',
+      }}
+    >
+      {props.name}
+    </div>
+  ),
+  (props: any) => (
+    <div
+      style={{
+        color: 'darkblue',
+      }}
+    >
+      {props.power}
+    </div>
+  ),
+  (props: any) => <div style={{}}>{props.type}</div>,
+];
 
 const meta: Meta<typeof List<DriveItemData, 'name' | 'power' | 'type'>> = {
   title: 'Data Display/List',
@@ -78,29 +131,7 @@ type Story = StoryObj<typeof meta>;
 
 export const ListLayout: Story = {
   args: {
-    header: [
-      {
-        label: 'Name',
-        width: 'flex grow min-w-driveNameHeader',
-        name: 'name',
-        orderable: true,
-        defaultDirection: 'ASC',
-      },
-      {
-        label: 'Power',
-        width: 'flex grow min-w-driveNameHeader',
-        name: 'power',
-        orderable: true,
-        defaultDirection: 'ASC',
-      },
-      {
-        label: 'Type',
-        width: 'flex grow w-size',
-        name: 'type',
-        orderable: true,
-        defaultDirection: 'ASC',
-      },
-    ],
+    header,
     disableKeyboardShortcuts: true,
     items: [
       { id: 1, name: 'Son Goku', power: 1500000, type: 'Saiyan' },
@@ -118,28 +149,24 @@ export const ListLayout: Story = {
       { id: 15, name: 'Android 18', power: 900000, type: 'Android' },
       { id: 16, name: 'Master Roshi', power: 10000, type: 'Human' },
     ],
-    itemComposition: [
-      (props: any) => (
-        <div
-          style={{
-            textAlign: 'left',
-            fontWeight: 'bold',
-          }}
-        >
-          {props.name}
-        </div>
-      ),
-      (props: any) => (
-        <div
-          style={{
-            color: 'darkblue',
-          }}
-        >
-          {props.power}
-        </div>
-      ),
-      (props: any) => <div style={{}}>{props.type}</div>,
-    ],
+    itemComposition,
+  },
+  render: (args: any) => <ListWrapper {...args} className="max-h-[500px] overflow-y-auto" />,
+};
+
+export const LargeList: Story = {
+  args: {
+    header,
+    disableKeyboardShortcuts: false,
+    items: Array.from({ length: 5000 }, (_, i) => ({
+      id: i + 1,
+      name: `Fighter ${i + 1}`,
+      power: (i * 7919) % 1000000,
+      type: ['Saiyan', 'Human', 'Android', 'Namekian'][i % 4],
+    })),
+    itemComposition,
+    onEnterPressed: fn(),
+    keyBoardShortcutActions: { onRKeyPressed: fn(), onBackspaceKeyPressed: fn() },
   },
   render: (args: any) => <ListWrapper {...args} className="max-h-[500px] overflow-y-auto" />,
 };
