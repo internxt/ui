@@ -84,7 +84,7 @@ const InfiniteScroll = ({
     }
 
     return () => {
-      currentLoaderRef && observer.unobserve(currentLoaderRef);
+      if (currentLoaderRef) observer.unobserve(currentLoaderRef);
     };
   }, [hasMoreItems, handleNextPage, scrollableTarget]);
 

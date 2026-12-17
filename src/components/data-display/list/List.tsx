@@ -313,12 +313,21 @@ const List = <T, F extends keyof T>({
       },
       delete: () => handleKeyPress(handleBackspaceKeyPressed),
       enter: () => {
+        const focused = document.activeElement;
+        if (focused?.closest('button, a, [role="button"]')) return;
         if (idItemContextMenuOpen === null) {
           handleKeyPress(executeClickOnSelectedItem);
         }
       },
     },
-    [items, selectedItems, disableKeyboardShortcuts, idItemContextMenuOpen, executeClickOnSelectedItem],
+    [
+      items,
+      selectedItems,
+      disableKeyboardShortcuts,
+      idItemContextMenuOpen,
+      executeClickOnSelectedItem,
+      keyBoardShortcutActions,
+    ],
   );
 
   const onItemClick = useCallback((itemClicked: T, e: React.MouseEvent<HTMLDivElement>) => {

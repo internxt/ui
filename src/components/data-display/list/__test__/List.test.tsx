@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, fireEvent, waitFor } from '@testing-library/react';
+import { render, fireEvent, waitFor, screen } from '@testing-library/react';
 import { afterEach, beforeAll, describe, expect, it, test, vi } from 'vitest';
 import { List } from '../';
 import { HeaderProps } from '../ListHeader';
@@ -497,13 +497,16 @@ describe('List component keyboard and selection behavior', () => {
     expect(mockOnEnterPressed).not.toHaveBeenCalled();
   });
 
-  test('when Enter is pressed with keyboard shortcuts enabled, then onEnterPressed is called once with the selected item', () => {
-    renderRows([rows[0]], { disableKeyboardShortcuts: false });
+  test('when Enter is pressed while a button outside the list has focus, then onEnterPressed is not called', () => {
+    render(<button>Outside</button>);
+    renderRows([rows[0]]);
+    const button = screen.getByText('Outside');
+    button.focus();
 
     fireEvent.keyDown(window, { key: 'Enter' });
 
-    expect(mockOnEnterPressed).toHaveBeenCalledTimes(1);
-    expect(mockOnEnterPressed).toHaveBeenCalledWith(rows[0]);
+    expect(document.activeElement).toBe(button);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
   });
 
   test('when the selection changes after mount and Enter is pressed, then onEnterPressed receives the current selection', () => {
