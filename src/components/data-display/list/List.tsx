@@ -1,4 +1,4 @@
-import React, { ReactNode, useEffect, useRef, useState } from 'react';
+import React, { ReactNode, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ListItem from './ListItem';
 import ListHeader, { HeaderProps } from './ListHeader';
 import useHotkeys from '../../../hooks/useHotKeys';
@@ -172,15 +172,40 @@ const List = <T, F extends keyof T>({
   getItemId,
 }: ListProps<T, F>): JSX.Element => {
   const containerRef = useRef<HTMLDivElement>(null);
-  const getKey: GetItemId<T> = getItemId ?? ((item: T) => (item as { id: ItemId }).id);
-  const isItemSelected = (item: T) => {
-    const key = getKey(item);
-    return selectedItems.some((i) => getKey(i) === key);
-  };
+  const getKey = useCallback<GetItemId<T>>(
+    (item) => (getItemId ? getItemId(item) : (item as { id: ItemId }).id),
+    [getItemId],
+  );
+  const selectedKeys = useMemo(() => new Set(selectedItems.map(getKey)), [selectedItems, getKey]);
+  const isItemSelected = (item: T) => selectedKeys.has(getKey(item));
   const container = document.getElementById('scrollableList');
   const isVerticalScrollbarVisible = container && container.scrollHeight > container.clientHeight;
   const isEmptyState = !hasMoreItems && items.length === 0 && !isLoading;
   const [idItemContextMenuOpen, setIdItemContextMenuOpen] = useState<ItemId | null>(null);
+
+  const latest = useRef({
+    selectedItems,
+    onClick,
+    onDoubleClick,
+    onEnterPressed,
+    onSelectedItemsChanged,
+    isItemSelected,
+    getKey,
+  });
+  useLayoutEffect(() => {
+    latest.current = {
+      selectedItems,
+      onClick,
+      onDoubleClick,
+      onEnterPressed,
+      onSelectedItemsChanged,
+      isItemSelected,
+      getKey,
+    };
+  });
+
+  const columnsWidthKey = JSON.stringify(header.map((column) => column.width));
+  const columnsWidth = useMemo(() => JSON.parse(columnsWidthKey) as string[], [columnsWidthKey]);
 
   const skeletonData = new Array(25).fill(0).map(() => ({
     skeletonItem: skinSkeleton,
@@ -214,21 +239,23 @@ const List = <T, F extends keyof T>({
     onSelectedItemsChanged(changesToMake);
   };
 
-  const unselectAllItemsAndSelectOne = (props: T) => {
+  const unselectAllItemsAndSelectOne = useCallback((props: T) => {
+    const { selectedItems, onSelectedItemsChanged } = latest.current;
     const changesToMake = [...selectedItems.map((item) => ({ props: item, value: false })), { props, value: true }];
     onSelectedItemsChanged(changesToMake);
-  };
+  }, []);
 
-  const executeClickOnSelectedItem = () => {
+  const executeClickOnSelectedItem = useCallback(() => {
+    const { selectedItems, onEnterPressed } = latest.current;
     const oneItemSelected = selectedItems.length === 1;
     if (oneItemSelected) {
       const selectedItem = selectedItems[0];
       onEnterPressed?.(selectedItem);
     }
-  };
+  }, []);
 
   const selectAllItems = () => {
-    const notSelectedItems = items.filter((item) => !selectedItems.some((s) => getKey(s) === getKey(item)));
+    const notSelectedItems = items.filter((item) => !selectedKeys.has(getKey(item)));
     const changesToMake = notSelectedItems.map((item) => ({ props: item, value: true }));
     onSelectedItemsChanged(changesToMake);
   };
@@ -242,6 +269,10 @@ const List = <T, F extends keyof T>({
       selectAllItems();
     }
   };
+
+  const onCloseContextMenu = useCallback(() => {
+    setIdItemContextMenuOpen(null);
+  }, []);
 
   const onOrderableColumnClicked = (field: HeaderProps<T, F>) => {
     onCloseContextMenu();
@@ -272,42 +303,65 @@ const List = <T, F extends keyof T>({
       'ctrl+a': () => handleKeyPress(selectAllItems),
       'meta+a': () => handleKeyPress(selectAllItems),
       esc: () => handleKeyPress(unselectAllItems),
-      r: () => handleKeyPress(handleRKeyPressed),
-      backspace: () => handleKeyPress(handleBackspaceKeyPressed),
+      r: () => {
+        onCloseContextMenu();
+        handleKeyPress(handleRKeyPressed);
+      },
+      backspace: () => {
+        onCloseContextMenu();
+        handleKeyPress(handleBackspaceKeyPressed);
+      },
       delete: () => handleKeyPress(handleBackspaceKeyPressed),
+      enter: () => {
+        if (idItemContextMenuOpen === null) {
+          executeClickOnSelectedItem();
+        }
+      },
     },
-    [items, selectedItems, disableKeyboardShortcuts],
+    [items, selectedItems, disableKeyboardShortcuts, idItemContextMenuOpen, executeClickOnSelectedItem],
   );
 
-  const onItemClick = (itemClicked: T, e: React.MouseEvent<HTMLDivElement>) => {
+  const onItemClick = useCallback((itemClicked: T, e: React.MouseEvent<HTMLDivElement>) => {
+    const { isItemSelected, onSelectedItemsChanged, onClick } = latest.current;
     if (e.metaKey || e.ctrlKey) {
       onSelectedItemsChanged([{ props: itemClicked, value: !isItemSelected(itemClicked) }]);
     } else if (!isItemSelected(itemClicked)) {
       onClick?.(itemClicked);
     }
     setIdItemContextMenuOpen(null);
-  };
+  }, []);
 
-  const onRightItemClick = (props: T, e: React.MouseEvent<HTMLDivElement>) => {
-    e.preventDefault();
-    if (!isItemSelected(props)) {
-      unselectAllItemsAndSelectOne(props);
-    }
-    setIdItemContextMenuOpen(getKey(props));
-  };
+  const onRightItemClick = useCallback(
+    (props: T, e: React.MouseEvent<HTMLDivElement>) => {
+      const { isItemSelected, getKey } = latest.current;
+      e.preventDefault();
+      if (!isItemSelected(props)) {
+        unselectAllItemsAndSelectOne(props);
+      }
+      setIdItemContextMenuOpen(getKey(props));
+    },
+    [unselectAllItemsAndSelectOne],
+  );
 
-  const onCloseContextMenu = () => {
-    setIdItemContextMenuOpen(null);
-  };
+  const handleThreeDotsButtonClick = useCallback(
+    (item: T, e: React.MouseEvent<HTMLButtonElement>) => {
+      const { isItemSelected, getKey } = latest.current;
+      e.stopPropagation();
 
-  const handleThreeDotsButtonClick = (e: React.MouseEvent<HTMLButtonElement>, item: T) => {
-    e.stopPropagation();
+      setIdItemContextMenuOpen((prevId) => (prevId ? null : getKey(item)));
+      if (!isItemSelected(item)) {
+        unselectAllItemsAndSelectOne(item);
+      }
+    },
+    [unselectAllItemsAndSelectOne],
+  );
 
-    setIdItemContextMenuOpen((prevId) => (prevId ? null : getKey(item)));
-    if (!isItemSelected(item)) {
-      unselectAllItemsAndSelectOne(item);
-    }
-  };
+  const onItemDoubleClick = useCallback((item: T) => latest.current.onDoubleClick?.(item), []);
+
+  const onItemSelectedChanged = useCallback(
+    (item: T, value: boolean) => latest.current.onSelectedItemsChanged([{ props: item, value }]),
+    [],
+  );
 
   return (
     <div
@@ -343,28 +397,32 @@ const List = <T, F extends keyof T>({
             loader={loader}
             scrollableTarget="scrollableList"
           >
-            {items.map((item, index) => (
-              <ListItem<T>
-                key={getKey(item)}
-                item={item}
-                listIndex={index}
-                isOpen={idItemContextMenuOpen === getKey(item)}
-                onClose={onCloseContextMenu}
-                itemComposition={itemComposition}
-                selected={isItemSelected(item)}
-                onDoubleClick={onDoubleClick && (() => onDoubleClick(item))}
-                onClick={(e) => onItemClick(item, e)}
-                onClickContextMenu={(e) => onRightItemClick(item, e)}
-                onThreeDotsButtonPressed={(e) => handleThreeDotsButtonClick(e, item)}
-                columnsWidth={header.map((column) => column.width)}
-                menu={menu}
-                onSelectedChanged={(value) => onSelectedItemsChanged([{ props: item, value }])}
-                disableItemCompositionStyles={disableItemCompositionStyles}
-                onMouseEnter={onMouseEnter}
-                onMouseLeave={onMouseLeave}
-                genericEnterKey={executeClickOnSelectedItem}
-              />
-            ))}
+            {items.map((item, index) => {
+              const key = getKey(item);
+              const isOpen = idItemContextMenuOpen === key;
+              return (
+                <ListItem<T>
+                  key={key}
+                  item={item}
+                  listIndex={index}
+                  isOpen={isOpen}
+                  onClose={onCloseContextMenu}
+                  itemComposition={itemComposition}
+                  selected={isItemSelected(item)}
+                  onDoubleClick={onDoubleClick ? onItemDoubleClick : undefined}
+                  onClick={onItemClick}
+                  onClickContextMenu={onRightItemClick}
+                  onThreeDotsButtonPressed={handleThreeDotsButtonClick}
+                  columnsWidth={columnsWidth}
+                  menu={isOpen ? menu : undefined}
+                  onSelectedChanged={onItemSelectedChanged}
+                  disableItemCompositionStyles={disableItemCompositionStyles}
+                  onMouseEnter={onMouseEnter}
+                  onMouseLeave={onMouseLeave}
+                  genericEnterKey={executeClickOnSelectedItem}
+                />
+              );
+            })}
           </InfiniteScroll>
         ) : (
           <div>{loader}</div>

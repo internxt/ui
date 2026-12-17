@@ -1,7 +1,6 @@
-import { LegacyRef, useEffect, useRef, useState } from 'react';
+import { LegacyRef, memo, useEffect, useRef, useState } from 'react';
 import { DotsThree } from '@phosphor-icons/react';
 import ContextMenu from '../../overlay/contextMenu/ContextMenu';
-import useHotkeys from '../../../hooks/useHotKeys';
 import Checkbox from '../../input/checkbox/Checkbox';
 import { MenuItemsType } from '../../navigation/menu/Menu';
 
@@ -13,11 +12,11 @@ interface ListItemProps<T> {
   isOpen: boolean;
   columnsWidth: Array<string>;
   onClose: () => void;
-  onSelectedChanged: (value: boolean) => void;
-  onDoubleClick?: () => void;
-  onClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
-  onClickContextMenu?: (e: React.MouseEvent<HTMLDivElement>) => void;
-  onThreeDotsButtonPressed?: (e: React.MouseEvent<HTMLButtonElement>) => void;
+  onSelectedChanged: (item: T, value: boolean) => void;
+  onDoubleClick?: (item: T) => void;
+  onClick?: (item: T, e: React.MouseEvent<HTMLDivElement>) => void;
+  onClickContextMenu?: (item: T, e: React.MouseEvent<HTMLDivElement>) => void;
+  onThreeDotsButtonPressed?: (item: T, e: React.MouseEvent<HTMLButtonElement>) => void;
   menu?: MenuItemsType<T>;
   disableItemCompositionStyles?: boolean;
   onMouseEnter?: () => void;
@@ -68,7 +67,9 @@ const ListItem = <T,>({
   }, [dimensions.height, dimensions.width]);
 
   useEffect(() => {
-    if (!openedFromRightClick) handleOpenPosition();
+    if (isOpen && !openedFromRightClick) {
+      handleOpenPosition();
+    }
 
     if (!isOpen) {
       setOpenedFromRightClick(false);
@@ -93,7 +94,7 @@ const ListItem = <T,>({
   const handleContextMenuClick = (event: React.MouseEvent<HTMLDivElement>) => {
     event.preventDefault();
 
-    onClickContextMenu?.(event);
+    onClickContextMenu?.(item, event);
     const childWidth = menuItemsRef?.current?.offsetWidth || 240;
     const childHeight = menuItemsRef?.current?.offsetHeight || 300;
     const wrapperRect = rootWrapperRef?.current?.getBoundingClientRect();
@@ -117,12 +118,12 @@ const ListItem = <T,>({
   const handleContextMenuDotsButton = (event: React.MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
 
-    onThreeDotsButtonPressed?.(event);
+    onThreeDotsButtonPressed?.(item, event);
     setOpenedFromRightClick(false);
   };
 
   const handleClick = (event: React.MouseEvent<HTMLDivElement>) => {
-    onClick?.(event);
+    onClick?.(item, event);
     if (openedFromRightClick) {
       handleMenuClose();
     }
@@ -132,24 +133,9 @@ const ListItem = <T,>({
     onClose();
   };
 
-  const handleEnterKey = () => {
-    if (!isOpen) {
-      genericEnterKey();
-    }
-  };
-
-  useHotkeys(
-    {
-      r: handleMenuClose,
-      backspace: handleMenuClose,
-      enter: handleEnterKey,
-    },
-    [],
-  );
-
   return (
     <div
-      onDoubleClick={onDoubleClick}
+      onDoubleClick={onDoubleClick && (() => onDoubleClick(item))}
       onClick={handleClick}
       onContextMenu={handleContextMenuClick}
       ref={rootWrapperRef}
@@ -182,7 +168,7 @@ const ListItem = <T,>({
         <Checkbox
           onClick={(e) => {
             e.stopPropagation();
-            onSelectedChanged(!selected);
+            onSelectedChanged(item, !selected);
           }}
           checked={selected}
           checkboxDataCy={`driveListItemCheckbox${listIndex}`}
@@ -232,4 +218,4 @@ const ListItem = <T,>({
   );
 };
 
-export default ListItem;
+export default memo(ListItem) as typeof ListItem;

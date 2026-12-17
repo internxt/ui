@@ -1,5 +1,5 @@
 import React from 'react';
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, test, expect, vi, beforeEach, afterEach } from 'vitest';
 import { render, fireEvent, screen } from '@testing-library/react';
 import ListItem from '../ListItem';
 
@@ -55,7 +55,7 @@ describe('ListItem', () => {
     renderListItem({ selected: false });
     const checkbox = screen.getByRole('checkbox');
     fireEvent.click(checkbox);
-    expect(mockOnSelectedChanged).toHaveBeenCalledWith(true);
+    expect(mockOnSelectedChanged).toHaveBeenCalledWith(defaultItem, true);
   });
 
   it('calls mockOnClickContextMenu on right-click', () => {
@@ -80,30 +80,79 @@ describe('ListItem', () => {
     expect(mockOnThreeDotsButtonPressed).toHaveBeenCalledTimes(1);
   });
 
-  it('should call genericEnterKey when isOpen is false', () => {
-    const genericEnterKeyMock = vi.fn();
-    const { container } = renderListItem({ isOpen: false, genericEnterKey: genericEnterKeyMock });
+  it('calls onClick with the item and the event when clicked', () => {
+    const mockOnClick = vi.fn();
+    renderListItem({ onClick: mockOnClick });
 
-    fireEvent.keyDown(container, { key: 'Enter', code: 'Enter' });
+    fireEvent.click(screen.getByText('1'));
 
-    expect(genericEnterKeyMock).toHaveBeenCalled();
+    expect(mockOnClick).toHaveBeenCalledTimes(1);
+    expect(mockOnClick.mock.calls[0][0]).toBe(defaultItem);
   });
 
-  it('should not call genericEnterKey when isOpen is true', () => {
-    const genericEnterKeyMock = vi.fn();
-    const { container } = renderListItem({ isOpen: true, genericEnterKey: genericEnterKeyMock });
+  it('calls onDoubleClick with the item', () => {
+    renderListItem();
 
-    fireEvent.keyDown(container, { key: 'Enter', code: 'Enter' });
+    fireEvent.doubleClick(screen.getByText('1'));
 
-    expect(genericEnterKeyMock).not.toHaveBeenCalled();
+    expect(mockOnDoubleClick).toHaveBeenCalledWith(defaultItem);
   });
 
-  it('should call onClose when handleMenuClose is called', () => {
-    const onCloseMock = vi.fn();
-    const { container } = renderListItem({ isOpen: true, onClose: onCloseMock });
+  describe('when the context menu is opened from the three dots button', () => {
+    const windowHeight = 1000;
+    const menuButtonBottom = 900;
+    const menuButtonBottomWithRoom = 100;
+    const menu = [{ name: 'Option 1', action: vi.fn() }];
 
-    fireEvent.keyDown(container, { key: 'r', code: 'r' });
+    const mockButtonBottom = (bottom: number) => {
+      vi.spyOn(HTMLButtonElement.prototype, 'getBoundingClientRect').mockReturnValue({ bottom } as DOMRect);
+    };
 
-    expect(onCloseMock).toHaveBeenCalled();
+    const openMenu = () => {
+      const { rerender } = renderListItem({ selected: true, menu });
+      rerender(
+        <ListItem
+          item={defaultItem}
+          listIndex={0}
+          itemComposition={itemComposition}
+          selected={true}
+          isOpen={true}
+          columnsWidth={['w-1/2']}
+          onSelectedChanged={mockOnSelectedChanged}
+          genericEnterKey={mockGenericEnterKey}
+          onClose={mockOnClose}
+          menu={menu}
+        />,
+      );
+    };
+
+    beforeEach(() => {
+      vi.stubGlobal('innerHeight', windowHeight);
+    });
+
+    afterEach(() => {
+      vi.restoreAllMocks();
+      vi.unstubAllGlobals();
+    });
+
+    test('when the menu button is near the bottom of the window, then the menu opens upwards', () => {
+      mockButtonBottom(menuButtonBottom);
+
+      openMenu();
+
+      const menuElement = screen.getByText('Option 1').closest('div[style]') as HTMLElement;
+      expect(menuElement.style.bottom).not.toBe('');
+      expect(menuElement.style.top).toBe('');
+    });
+
+    test('when the menu button has room below, then the menu opens downwards', () => {
+      mockButtonBottom(menuButtonBottomWithRoom);
+
+      openMenu();
+
+      const menuElement = screen.getByText('Option 1').closest('div[style]') as HTMLElement;
+      expect(menuElement.style.top).not.toBe('');
+      expect(menuElement.style.bottom).toBe('');
+    });
   });
 });

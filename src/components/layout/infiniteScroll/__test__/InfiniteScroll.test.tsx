@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import React from 'react';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
-import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
+import { afterAll, afterEach, beforeAll, describe, expect, it, test, vi } from 'vitest';
 import { InfiniteScroll } from '../';
 
 describe('InfiniteScroll Component', () => {
@@ -101,5 +101,37 @@ describe('InfiniteScroll Component', () => {
 
     const scrollableContainer = document.getElementById('scroll-container');
     expect(scrollableContainer).toBeInTheDocument();
+  });
+
+  describe('loader placement', () => {
+    const renderWithLoaderClass = (hasMoreItems: boolean) =>
+      render(
+        <InfiniteScroll
+          handleNextPage={handleNextPage}
+          hasMoreItems={hasMoreItems}
+          loader={loader}
+          classNameLoader="infinite-loader"
+        >
+          <div>Item 1</div>
+          <div>Item 2</div>
+          <div>Item 3</div>
+        </InfiniteScroll>,
+      );
+
+    test('when there are more items, then the loader container is rendered once, after the last child', () => {
+      const { container } = renderWithLoaderClass(true);
+
+      const loaders = container.querySelectorAll('.infinite-loader');
+      expect(loaders).toHaveLength(1);
+      expect(loaders[0].previousElementSibling?.textContent).toBe('Item 3');
+      expect(loaders[0].nextElementSibling).toBeNull();
+    });
+
+    test('when there are no more items, then no loader container is rendered', () => {
+      const { container } = renderWithLoaderClass(false);
+
+      expect(container.querySelectorAll('.infinite-loader')).toHaveLength(0);
+      expect(screen.getAllByText(/Item/)).toHaveLength(3);
+    });
   });
 });
