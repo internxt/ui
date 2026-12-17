@@ -489,6 +489,23 @@ describe('List component keyboard and selection behavior', () => {
     expect(mockOnEnterPressed).toHaveBeenCalledWith(rows[0]);
   });
 
+  test('when Enter is pressed with keyboard shortcuts disabled, then onEnterPressed is not called', () => {
+    renderRows([rows[0]], { disableKeyboardShortcuts: true });
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
+  test('when Enter is pressed with keyboard shortcuts enabled, then onEnterPressed is called once with the selected item', () => {
+    renderRows([rows[0]], { disableKeyboardShortcuts: false });
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).toHaveBeenCalledTimes(1);
+    expect(mockOnEnterPressed).toHaveBeenCalledWith(rows[0]);
+  });
+
   test('when the selection changes after mount and Enter is pressed, then onEnterPressed receives the current selection', () => {
     const { rerenderWith } = renderRows([rows[0]]);
 

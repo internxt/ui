@@ -314,7 +314,7 @@ const List = <T, F extends keyof T>({
       delete: () => handleKeyPress(handleBackspaceKeyPressed),
       enter: () => {
         if (idItemContextMenuOpen === null) {
-          executeClickOnSelectedItem();
+          handleKeyPress(executeClickOnSelectedItem);
         }
       },
     },
