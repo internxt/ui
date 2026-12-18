@@ -44,6 +44,10 @@ Formats TypeScript files using Prettier.
 
 Lints the project using ESLint.
 
+### `npm run lint:fix`
+
+Lints the project using ESLint and fixes the problems that can be fixed automatically.
+
 ### `npm test`
 
 Runs tests using Vitest.
