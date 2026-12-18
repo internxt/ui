@@ -5,7 +5,7 @@ import dts from 'vite-plugin-dts';
 import svgr from 'vite-plugin-svgr';
 import cssInjectedByJsPlugin from 'vite-plugin-css-injected-by-js';
 import { configDefaults } from 'vitest/config';
-import { peerDependencies } from './package.json';
+import packageJson from './package.json' with { type: 'json' };
 
 export default defineConfig({
   test: {
@@ -36,7 +36,7 @@ export default defineConfig({
       formats: ['cjs', 'es'],
     },
     rollupOptions: {
-      external: [...Object.keys(peerDependencies), /^react\/.*/, /^react-dom\/.*/],
+      external: [...Object.keys(packageJson.peerDependencies), /^react\/.*/, /^react-dom\/.*/],
     },
     sourcemap: true,
     emptyOutDir: true,
