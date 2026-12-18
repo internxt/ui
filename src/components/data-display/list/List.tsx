@@ -189,6 +189,8 @@ const List = <T, F extends keyof T>({
     onDoubleClick,
     onEnterPressed,
     onSelectedItemsChanged,
+    onMouseEnter,
+    onMouseLeave,
     isItemSelected,
     getKey,
   });
@@ -199,6 +201,8 @@ const List = <T, F extends keyof T>({
       onDoubleClick,
       onEnterPressed,
       onSelectedItemsChanged,
+      onMouseEnter,
+      onMouseLeave,
       isItemSelected,
       getKey,
     };
@@ -311,10 +315,13 @@ const List = <T, F extends keyof T>({
         onCloseContextMenu();
         handleKeyPress(handleBackspaceKeyPressed);
       },
-      delete: () => handleKeyPress(handleBackspaceKeyPressed),
+      delete: () => {
+        onCloseContextMenu();
+        handleKeyPress(handleBackspaceKeyPressed);
+      },
       enter: () => {
         const focused = document.activeElement;
-        if (focused?.closest('button, a, [role="button"]')) return;
+        if (focused?.closest('button, a, [role="button"]')) return false;
         if (idItemContextMenuOpen === null) {
           handleKeyPress(executeClickOnSelectedItem);
         }
@@ -357,13 +364,16 @@ const List = <T, F extends keyof T>({
       const { isItemSelected, getKey } = latest.current;
       e.stopPropagation();
 
-      setIdItemContextMenuOpen((prevId) => (prevId ? null : getKey(item)));
+      setIdItemContextMenuOpen((prevId) => (prevId !== null ? null : getKey(item)));
       if (!isItemSelected(item)) {
         unselectAllItemsAndSelectOne(item);
       }
     },
     [unselectAllItemsAndSelectOne],
   );
+
+  const onItemMouseEnter = useCallback(() => latest.current.onMouseEnter?.(), []);
+  const onItemMouseLeave = useCallback(() => latest.current.onMouseLeave?.(), []);
 
   const onItemDoubleClick = useCallback((item: T) => latest.current.onDoubleClick?.(item), []);
 
@@ -426,8 +436,8 @@ const List = <T, F extends keyof T>({
                   menu={isOpen ? menu : undefined}
                   onSelectedChanged={onItemSelectedChanged}
                   disableItemCompositionStyles={disableItemCompositionStyles}
-                  onMouseEnter={onMouseEnter}
-                  onMouseLeave={onMouseLeave}
+                  onMouseEnter={onItemMouseEnter}
+                  onMouseLeave={onItemMouseLeave}
                   genericEnterKey={executeClickOnSelectedItem}
                 />
               );

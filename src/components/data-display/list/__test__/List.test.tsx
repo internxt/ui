@@ -340,6 +340,75 @@ describe('List component', () => {
     ]);
   });
 
+  it('does not re-render memoized rows when only onMouseEnter/onMouseLeave identities change, and calls the latest handler', () => {
+    const renderSpy = vi.fn((props: { name: string }) => <div>{props.name}</div>);
+    const stableComposition = [renderSpy];
+    const firstEnter = vi.fn();
+    const secondEnter = vi.fn();
+    const secondLeave = vi.fn();
+
+    const { rerender, getByText } = render(
+      <List {...defaultProps} itemComposition={stableComposition} onMouseEnter={() => firstEnter()} />,
+    );
+    const callsAfterFirstRender = renderSpy.mock.calls.length;
+
+    rerender(
+      <List
+        {...defaultProps}
+        itemComposition={stableComposition}
+        onMouseEnter={() => secondEnter()}
+        onMouseLeave={() => secondLeave()}
+      />,
+    );
+
+    expect(renderSpy.mock.calls.length).toBe(callsAfterFirstRender);
+
+    const row = getByText('Item 1');
+    fireEvent.mouseEnter(row);
+    fireEvent.mouseLeave(row);
+    expect(firstEnter).not.toHaveBeenCalled();
+    expect(secondEnter).toHaveBeenCalled();
+    expect(secondLeave).toHaveBeenCalled();
+  });
+
+  it('closes the open context menu when Delete is pressed', () => {
+    const { container, getByText, queryByText } = renderList({ selectedItems: [items[1]] });
+
+    fireEvent.contextMenu(getByText('Item 2'));
+    expect(queryByText('Option 1')).not.toBeNull();
+
+    fireEvent.keyDown(container, { key: 'Delete', code: 'Delete' });
+
+    expect(queryByText('Option 1')).toBeNull();
+  });
+
+  it('opens and closes the context menu with the three dots button for an item with id 0', () => {
+    const zeroItems = [
+      { id: 0, name: 'Zero', age: 1 },
+      { id: 1, name: 'One', age: 2 },
+    ];
+    const { getAllByRole, queryByText, getAllByText } = renderList({ items: zeroItems, selectedItems: [zeroItems[0]] });
+    const dotsButtons = getAllByRole('button').slice(-zeroItems.length);
+
+    fireEvent.click(dotsButtons[0]);
+    expect(getAllByText('Option 1')).toHaveLength(1);
+
+    fireEvent.click(dotsButtons[0]);
+    expect(queryByText('Option 1')).toBeNull();
+  });
+
+  it('does not prevent default nor call onEnterPressed when Enter is pressed on a focused button', () => {
+    const { getAllByRole } = renderList();
+    const button = getAllByRole('button').slice(-items.length)[0];
+    button.focus();
+
+    const event = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
+    window.dispatchEvent(event);
+
+    expect(event.defaultPrevented).toBe(false);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
   it('should excute generic enter key if item is selected', () => {
     const { container } = renderList();
 

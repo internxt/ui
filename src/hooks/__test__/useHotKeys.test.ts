@@ -59,6 +59,20 @@ describe('useHotkeys', () => {
     expect(callback).not.toHaveBeenCalled();
   });
 
+  it('should prevent default when the handler returns undefined', () => {
+    renderHook(() => useHotkeys({ a: () => {} }));
+
+    fireKeyDown('a', { cancelable: true });
+    expect(keyDownEvent.defaultPrevented).toBe(true);
+  });
+
+  it('should not prevent default when the handler returns false', () => {
+    renderHook(() => useHotkeys({ a: () => false }));
+
+    fireKeyDown('a', { cancelable: true });
+    expect(keyDownEvent.defaultPrevented).toBe(false);
+  });
+
   it('should clean up event listener on unmount', () => {
     const addEventListenerSpy = vi.spyOn(window, 'addEventListener');
     const removeEventListenerSpy = vi.spyOn(window, 'removeEventListener');
