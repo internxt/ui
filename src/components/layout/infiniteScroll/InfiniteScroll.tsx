@@ -84,12 +84,13 @@ const InfiniteScroll = ({
     }
 
     return () => {
-      currentLoaderRef && observer.unobserve(currentLoaderRef);
+      if (currentLoaderRef) observer.unobserve(currentLoaderRef);
     };
   }, [hasMoreItems, handleNextPage, scrollableTarget]);
 
+  const lastChildIndex = hasMoreItems ? React.Children.count(children) - 1 : -1;
   const childrenWithLoader = React.Children.map(children, (child, index) => {
-    if (index === React.Children.count(children) - 1 && hasMoreItems) {
+    if (index === lastChildIndex) {
       return (
         <>
           {child}

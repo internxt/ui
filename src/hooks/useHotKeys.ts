@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-type KeyMap = { [key: string]: () => void };
+type KeyMap = { [key: string]: () => void | boolean };
 
 const useHotkeys = (keyMap: KeyMap, dependencies: unknown[] = []) => {
   const handleKeyDown = (event: KeyboardEvent) => {
@@ -12,8 +12,8 @@ const useHotkeys = (keyMap: KeyMap, dependencies: unknown[] = []) => {
 
     const keyCombination = `${event.ctrlKey ? 'ctrl+' : ''}${event.metaKey ? 'meta+' : ''}${event.key.toLowerCase()}`;
     if (keyMap[keyCombination]) {
-      event.preventDefault();
-      keyMap[keyCombination]();
+      const result = keyMap[keyCombination]();
+      if (result !== false) event.preventDefault();
     }
   };
 

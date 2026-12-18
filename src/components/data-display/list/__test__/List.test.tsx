@@ -1,6 +1,6 @@
 import React from 'react';
-import { render, fireEvent, waitFor } from '@testing-library/react';
-import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
+import { render, fireEvent, waitFor, screen } from '@testing-library/react';
+import { afterEach, beforeAll, describe, expect, it, test, vi } from 'vitest';
 import { List } from '../';
 import { HeaderProps } from '../ListHeader';
 
@@ -340,6 +340,75 @@ describe('List component', () => {
     ]);
   });
 
+  it('does not re-render memoized rows when only onMouseEnter/onMouseLeave identities change, and calls the latest handler', () => {
+    const renderSpy = vi.fn((props: { name: string }) => <div>{props.name}</div>);
+    const stableComposition = [renderSpy];
+    const firstEnter = vi.fn();
+    const secondEnter = vi.fn();
+    const secondLeave = vi.fn();
+
+    const { rerender, getByText } = render(
+      <List {...defaultProps} itemComposition={stableComposition} onMouseEnter={() => firstEnter()} />,
+    );
+    const callsAfterFirstRender = renderSpy.mock.calls.length;
+
+    rerender(
+      <List
+        {...defaultProps}
+        itemComposition={stableComposition}
+        onMouseEnter={() => secondEnter()}
+        onMouseLeave={() => secondLeave()}
+      />,
+    );
+
+    expect(renderSpy.mock.calls.length).toBe(callsAfterFirstRender);
+
+    const row = getByText('Item 1');
+    fireEvent.mouseEnter(row);
+    fireEvent.mouseLeave(row);
+    expect(firstEnter).not.toHaveBeenCalled();
+    expect(secondEnter).toHaveBeenCalled();
+    expect(secondLeave).toHaveBeenCalled();
+  });
+
+  it('closes the open context menu when Delete is pressed', () => {
+    const { container, getByText, queryByText } = renderList({ selectedItems: [items[1]] });
+
+    fireEvent.contextMenu(getByText('Item 2'));
+    expect(queryByText('Option 1')).not.toBeNull();
+
+    fireEvent.keyDown(container, { key: 'Delete', code: 'Delete' });
+
+    expect(queryByText('Option 1')).toBeNull();
+  });
+
+  it('opens and closes the context menu with the three dots button for an item with id 0', () => {
+    const zeroItems = [
+      { id: 0, name: 'Zero', age: 1 },
+      { id: 1, name: 'One', age: 2 },
+    ];
+    const { getAllByRole, queryByText, getAllByText } = renderList({ items: zeroItems, selectedItems: [zeroItems[0]] });
+    const dotsButtons = getAllByRole('button').slice(-zeroItems.length);
+
+    fireEvent.click(dotsButtons[0]);
+    expect(getAllByText('Option 1')).toHaveLength(1);
+
+    fireEvent.click(dotsButtons[0]);
+    expect(queryByText('Option 1')).toBeNull();
+  });
+
+  it('does not prevent default nor call onEnterPressed when Enter is pressed on a focused button', () => {
+    const { getAllByRole } = renderList();
+    const button = getAllByRole('button').slice(-items.length)[0];
+    button.focus();
+
+    const event = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
+    window.dispatchEvent(event);
+
+    expect(event.defaultPrevented).toBe(false);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
   it('should excute generic enter key if item is selected', () => {
     const { container } = renderList();
 
@@ -448,5 +517,152 @@ describe('List component with default item id', () => {
     fireEvent.keyDown(container, { key: 'a', ctrlKey: true });
 
     expect(mockOnSelectedItemsChanged).toHaveBeenCalledWith([{ props: stringIdItems[1], value: true }]);
+  });
+});
+
+describe('List component keyboard and selection behavior', () => {
+  type Row = { id: number; name: string };
+
+  const rows: Row[] = [
+    { id: 1, name: 'Row 1' },
+    { id: 2, name: 'Row 2' },
+    { id: 3, name: 'Row 3' },
+  ];
+  const rowHeader: HeaderProps<Row, keyof Row>[] = [{ label: 'Name', width: 'w-1/2', name: 'name', orderable: false }];
+
+  const renderRows = (selected: Row[], extraProps = {}) => {
+    const props = {
+      header: rowHeader,
+      items: rows,
+      itemComposition: [(row: Row) => <div>{row.name}</div>],
+      onSelectedItemsChanged: mockOnSelectedItemsChanged,
+      onEnterPressed: mockOnEnterPressed,
+      ...extraProps,
+    };
+    const view = render(<List<Row, keyof Row> {...props} selectedItems={selected} />);
+    const rerenderWith = (nextSelected: Row[]) =>
+      view.rerender(<List<Row, keyof Row> {...props} selectedItems={nextSelected} />);
+    return { ...view, rerenderWith };
+  };
+
+  afterEach(() => {
+    vi.clearAllMocks();
+  });
+
+  test('when Enter is pressed with one selected item, then onEnterPressed is called once with it', () => {
+    renderRows([rows[0]]);
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).toHaveBeenCalledTimes(1);
+    expect(mockOnEnterPressed).toHaveBeenCalledWith(rows[0]);
+  });
+
+  test('when Enter is pressed with keyboard shortcuts disabled, then onEnterPressed is not called', () => {
+    renderRows([rows[0]], { disableKeyboardShortcuts: true });
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
+  test('when Enter is pressed while a button outside the list has focus, then onEnterPressed is not called', () => {
+    render(<button>Outside</button>);
+    renderRows([rows[0]]);
+    const button = screen.getByText('Outside');
+    button.focus();
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(document.activeElement).toBe(button);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
+  test('when the selection changes after mount and Enter is pressed, then onEnterPressed receives the current selection', () => {
+    const { rerenderWith } = renderRows([rows[0]]);
+
+    rerenderWith([rows[2]]);
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).toHaveBeenCalledTimes(1);
+    expect(mockOnEnterPressed).toHaveBeenCalledWith(rows[2]);
+  });
+
+  test('when Enter is pressed with several items selected, then onEnterPressed is not called', () => {
+    renderRows([rows[0], rows[1]]);
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
+  test('when Enter picks a context menu option, then the option runs and onEnterPressed is not called', () => {
+    const optionAction = vi.fn();
+    const { getByText } = renderRows([rows[1]], { menu: [{ name: 'Option 1', action: optionAction }] });
+
+    fireEvent.contextMenu(getByText('Row 2'));
+    fireEvent.keyDown(window, { key: 'ArrowDown' });
+    fireEvent.keyDown(window, { key: 'Enter' });
+
+    expect(optionAction).toHaveBeenCalledWith(rows[1]);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+  });
+
+  test('when r is pressed with a context menu open, then the menu closes', () => {
+    const { getByText, queryByText } = renderRows([rows[1]], { menu: [{ name: 'Option 1', action: vi.fn() }] });
+
+    fireEvent.contextMenu(getByText('Row 2'));
+    expect(queryByText('Option 1')).toBeInTheDocument();
+
+    fireEvent.keyDown(window, { key: 'r' });
+
+    expect(queryByText('Option 1')).toBeNull();
+  });
+
+  test('when select all is triggered with some items selected, then only the unselected items are selected', () => {
+    renderRows([rows[1]]);
+
+    fireEvent.keyDown(window, { key: 'a', ctrlKey: true });
+
+    expect(mockOnSelectedItemsChanged).toHaveBeenCalledWith([
+      { props: rows[0], value: true },
+      { props: rows[2], value: true },
+    ]);
+  });
+
+  test('when a selected item is ctrl-clicked, then it is unselected', () => {
+    const { getByText } = renderRows([rows[1]]);
+
+    fireEvent.click(getByText('Row 2'), { ctrlKey: true });
+
+    expect(mockOnSelectedItemsChanged).toHaveBeenCalledWith([{ props: rows[1], value: false }]);
+  });
+
+  test('when an unselected item is clicked, then onClick receives that item', () => {
+    const { getByText } = renderRows([rows[1]], { onClick: mockOnClick });
+
+    fireEvent.click(getByText('Row 3'));
+
+    expect(mockOnClick).toHaveBeenCalledWith(rows[2]);
+  });
+
+  test('when an already selected item is clicked, then onClick is not called', () => {
+    const { getByText } = renderRows([rows[1]], { onClick: mockOnClick });
+
+    fireEvent.click(getByText('Row 2'));
+
+    expect(mockOnClick).not.toHaveBeenCalled();
+  });
+
+  test('when the three dots button of another item is clicked, then the selection moves to it', () => {
+    const { getAllByRole } = renderRows([rows[0]], { menu: [{ name: 'Option 1', action: vi.fn() }] });
+    const dotsButtons = getAllByRole('button').slice(-rows.length);
+
+    fireEvent.click(dotsButtons[2]);
+
+    expect(mockOnSelectedItemsChanged).toHaveBeenCalledWith([
+      { props: rows[0], value: false },
+      { props: rows[2], value: true },
+    ]);
   });
 });
