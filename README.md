@@ -2,22 +2,22 @@
 
 ## Overview
 
-This repository contains the library of Internxt components, named `@internxt/internxtui`. It offers a collection of reusable UI components for use within Internxt projects.
+This repository contains the library of Internxt components, named `@internxt/ui`. It offers a collection of reusable UI components for use within Internxt projects.
 
 ## Installation
 
 To install the library, use npm:
 
 ```bash
-npm install @internxt/internxtui
+npm install @internxt/ui
 ```
 
 ## Usage/Examples
 
-You can import the components from @internxt/internxtui in your React application as follows:
+You can import the components from @internxt/ui in your React application as follows:
 
 ```javascript
-import { Button } from '@internxt/internxtui';
+import { Button } from '@internxt/ui';
 ```
 
 Replace `Button` with the specific component you want to use.
