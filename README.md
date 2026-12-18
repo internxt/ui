@@ -6,10 +6,10 @@ This repository contains the library of Internxt components, named `@internxt/in
 
 ## Installation
 
-To install the library, use yarn:
+To install the library, use npm:
 
 ```bash
-yarn add @internxt/internxtui
+npm install @internxt/internxtui
 ```
 
 ## Usage/Examples
@@ -24,46 +24,46 @@ Replace `Button` with the specific component you want to use.
 
 ## Scripts
 
-### `yarn sb`
+### `npm run storybook:dev`
 
 Starts Storybook server.
 
-### `yarn build-storybook`
+### `npm run build:storybook`
 
 Builds Storybook for production.
 
-### `yarn build`
+### `npm run build`
 
 Builds the library using TypeScript and Vite.
 
-### `yarn format`
+### `npm run format`
 
 Formats TypeScript files using Prettier.
 
-### `yarn lint`
+### `npm run lint`
 
 Lints the project using ESLint.
 
-### `yarn test`
+### `npm test`
 
 Runs tests using Vitest.
 
-### `yarn test-update`
+### `npm run test:update`
 
 Runs tests and updates snapshots.
 
-### `yarn test-watch`
+### `npm run test:watch`
 
 Runs tests in watch mode.
 
-### `yarn test:ui`
+### `npm run test:ui`
 
 Runs UI tests.
 
-### `yarn coverage`
+### `npm run coverage`
 
 Generates test coverage reports.
 
-### `yarn deploy`
+### `npm run deploy`
 
 Deploy Storybook to GitHub Pages. This is the url: https://internxt.github.io/ui

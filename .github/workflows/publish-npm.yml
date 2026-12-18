@@ -18,16 +18,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24.x'
-          cache: yarn
+          cache: npm
 
       - name: Add .npmrc
         run: cp .npmrc.template .npmrc
 
       - name: Install dependencies
-        run: yarn install
+        run: npm ci
 
       - name: Build package
-        run: yarn build
+        run: npm run build
 
       - name: Set the NPM registry
         run: echo "registry=https://registry.npmjs.org/" > .npmrc

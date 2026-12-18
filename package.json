@@ -69,9 +69,9 @@
   "scripts": {
     "build:tsc": "tsc",
     "build:vite": "vite build",
-    "build:storybook": "yarn storybook:build",
-    "build": "yarn build:tsc && yarn build:vite && yarn build:storybook",
-    "predeploy": "yarn storybook:build",
+    "build:storybook": "npm run storybook:build",
+    "build": "npm run build:tsc && npm run build:vite && npm run build:storybook",
+    "predeploy": "npm run storybook:build",
     "deploy": "gh-pages -d storybook-static -b storybook-ui",
     "format": "prettier --write --parser typescript '**/*.{ts,tsx}'",
     "lint": "eslint ./src --ext .ts,.tsx --fix",
