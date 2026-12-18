@@ -8,16 +8,16 @@ on:
 jobs:
   publish-npm:
     runs-on: ubuntu-latest
+    environment: npm-publish
     permissions:
       contents: read
       id-token: write
-      packages: write
 
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '22.x'
+          node-version: '24.x'
           cache: yarn
 
       - name: Add .npmrc
@@ -29,10 +29,8 @@ jobs:
       - name: Build package
         run: yarn build
 
-      - name: Set the NPM registry with token
-        run: |
-          echo "registry=https://registry.npmjs.org/" > .npmrc
-          echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_TOKEN }}" >> .npmrc
+      - name: Set the NPM registry
+        run: echo "registry=https://registry.npmjs.org/" > .npmrc
 
       - name: Publish to NPM
         run: npm publish --scope=@internxt --access public
