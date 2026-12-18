@@ -47,13 +47,15 @@ describe('InfiniteScroll Component', () => {
   it('should show loader when scrolling to the bottom', async () => {
     vi.stubGlobal(
       'IntersectionObserver',
-      vi.fn((callback) => ({
-        observe: () => {
-          callback([{ isIntersecting: true }]);
-        },
-        unobserve: vi.fn(),
-        disconnect: vi.fn(),
-      })),
+      vi.fn(function (callback) {
+        return {
+          observe: () => {
+            callback([{ isIntersecting: true }]);
+          },
+          unobserve: vi.fn(),
+          disconnect: vi.fn(),
+        };
+      }),
     );
 
     renderInfiniteScroll();

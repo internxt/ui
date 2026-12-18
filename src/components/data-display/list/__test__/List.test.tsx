@@ -139,13 +139,15 @@ describe('List component', () => {
   it('calls onNextPage when intersection is detected and hasMoreItems is true', async () => {
     vi.stubGlobal(
       'IntersectionObserver',
-      vi.fn((callback) => ({
-        observe: () => {
-          callback([{ isIntersecting: true }]);
-        },
-        unobserve: vi.fn(),
-        disconnect: vi.fn(),
-      })),
+      vi.fn(function (callback) {
+        return {
+          observe: () => {
+            callback([{ isIntersecting: true }]);
+          },
+          unobserve: vi.fn(),
+          disconnect: vi.fn(),
+        };
+      }),
     );
 
     renderList({ hasMoreItems: true });
@@ -158,13 +160,15 @@ describe('List component', () => {
   it('not to be called onNextPage when intersection is detected and hasMoreItems is false', async () => {
     vi.stubGlobal(
       'IntersectionObserver',
-      vi.fn((callback) => ({
-        observe: () => {
-          callback([{ isIntersecting: true }]);
-        },
-        unobserve: vi.fn(),
-        disconnect: vi.fn(),
-      })),
+      vi.fn(function (callback) {
+        return {
+          observe: () => {
+            callback([{ isIntersecting: true }]);
+          },
+          unobserve: vi.fn(),
+          disconnect: vi.fn(),
+        };
+      }),
     );
 
     renderList({ hasMoreItems: false });
