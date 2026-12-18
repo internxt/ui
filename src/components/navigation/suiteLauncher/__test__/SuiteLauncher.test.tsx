@@ -1,4 +1,5 @@
 import { render, screen, fireEvent } from '@testing-library/react';
+import type { ComponentProps } from 'react';
 import SuiteLauncher from '../SuiteLauncher';
 import { describe, it, expect, vi } from 'vitest';
 
@@ -20,7 +21,7 @@ describe('SuiteLauncher', () => {
     const onClick2 = vi.fn();
     const onClick3 = vi.fn();
 
-    const Icon = (props: any) => (
+    const Icon = (props: ComponentProps<'span'>) => (
       <span data-testid="mock-icon" {...props}>
         Icon
       </span>

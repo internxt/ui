@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { CloudWarningIcon } from '@phosphor-icons/react';
 import { SidenavStorage, SidenavStorageProps } from '@/components/sidenav';
+import { action } from 'storybook/actions';
 
 const meta: Meta<typeof SidenavStorage> = {
   title: 'Navigation/SidenavStorage',
@@ -34,7 +35,7 @@ export const Default: Story = {
     percentage: 70,
     upgradeLabel: 'Upgrade',
     isLoading: false,
-    onUpgradeClick: () => console.log('Upgrade clicked'),
+    onUpgradeClick: action('Upgrade clicked'),
   },
 };
 

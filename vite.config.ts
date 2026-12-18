@@ -5,8 +5,7 @@ import dts from 'vite-plugin-dts';
 import svgr from 'vite-plugin-svgr';
 import cssInjectedByJsPlugin from 'vite-plugin-css-injected-by-js';
 import { configDefaults } from 'vitest/config';
-import { peerDependencies } from './package.json';
-import tsconfigPaths from 'vite-tsconfig-paths';
+import packageJson from './package.json' with { type: 'json' };
 
 export default defineConfig({
   test: {
@@ -25,6 +24,8 @@ export default defineConfig({
     },
     globals: true,
     environment: 'jsdom',
+    // Reuses one jsdom per worker instead of creating it for every test file
+    pool: 'vmThreads',
     setupFiles: './setupTests.ts',
   },
   build: {
@@ -35,10 +36,13 @@ export default defineConfig({
       formats: ['cjs', 'es'],
     },
     rollupOptions: {
-      external: [...Object.keys(peerDependencies), /^react\/.*/, /^react-dom\/.*/],
+      external: [...Object.keys(packageJson.peerDependencies), /^react\/.*/, /^react-dom\/.*/],
     },
     sourcemap: true,
     emptyOutDir: true,
   },
-  plugins: [dts(), svgr(), cssInjectedByJsPlugin(), tsconfigPaths()],
+  resolve: {
+    tsconfigPaths: true,
+  },
+  plugins: [dts(), svgr(), cssInjectedByJsPlugin()],
 });

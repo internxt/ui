@@ -20,11 +20,14 @@ describe('TransparentModal Component', () => {
   };
 
   beforeAll(() => {
-    (global as any).IntersectionObserver = class {
-      observe() {}
-      unobserve() {}
-      disconnect() {}
-    };
+    vi.stubGlobal(
+      'IntersectionObserver',
+      class {
+        observe() {}
+        unobserve() {}
+        disconnect() {}
+      },
+    );
   });
 
   afterEach(() => {
@@ -33,7 +36,7 @@ describe('TransparentModal Component', () => {
   });
 
   afterAll(() => {
-    delete (global as any).IntersectionObserver;
+    vi.unstubAllGlobals();
   });
 
   it('should match snapshot when isOpen is true', () => {

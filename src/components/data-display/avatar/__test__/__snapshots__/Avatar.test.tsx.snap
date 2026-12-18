@@ -82,7 +82,7 @@ exports[`Avatar component > Avatar with full name (first letters) should render 
     <div>
       <div
         class=" flex shrink-0 select-none items-center justify-center rounded-full bg-primary/20 font-medium text-primary dark:bg-primary/75 dark:text-white"
-        style="width: 80px; height: 80px; font-size: 38.095238095238095px;"
+        style="width: 80px; height: 80px; font-size: 38.0952px;"
       >
         <p>
           MI
@@ -93,7 +93,7 @@ exports[`Avatar component > Avatar with full name (first letters) should render 
   "container": <div>
     <div
       class=" flex shrink-0 select-none items-center justify-center rounded-full bg-primary/20 font-medium text-primary dark:bg-primary/75 dark:text-white"
-      style="width: 80px; height: 80px; font-size: 38.095238095238095px;"
+      style="width: 80px; height: 80px; font-size: 38.0952px;"
     >
       <p>
         MI
@@ -161,7 +161,7 @@ exports[`Avatar component > Avatar with fullname as null should render correctly
     <div>
       <div
         class=" flex shrink-0 select-none items-center justify-center rounded-full bg-primary/20 font-medium text-primary dark:bg-primary/75 dark:text-white"
-        style="width: 80px; height: 80px; font-size: 38.095238095238095px;"
+        style="width: 80px; height: 80px; font-size: 38.0952px;"
       >
         <p />
       </div>
@@ -170,7 +170,7 @@ exports[`Avatar component > Avatar with fullname as null should render correctly
   "container": <div>
     <div
       class=" flex shrink-0 select-none items-center justify-center rounded-full bg-primary/20 font-medium text-primary dark:bg-primary/75 dark:text-white"
-      style="width: 80px; height: 80px; font-size: 38.095238095238095px;"
+      style="width: 80px; height: 80px; font-size: 38.0952px;"
     >
       <p />
     </div>

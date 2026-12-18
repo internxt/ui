@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
       "@/components/avatar": ["./src/components/data-display/avatar"],
       "@/components/card": ["./src/components/data-display/card"],
@@ -36,7 +35,7 @@
       "@/components/tooltip": ["./src/components/overlay/tooltip"],
       "@/components/*": ["./src/components/*"]
     },
-    "target": "ES5",
+    "target": "ES2020",
     "useDefineForClassFields": true,
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
     "module": "ESNext",
@@ -55,6 +54,7 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": false,
     "declaration": true
   },
   "include": ["src", "lib"],

@@ -118,8 +118,8 @@ const BreadcrumbsItem = <T extends Dispatch, U>(props: BreadcrumbsItemProps<T, U
   );
 
   const onItemClicked = (item: BreadcrumbItemData): void => {
-    if (item.active) {
-      item.onClick && item.onClick();
+    if (item.active && item.onClick) {
+      item.onClick();
     }
   };
   const isDraggingOverClassNames = isOver && canDrop ? 'drag-over-effect' : '';

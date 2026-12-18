@@ -8,8 +8,7 @@ import { DndProvider, useDrop } from 'react-dnd';
 import { HTML5Backend } from 'react-dnd-html5-backend';
 
 describe('Breadcrumbs Component', () => {
-  const mockDispatch: Dispatch<AnyAction> = vi.fn();
-  const mockProps: BreadcrumbsProps<typeof mockDispatch> = {
+  const mockProps: BreadcrumbsProps<Dispatch<AnyAction>> = {
     items: [
       {
         uuid: '1',

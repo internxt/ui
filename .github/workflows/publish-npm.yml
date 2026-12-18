@@ -14,23 +14,18 @@ jobs:
       id-token: write
 
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24.x'
-          cache: yarn
-
-      - name: Add .npmrc
-        run: cp .npmrc.template .npmrc
+          registry-url: 'https://registry.npmjs.org/'
+          cache: npm
 
       - name: Install dependencies
-        run: yarn install
+        run: npm ci
 
       - name: Build package
-        run: yarn build
-
-      - name: Set the NPM registry
-        run: echo "registry=https://registry.npmjs.org/" > .npmrc
+        run: npm run build
 
       - name: Publish to NPM
         run: npm publish --scope=@internxt --access public

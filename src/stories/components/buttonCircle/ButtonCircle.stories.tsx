@@ -2,6 +2,7 @@ import { CircleButton } from '@/components/buttonCircle';
 import { Camera, ExclamationMark, Microphone, User, X } from '@phosphor-icons/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
+import { action } from 'storybook/actions';
 
 const meta = {
   title: 'Input/CircleButton',
@@ -30,7 +31,7 @@ export const Default: Story = {
     children: <Camera size={20} color="white" weight="bold" />,
     variant: 'default',
     active: false,
-    onClick: () => console.log('clicked'),
+    onClick: action('clicked'),
     dropdown: <ExampleDropdown />,
   },
   render: () => {
@@ -51,7 +52,7 @@ export const Active: Story = {
     children: <Camera size={20} color="white" weight="bold" />,
     variant: 'default',
     active: true,
-    onClick: () => console.log('clicked'),
+    onClick: action('clicked'),
     dropdown: <ExampleDropdown />,
   },
   render: () => {
@@ -71,7 +72,7 @@ export const WithWarning: Story = {
   args: {
     children: <Camera size={20} color="white" weight="bold" />,
     variant: 'warning',
-    onClick: () => console.log('clicked'),
+    onClick: action('clicked'),
   },
 };
 
@@ -79,7 +80,7 @@ export const WithCustomIndicator: Story = {
   args: {
     children: <Camera size={20} color="white" weight="bold" />,
     variant: 'default',
-    onClick: () => console.log('clicked'),
+    onClick: action('clicked'),
     indicator: {
       icon: <ExclamationMark size={12} color="white" weight="bold" />,
       className: 'bg-orange',
@@ -91,7 +92,7 @@ export const CancelButton: Story = {
   args: {
     children: <X size={20} color="white" weight="bold" />,
     variant: 'cancel',
-    onClick: () => console.log('clicked'),
+    onClick: action('clicked'),
   },
 };
 
@@ -109,7 +110,7 @@ export const ButtonGroup: Story = {
         <CircleButton
           variant="default"
           active={false}
-          onClick={() => console.log('video clicked')}
+          onClick={action('video clicked')}
           dropdown={<ExampleDropdown />}
           isOpen={isOpenVideo}
           handleClose={() => {
@@ -126,7 +127,7 @@ export const ButtonGroup: Story = {
         <CircleButton
           variant="default"
           active={false}
-          onClick={() => console.log('audio clicked')}
+          onClick={action('audio clicked')}
           dropdown={<ExampleDropdown />}
           isOpen={isOpenAudio}
           handleClose={() => {
@@ -140,10 +141,10 @@ export const ButtonGroup: Story = {
         >
           <Microphone size={20} color="white" weight="bold" />
         </CircleButton>
-        <CircleButton variant="default" active={false} onClick={() => console.log('user clicked')}>
+        <CircleButton variant="default" active={false} onClick={action('user clicked')}>
           <User size={20} color="white" weight="bold" />
         </CircleButton>
-        <CircleButton variant="cancel" onClick={() => console.log('close clicked')}>
+        <CircleButton variant="cancel" onClick={action('close clicked')}>
           <X size={20} color="white" weight="bold" />
         </CircleButton>
       </div>

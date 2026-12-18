@@ -64,5 +64,5 @@ export const DialogExample: Story = {
       },
     },
   },
-  render: (args: any) => <Dialog {...args} />,
+  render: (args) => <Dialog {...args} />,
 };
