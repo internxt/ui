@@ -1,0 +1,166 @@
+{
+  "components": {
+    "input-circlebutton": {
+      "id": "input-circlebutton",
+      "name": "CircleButton",
+      "path": "./src/stories/components/buttonCircle/ButtonCircle.stories.tsx",
+      "import": "import { Camera, ExclamationMark, Microphone, User, X } from '@phosphor-icons/react';\nimport { CircleButton } from '@internxt/ui';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "input-circlebutton--default": {
+          "id": "input-circlebutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  return (\n    <CircleButton\n      {...Default.args}\n      isOpen={isOpenVideo}\n      handleClose={() => setIsOpenVideo(false)}\n      handleOpen={() => setIsOpenVideo(true)}\n    />\n  );\n};",
+          "template": [
+            "const Default = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  return (\n    <CircleButton\n      {...Default.args}\n      isOpen={isOpenVideo}\n      handleClose={() => setIsOpenVideo(false)}\n      handleOpen={() => setIsOpenVideo(true)}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `ExampleDropdown` could not be resolved statically."
+        },
+        "input-circlebutton--active": {
+          "id": "input-circlebutton--active",
+          "name": "Active",
+          "snippet": "const Active = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  return (\n    <CircleButton\n      {...Active.args}\n      isOpen={isOpenVideo}\n      handleClose={() => setIsOpenVideo(false)}\n      handleOpen={() => setIsOpenVideo(true)}\n    />\n  );\n};",
+          "template": [
+            "const Active = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  return (\n    <CircleButton\n      {...Active.args}\n      isOpen={isOpenVideo}\n      handleClose={() => setIsOpenVideo(false)}\n      handleOpen={() => setIsOpenVideo(true)}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `ExampleDropdown` could not be resolved statically."
+        },
+        "input-circlebutton--with-warning": {
+          "id": "input-circlebutton--with-warning",
+          "name": "With Warning",
+          "snippet": "const WithWarning = () => (\n  <CircleButton variant=\"warning\" onClick={action('clicked')}>\n    <Camera size={20} color=\"white\" weight=\"bold\" />\n  </CircleButton>\n);",
+          "template": [
+            "const WithWarning = () => (\n  <CircleButton",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Camera size={20} color=\"white\" weight=\"bold\" />",
+              "space": "\n    "
+            },
+            "\n  </CircleButton>\n);"
+          ]
+        },
+        "input-circlebutton--with-custom-indicator": {
+          "id": "input-circlebutton--with-custom-indicator",
+          "name": "With Custom Indicator",
+          "snippet": "const WithCustomIndicator = () => (\n  <CircleButton\n    variant=\"default\"\n    onClick={action('clicked')}\n    indicator={{\n      icon: <ExclamationMark size={12} color=\"white\" weight=\"bold\" />,\n      className: 'bg-orange',\n    }}\n  >\n    <Camera size={20} color=\"white\" weight=\"bold\" />\n  </CircleButton>\n);",
+          "template": [
+            "const WithCustomIndicator = () => (\n  <CircleButton",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={action('clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "indicator",
+              "text": "\n    indicator={{\n      icon: <ExclamationMark size={12} color=\"white\" weight=\"bold\" />,\n      className: 'bg-orange',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onClick",
+                "indicator",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Camera size={20} color=\"white\" weight=\"bold\" />",
+              "space": "\n    "
+            },
+            "\n  </CircleButton>\n);"
+          ]
+        },
+        "input-circlebutton--cancel-button": {
+          "id": "input-circlebutton--cancel-button",
+          "name": "Cancel Button",
+          "snippet": "const CancelButton = () => (\n  <CircleButton variant=\"cancel\" onClick={action('clicked')}>\n    <X size={20} color=\"white\" weight=\"bold\" />\n  </CircleButton>\n);",
+          "template": [
+            "const CancelButton = () => (\n  <CircleButton",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"cancel\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={action('clicked')}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <X size={20} color=\"white\" weight=\"bold\" />",
+              "space": "\n    "
+            },
+            "\n  </CircleButton>\n);"
+          ]
+        },
+        "input-circlebutton--button-group": {
+          "id": "input-circlebutton--button-group",
+          "name": "Button Group",
+          "snippet": "const ButtonGroup = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  const [isOpenAudio, setIsOpenAudio] = useState(false);\n  return (\n    <div className=\"flex space-x-2\">\n      <CircleButton\n        variant=\"default\"\n        active={false}\n        onClick={action('video clicked')}\n        dropdown={<ExampleDropdown />}\n        isOpen={isOpenVideo}\n        handleClose={() => {\n          setIsOpenVideo(false);\n          setIsOpenAudio(false);\n        }}\n        handleOpen={() => {\n          setIsOpenVideo(true);\n          setIsOpenAudio(false);\n        }}\n      >\n        <Camera size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton\n        variant=\"default\"\n        active={false}\n        onClick={action('audio clicked')}\n        dropdown={<ExampleDropdown />}\n        isOpen={isOpenAudio}\n        handleClose={() => {\n          setIsOpenAudio(false);\n          setIsOpenVideo(false);\n        }}\n        handleOpen={() => {\n          setIsOpenAudio(true);\n          setIsOpenVideo(false);\n        }}\n      >\n        <Microphone size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton variant=\"default\" active={false} onClick={action('user clicked')}>\n        <User size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton variant=\"cancel\" onClick={action('close clicked')}>\n        <X size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n    </div>\n  );\n};",
+          "template": [
+            "const ButtonGroup = () => {\n  const [isOpenVideo, setIsOpenVideo] = useState(false);\n  const [isOpenAudio, setIsOpenAudio] = useState(false);\n  return (\n    <div className=\"flex space-x-2\">\n      <CircleButton\n        variant=\"default\"\n        active={false}\n        onClick={action('video clicked')}\n        dropdown={<ExampleDropdown />}\n        isOpen={isOpenVideo}\n        handleClose={() => {\n          setIsOpenVideo(false);\n          setIsOpenAudio(false);\n        }}\n        handleOpen={() => {\n          setIsOpenVideo(true);\n          setIsOpenAudio(false);\n        }}\n      >\n        <Camera size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton\n        variant=\"default\"\n        active={false}\n        onClick={action('audio clicked')}\n        dropdown={<ExampleDropdown />}\n        isOpen={isOpenAudio}\n        handleClose={() => {\n          setIsOpenAudio(false);\n          setIsOpenVideo(false);\n        }}\n        handleOpen={() => {\n          setIsOpenAudio(true);\n          setIsOpenVideo(false);\n        }}\n      >\n        <Microphone size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton variant=\"default\" active={false} onClick={action('user clicked')}>\n        <User size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n      <CircleButton variant=\"cancel\" onClick={action('close clicked')}>\n        <X size={20} color=\"white\" weight=\"bold\" />\n      </CircleButton>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

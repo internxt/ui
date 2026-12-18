@@ -1,0 +1,431 @@
+{
+  "components": {
+    "overlay-dialog": {
+      "id": "overlay-dialog",
+      "path": "./src/stories/components/dialog/Dialog.stories.tsx",
+      "name": "Dialog",
+      "description": "Dialog component",
+      "jsDocTags": {
+        "property": [
+          "{boolean} isOpen\n- Controls whether the dialog is open or closed. If true, the dialog becomes visible.",
+          "{() => void} onClose\n- Callback function triggered when the overlay or the close button is clicked. Used to close the dialog.",
+          "{() => void} onPrimaryAction\n- Callback function triggered when the primary action button is clicked.",
+          "{() => void} onSecondaryAction\n- Callback function triggered when the secondary action button is clicked.",
+          "{string} title\n- The title of the dialog, displayed at the top of the dialog box.",
+          "{string} subtitle\n- A subtitle for the dialog, displayed below the title.",
+          "{string | JSX.Element} primaryAction\n- The label or content for the primary action button.",
+          "{string} secondaryAction\n- The label or content for the secondary action button.",
+          "{('primary' | 'danger')} primaryActionColor\n- Defines the color of the primary action button. Can either be 'primary' or 'danger'.",
+          "{boolean} [isLoading]\n- Optional flag to indicate if the buttons should show a loading state. Defaults to false.",
+          "{'sm' | 'md' | 'lg'} [maxWidth]\n- Optional maximum width for the dialog. Can be 'sm', 'md', or 'lg'."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered dialog component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Dialog",
+        "exportName": "Dialog",
+        "filePath": "src/components/overlay/dialog/index.ts",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "onPrimaryAction": {
+            "name": "onPrimaryAction",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "onSecondaryAction": {
+            "name": "onSecondaryAction",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "primaryAction": {
+            "name": "primaryAction",
+            "required": true,
+            "type": {
+              "name": "string | Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "secondaryAction": {
+            "name": "secondaryAction",
+            "required": true,
+            "type": {
+              "name": "string | Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "primaryActionColor": {
+            "name": "primaryActionColor",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'sm'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/overlay/dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/overlay/dialog/Dialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onPrimaryAction": {
+          "name": "onPrimaryAction",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSecondaryAction": {
+          "name": "onSecondaryAction",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "primaryAction": {
+          "name": "primaryAction",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | Element"
+          },
+          "table": {
+            "type": {
+              "summary": "string | Element"
+            }
+          }
+        },
+        "secondaryAction": {
+          "name": "secondaryAction",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | Element"
+          },
+          "table": {
+            "type": {
+              "summary": "string | Element"
+            }
+          }
+        },
+        "primaryActionColor": {
+          "name": "primaryActionColor",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"primary\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"danger\""
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'sm'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

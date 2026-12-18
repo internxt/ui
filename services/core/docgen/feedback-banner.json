@@ -1,0 +1,384 @@
+{
+  "components": {
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "path": "./src/stories/components/usageBanner/Banner.stories.tsx",
+      "name": "UsageWarningBanner",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "UsageWarningBanner",
+        "exportName": "UsageWarningBanner",
+        "filePath": "src/components/feedback/notifications/usageBanner/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "usage": {
+            "name": "usage",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "limit": {
+            "name": "limit",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "percentage": {
+            "name": "percentage",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "upgradeLabel": {
+            "name": "upgradeLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "closeButtonLabel": {
+            "name": "closeButtonLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "onUpgradeClick": {
+            "name": "onUpgradeClick",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "onCloseButtonClick": {
+            "name": "onCloseButtonClick",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "barClassName": {
+            "name": "barClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'bg-yellow-60'"
+            },
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "UsageWarningBannerProps",
+              "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UsageWarningBannerProps",
+                "fileName": "src/components/feedback/notifications/usageBanner/UsageWarningBanner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "usage": {
+          "name": "usage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "limit": {
+          "name": "limit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "percentage": {
+          "name": "percentage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "upgradeLabel": {
+          "name": "upgradeLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "closeButtonLabel": {
+          "name": "closeButtonLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onUpgradeClick": {
+          "name": "onUpgradeClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onCloseButtonClick": {
+          "name": "onCloseButtonClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "barClassName": {
+          "name": "barClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'bg-yellow-60'"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

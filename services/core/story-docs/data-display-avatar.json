@@ -1,0 +1,397 @@
+{
+  "components": {
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "name": "Avatar",
+      "path": "./src/stories/components/avatar/Avatar.stories.ts",
+      "import": "import { Avatar } from '@internxt/ui';",
+      "stories": {
+        "data-display-avatar--default-avatar-xxs": {
+          "id": "data-display-avatar--default-avatar-xxs",
+          "name": "Default Avatar XXS",
+          "snippet": "const DefaultAvatarXXS = () => <Avatar fullName=\"My Internxt\" size=\"xxs\" />;",
+          "template": [
+            "const DefaultAvatarXXS = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xxs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-xxs": {
+          "id": "data-display-avatar--picture-avatar-xxs",
+          "name": "Picture Avatar XXS",
+          "snippet": "const PictureAvatarXXS = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"xxs\" />\n);",
+          "template": [
+            "const PictureAvatarXXS = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xxs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-avatar--default-avatar-xs": {
+          "id": "data-display-avatar--default-avatar-xs",
+          "name": "Default Avatar XS",
+          "snippet": "const DefaultAvatarXS = () => <Avatar fullName=\"My Internxt\" size=\"xs\" />;",
+          "template": [
+            "const DefaultAvatarXS = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-xs": {
+          "id": "data-display-avatar--picture-avatar-xs",
+          "name": "Picture Avatar XS",
+          "snippet": "const PictureAvatarXS = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"xs\" />\n);",
+          "template": [
+            "const PictureAvatarXS = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-avatar--default-avatar-sm": {
+          "id": "data-display-avatar--default-avatar-sm",
+          "name": "Default Avatar SM",
+          "snippet": "const DefaultAvatarSM = () => <Avatar fullName=\"My Internxt\" size=\"sm\" />;",
+          "template": [
+            "const DefaultAvatarSM = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-sm": {
+          "id": "data-display-avatar--picture-avatar-sm",
+          "name": "Picture Avatar SM",
+          "snippet": "const PictureAvatarSM = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"sm\" />\n);",
+          "template": [
+            "const PictureAvatarSM = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-avatar--default-avatar-base": {
+          "id": "data-display-avatar--default-avatar-base",
+          "name": "Default Avatar Base",
+          "snippet": "const DefaultAvatarBase = () => <Avatar fullName=\"My Internxt\" size=\"base\" />;",
+          "template": [
+            "const DefaultAvatarBase = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"base\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-base": {
+          "id": "data-display-avatar--picture-avatar-base",
+          "name": "Picture Avatar Base",
+          "snippet": "const PictureAvatarBase = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"base\" />\n);",
+          "template": [
+            "const PictureAvatarBase = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"base\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-avatar--default-avatar-lg": {
+          "id": "data-display-avatar--default-avatar-lg",
+          "name": "Default Avatar LG",
+          "snippet": "const DefaultAvatarLG = () => <Avatar fullName=\"My Internxt\" size=\"lg\" />;",
+          "template": [
+            "const DefaultAvatarLG = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-lg": {
+          "id": "data-display-avatar--picture-avatar-lg",
+          "name": "Picture Avatar LG",
+          "snippet": "const PictureAvatarLG = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"lg\" />\n);",
+          "template": [
+            "const PictureAvatarLG = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-avatar--default-avatar-xl": {
+          "id": "data-display-avatar--default-avatar-xl",
+          "name": "Default Avatar XL",
+          "snippet": "const DefaultAvatarXL = () => <Avatar fullName=\"My Internxt\" size=\"xl\" />;",
+          "template": [
+            "const DefaultAvatarXL = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"My Internxt\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--picture-avatar-xl": {
+          "id": "data-display-avatar--picture-avatar-xl",
+          "name": "Picture Avatar XL",
+          "snippet": "const PictureAvatarXL = () => (\n  <Avatar src=\"https://internxt.com/favicon.ico\" size=\"xl\" />\n);",
+          "template": [
+            "const PictureAvatarXL = () => (\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://internxt.com/favicon.ico\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,245 @@
+{
+  "components": {
+    "feedback-loader": {
+      "id": "feedback-loader",
+      "path": "./src/stories/components/loader/Loader.stories.tsx",
+      "name": "Loader",
+      "description": "Loader component.",
+      "jsDocTags": {
+        "property": [
+          "{string} [classNameContainer]\n- Optional class name for the container wrapping the loader.\nUseful for applying custom styles to the outermost container.",
+          "{string} [classNameLoader]\n- Optional class name for the loader element itself (spinner or pulse).\nAllows custom styling of the loading animation.",
+          "{string} [classNameText]\n- Optional class name for the text displayed below the loader.\nAllows style or adjust the appearance of the text.",
+          "{'spinner' | 'pulse'} [type='spinner']\n- Determines the type of loader to render.\nCan be `'spinner'` for a rotating animation or `'pulse'` for a pulsing effect.\nDefaults to `'spinner'`.",
+          "{string} [text]\n- Optional text to display below the loader.",
+          "{number} [size=32]\n- Size of the spinner loader in pixels.\nApplies to the width and height of the SVG element for the `'spinner'` type.\nDefaults to `32`."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Loader",
+        "exportName": "Loader",
+        "filePath": "src/components/feedback/loader/index.ts",
+        "props": {
+          "classNameContainer": {
+            "name": "classNameContainer",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          },
+          "classNameLoader": {
+            "name": "classNameLoader",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          },
+          "classNameText": {
+            "name": "classNameText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"spinner\" | \"pulse\"",
+              "value": [
+                {
+                  "value": "\"spinner\""
+                },
+                {
+                  "value": "\"pulse\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'spinner'"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "32"
+            },
+            "parent": {
+              "name": "LoaderProps",
+              "fileName": "src/components/feedback/loader/Loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoaderProps",
+                "fileName": "src/components/feedback/loader/Loader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "classNameContainer": {
+          "name": "classNameContainer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNameLoader": {
+          "name": "classNameLoader",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNameText": {
+          "name": "classNameText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"spinner\" | \"pulse\"",
+            "name": "enum",
+            "value": [
+              "spinner",
+              "pulse"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"spinner\" | \"pulse\""
+            },
+            "defaultValue": {
+              "summary": "'spinner'"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "32"
+            }
+          }
+        }
+      }
+    }
+  }
+}

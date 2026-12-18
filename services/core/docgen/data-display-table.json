@@ -1,0 +1,100 @@
+{
+  "components": {
+    "data-display-table": {
+      "id": "data-display-table",
+      "path": "./src/stories/components/table/Table.stories.tsx",
+      "name": "Table",
+      "description": "Table component\n\nA container for tabular data. Wraps the `<table>` element with a div for additional styling or layout purposes.",
+      "jsDocTags": {
+        "param": [
+          "{TableProps} props - The props for the table component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/components/data-display/table/Table.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/data-display/table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/data-display/table/Table.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/data-display/table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/data-display/table/Table.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 262
+          }
+        ]
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "components": {
+    "navigation-sidenav": {
+      "id": "navigation-sidenav",
+      "path": "./src/stories/components/sidenav/Sidenav.stories.tsx",
+      "name": "Sidenav",
+      "description": "Sidenav component\n\nA custom sidenav component that provides a sidebar with options for navigation and interaction.",
+      "jsDocTags": {
+        "property": [
+          "{SidenavHeader} header - Header configuration with logo, title, and onClick handler",
+          "{ReactNode} primaryAction - The primary action displayed at the top of the sidenav",
+          "{object} suiteLauncher - The suite launcher configuration",
+          "{ReactNode} collapsedPrimaryAction - The primary action displayed when the sidenav is collapsed",
+          "{SidenavOption[]} options - An array of options to be displayed in the sidenav. Each option can specify an 'as' prop to use a custom component (e.g., NavLink)",
+          "{boolean} showSubsections - Determines whether to display the subsections of the sidenav",
+          "{boolean} isCollapsed - Determines whether the sidenav is collapsed or not",
+          "{SidenavStorage} storage - The storage information displayed at the bottom of the sidenav",
+          "{object} notification - Optional structured notification rendered above the storage section (hidden when collapsed). Accepts message, actionLabel, onAction, and an optional type ('warning').",
+          "{() => void} onToggleCollapse - A callback function triggered when the collapse button is clicked"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Sidenav",
+        "exportName": "Sidenav",
+        "filePath": "src/components/navigation/sidenav/index.ts",
+        "props": {
+          "header": {
+            "name": "header",
+            "required": true,
+            "type": {
+              "name": "SidenavHeaderProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "primaryAction": {
+            "name": "primaryAction",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "suiteLauncher": {
+            "name": "suiteLauncher",
+            "required": false,
+            "type": {
+              "name": "{ className?: string | undefined; suiteArray: { icon: Element; title: string; onClick: () => void; isMain?: boolean | undefined; availableSoon?: boolean | undefined; isLocked?: boolean | undefined; }[]; soonText: string; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "collapsedPrimaryAction": {
+            "name": "collapsedPrimaryAction",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SidenavOption[]",
+              "element": {
+                "name": "SidenavOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "showSubsections": {
+            "name": "showSubsections",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "isCollapsed": {
+            "name": "isCollapsed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "storage": {
+            "name": "storage",
+            "required": false,
+            "type": {
+              "name": "SidenavStorageProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "notification": {
+            "name": "notification",
+            "required": false,
+            "type": {
+              "name": "{ message: string; actionLabel: string; onAction: () => void; type?: \"warning\" | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "onToggleCollapse": {
+            "name": "onToggleCollapse",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SidenavHeaderProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SidenavHeaderProps"
+            }
+          }
+        },
+        "primaryAction": {
+          "name": "primaryAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "suiteLauncher": {
+          "name": "suiteLauncher",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ className?: string | undefined; suiteArray: { icon: Element; title: string; onClick: () => void; isMain?: boolean | undefined; availableSoon?: boolean | undefined; isLocked?: boolean | undefined; }[]; soonText: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ className?: string | undefined; suiteArray: { icon: Element; title: string; onClick: () => void; isMain?: boolean | undefined; availableSoon?: boolean | undefined; isLocked?: boolean | undefined; }[]; soonText: string; }"
+            }
+          }
+        },
+        "collapsedPrimaryAction": {
+          "name": "collapsedPrimaryAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SidenavOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SidenavOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SidenavOption[]"
+            }
+          }
+        },
+        "showSubsections": {
+          "name": "showSubsections",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isCollapsed": {
+          "name": "isCollapsed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "storage": {
+          "name": "storage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SidenavStorageProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SidenavStorageProps"
+            }
+          }
+        },
+        "notification": {
+          "name": "notification",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ message: string; actionLabel: string; onAction: () => void; type?: \"warning\" | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ message: string; actionLabel: string; onAction: () => void; type?: \"warning\" | undefined; }"
+            }
+          }
+        },
+        "onToggleCollapse": {
+          "name": "onToggleCollapse",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

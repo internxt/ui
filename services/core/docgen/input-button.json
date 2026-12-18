@@ -1,0 +1,577 @@
+{
+  "components": {
+    "input-button": {
+      "id": "input-button",
+      "path": "./src/stories/components/button/Button.stories.tsx",
+      "name": "Button",
+      "description": "Button component",
+      "jsDocTags": {
+        "property": [
+          "{string} [id]\n- Optional ID for the button element, useful for accessibility and styling.",
+          "{'primary' | 'secondary' | 'ghost' | 'destructive'} [variant]\n- Defines the button's style variant. Options are:\n- 'primary': Standard button style with primary color.\n- 'secondary': Button with border and subtle background color.\n- 'ghost': Button with transparent background, suitable for icons or light use.\n- 'destructive': Button for destructive actions.",
+          "{'button' | 'submit'} [type]\n- Specifies the type of the button. Defaults to 'button'.\n- 'button': Standard button behavior.\n- 'submit': Button submits a form when used inside a form element.",
+          "{ReactNode} [children]\n- The content inside the button, such as text or icons.\n- Can be a single element or an array of elements.",
+          "{string} [className]\n- Custom CSS classes for additional styling of the button.",
+          "{boolean} [disabled]\n- Disables the button, preventing user interaction and applying a disabled style.\n- Defaults to false.",
+          "{(e?: unknown) => void} [onClick]\n- Function called when the button is clicked. Accepts an optional event object.",
+          "{(e?: unknown) => void} [onKeyDown]\n- Function called when a key is pressed while the button is focused. Accepts an optional event object.",
+          "{'medium' | 'default'} [size]\n- Specifies the button size. Options are:\n- 'default': Standard size.\n- 'medium': Slightly smaller size for compact use.",
+          "{boolean} [loading]\n- If true, shows a loading spinner inside the button.",
+          "{string} [dataTest]\n- Custom data attribute used for test automation or tracking purposes.",
+          "{boolean} [autofocus]\n- If true, the button will be focused automatically when the page loads.",
+          "{string} [buttonDataCy]\n- Custom data attribute for the button element.",
+          "{string} [buttonChildrenDataCy]\n- Custom data attribute for the children of the button."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/components/input/button/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"ghost\" | \"destructive\" | \"tertiary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"ghost\""
+                },
+                {
+                  "value": "\"destructive\""
+                },
+                {
+                  "value": "\"tertiary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"button\" | \"submit\"",
+              "value": [
+                {
+                  "value": "\"button\""
+                },
+                {
+                  "value": "\"submit\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'button'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(e?: unknown) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "(e?: unknown) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => undefined"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"medium\" | \"default\"",
+              "value": [
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "dataTest": {
+            "name": "dataTest",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "autofocus": {
+            "name": "autofocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "buttonDataCy": {
+            "name": "buttonDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          },
+          "buttonChildrenDataCy": {
+            "name": "buttonChildrenDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/input/button/Button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/input/button/Button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"ghost\" | \"destructive\" | \"tertiary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "ghost",
+              "destructive",
+              "tertiary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"ghost\" | \"destructive\" | \"tertiary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"button\" | \"submit\"",
+            "name": "enum",
+            "value": [
+              "button",
+              "submit"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\""
+            },
+            "defaultValue": {
+              "summary": "'button'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e?: unknown) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e?: unknown) => void"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e?: unknown) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e?: unknown) => void"
+            },
+            "defaultValue": {
+              "summary": "() => undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"medium\" | \"default\"",
+            "name": "enum",
+            "value": [
+              "medium",
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"medium\" | \"default\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "dataTest": {
+          "name": "dataTest",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autofocus": {
+          "name": "autofocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "buttonDataCy": {
+          "name": "buttonDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "buttonChildrenDataCy": {
+          "name": "buttonChildrenDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "components": {
+    "layout-header": {
+      "id": "layout-header",
+      "path": "./src/stories/components/header/Header.stories.tsx",
+      "name": "Header",
+      "description": "Header component\n\nA flexible header component that can contain any content on its left and right sides.",
+      "jsDocTags": {
+        "param": [
+          "{HeaderProps} props - The properties for the Header component"
+        ],
+        "returns": [
+          "{JSX.Element} The rendered Header component"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Header",
+        "exportName": "Header",
+        "filePath": "src/components/layout/header/index.ts",
+        "props": {
+          "leftContent": {
+            "name": "leftContent",
+            "required": false,
+            "type": {
+              "name": "Element"
+            },
+            "description": "Elements to be rendered on the left side of the header",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/layout/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "src/components/layout/header/Header.tsx"
+              }
+            ]
+          },
+          "rightContent": {
+            "name": "rightContent",
+            "required": false,
+            "type": {
+              "name": "Element"
+            },
+            "description": "Elements to be rendered on the right side of the header",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/layout/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "src/components/layout/header/Header.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional class name for additional styling",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/layout/header/Header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HeaderProps",
+                "fileName": "src/components/layout/header/Header.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "leftContent": {
+          "name": "leftContent",
+          "description": "Elements to be rendered on the left side of the header",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element"
+          },
+          "table": {
+            "type": {
+              "summary": "Element"
+            }
+          }
+        },
+        "rightContent": {
+          "name": "rightContent",
+          "description": "Elements to be rendered on the right side of the header",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element"
+          },
+          "table": {
+            "type": {
+              "summary": "Element"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Optional class name for additional styling",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        }
+      }
+    }
+  }
+}

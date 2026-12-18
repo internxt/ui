@@ -1,0 +1,319 @@
+{
+  "components": {
+    "navigation-sidenavstorage": {
+      "id": "navigation-sidenavstorage",
+      "path": "./src/stories/components/sidenav/SidenavStorage.stories.tsx",
+      "name": "SidenavStorage",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SidenavStorage",
+        "exportName": "SidenavStorage",
+        "filePath": "src/components/navigation/sidenav/index.ts",
+        "props": {
+          "usage": {
+            "name": "usage",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "limit": {
+            "name": "limit",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "percentage": {
+            "name": "percentage",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "onUpgradeClick": {
+            "name": "onUpgradeClick",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "upgradeLabel": {
+            "name": "upgradeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "barClassName": {
+            "name": "barClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'bg-gray-60'"
+            },
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "containerClassName": {
+            "name": "containerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          },
+          "advertisement": {
+            "name": "advertisement",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavStorageProps",
+              "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidenavStorageProps",
+                "fileName": "src/components/navigation/sidenav/Sidenav.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "usage": {
+          "name": "usage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "limit": {
+          "name": "limit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "percentage": {
+          "name": "percentage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onUpgradeClick": {
+          "name": "onUpgradeClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "upgradeLabel": {
+          "name": "upgradeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "barClassName": {
+          "name": "barClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'bg-gray-60'"
+            }
+          }
+        },
+        "containerClassName": {
+          "name": "containerClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "advertisement",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

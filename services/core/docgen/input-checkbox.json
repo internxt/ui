@@ -1,0 +1,303 @@
+{
+  "components": {
+    "input-checkbox": {
+      "id": "input-checkbox",
+      "path": "./src/stories/components/checkbox/Checkbox.stories.tsx",
+      "name": "Checkbox",
+      "description": "Checkbox component",
+      "jsDocTags": {
+        "property": [
+          "{string} [id]\n- Optional ID for the checkbox input element, useful for accessibility and styling.",
+          "{boolean} [checked]\n- Controls whether the checkbox is checked. Defaults to true.\n- If true, the checkbox appears checked.\n- If false, the checkbox appears unchecked.",
+          "{boolean} [indeterminate]\n- If true, the checkbox appears in an indeterminate state (a visual state between checked and unchecked).\n- This state is typically used for a parent checkbox representing a partial selection of child checkboxes.",
+          "{React.DOMAttributes<HTMLLabelElement>['onClick']} [onClick]\n- Function called when the checkbox label is clicked. It is triggered only if the checkbox is not disabled.\n- Accepts an event object from the click event.",
+          "{boolean} [required]\n- If true, marks the checkbox as required in form validation.\n- Defaults to false.",
+          "{string} [className]\n- Custom CSS classes for additional styling of the checkbox container element.",
+          "{string} [checkboxDataCy]\n- Custom data attribute for the checkbox element.",
+          "{boolean} [disabled]\n- Disables the checkbox, preventing user interaction and applying a disabled style.\n- If true, the checkbox cannot be checked or unchecked.\n- Defaults to false."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Checkbox",
+        "exportName": "Checkbox",
+        "filePath": "src/components/input/checkbox/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "indeterminate": {
+            "name": "indeterminate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLLabelElement>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "checkboxDataCy": {
+            "name": "checkboxDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/input/checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/input/checkbox/Checkbox.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "indeterminate": {
+          "name": "indeterminate",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLLabelElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLLabelElement>"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "checkboxDataCy": {
+          "name": "checkboxDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "mail-messagecheapskeleton": {
+      "id": "mail-messagecheapskeleton",
+      "path": "./src/stories/components/mail/tray/message/MessageCheapSkeleton.stories.tsx",
+      "name": "MessageCheapSkeleton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MessageCheapSkeleton",
+        "exportName": "default",
+        "filePath": "src/components/mail/cheaps/MessageCheapSkeleton.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "components": {
+    "feedback-loader": {
+      "id": "feedback-loader",
+      "name": "Loader",
+      "path": "./src/stories/components/loader/Loader.stories.tsx",
+      "import": "import { Loader } from '@internxt/ui';",
+      "stories": {
+        "feedback-loader--spinner-loader": {
+          "id": "feedback-loader--spinner-loader",
+          "name": "Spinner Loader",
+          "snippet": "const SpinnerLoader = () => (\n  <Loader\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"\n    classNameLoader=\"text-blue-500\"\n    size={40}\n    type=\"spinner\"\n  />\n);",
+          "template": [
+            "const SpinnerLoader = () => (\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "classNameContainer",
+              "text": "\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameLoader",
+              "text": "\n    classNameLoader=\"text-blue-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"spinner\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classNameContainer",
+                "classNameLoader",
+                "size",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-loader--pulse-loader": {
+          "id": "feedback-loader--pulse-loader",
+          "name": "Pulse Loader",
+          "snippet": "const PulseLoader = () => (\n  <Loader\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"\n    classNameLoader=\"text-blue-500\"\n    size={40}\n    type=\"pulse\"\n  />\n);",
+          "template": [
+            "const PulseLoader = () => (\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "classNameContainer",
+              "text": "\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameLoader",
+              "text": "\n    classNameLoader=\"text-blue-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"pulse\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classNameContainer",
+                "classNameLoader",
+                "size",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-loader--custom-spinner-text-loader": {
+          "id": "feedback-loader--custom-spinner-text-loader",
+          "name": "Custom Spinner Text Loader",
+          "snippet": "const CustomSpinnerTextLoader = () => (\n  <Loader\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"\n    classNameLoader=\"text-blue-500\"\n    size={40}\n    type=\"spinner\"\n    classNameText=\"mt-5 text-2xl font-medium text-gray-100\"\n    text=\"Cargando, por favor espera...\"\n  />\n);",
+          "template": [
+            "const CustomSpinnerTextLoader = () => (\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "classNameContainer",
+              "text": "\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameLoader",
+              "text": "\n    classNameLoader=\"text-blue-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"spinner\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameText",
+              "text": "\n    classNameText=\"mt-5 text-2xl font-medium text-gray-100\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Cargando, por favor espera...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classNameContainer",
+                "classNameLoader",
+                "size",
+                "type",
+                "classNameText",
+                "text"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-loader--custom-pulse-text-loader": {
+          "id": "feedback-loader--custom-pulse-text-loader",
+          "name": "Custom Pulse Text Loader",
+          "snippet": "const CustomPulseTextLoader = () => (\n  <Loader\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"\n    classNameLoader=\"text-blue-500\"\n    size={40}\n    type=\"pulse\"\n    classNameText=\"mt-5 text-2xl font-medium text-gray-100\"\n    text=\"Cargando, por favor espera...\"\n  />\n);",
+          "template": [
+            "const CustomPulseTextLoader = () => (\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "classNameContainer",
+              "text": "\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameLoader",
+              "text": "\n    classNameLoader=\"text-blue-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"pulse\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameText",
+              "text": "\n    classNameText=\"mt-5 text-2xl font-medium text-gray-100\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Cargando, por favor espera...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classNameContainer",
+                "classNameLoader",
+                "size",
+                "type",
+                "classNameText",
+                "text"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-loader--large-loader": {
+          "id": "feedback-loader--large-loader",
+          "name": "Large Loader",
+          "snippet": "const LargeLoader = () => (\n  <Loader\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"\n    classNameLoader=\"text-blue-500\"\n    size={80}\n  />\n);",
+          "template": [
+            "const LargeLoader = () => (\n  <Loader",
+            {
+              "kind": "attr",
+              "arg": "classNameContainer",
+              "text": "\n    classNameContainer=\"absolute z-50 flex h-full w-full flex-col items-center justify-center bg-highlight/10\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classNameLoader",
+              "text": "\n    classNameLoader=\"text-blue-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classNameContainer",
+                "classNameLoader",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,265 @@
+{
+  "components": {
+    "input-button": {
+      "id": "input-button",
+      "name": "Button",
+      "path": "./src/stories/components/button/Button.stories.tsx",
+      "import": "import { Button } from '@internxt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "input-button--primary": {
+          "id": "input-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button onClick={fn()} variant=\"primary\">Button</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Button"
+            },
+            "</Button>;"
+          ]
+        },
+        "input-button--secondary": {
+          "id": "input-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <Button onClick={fn()} variant=\"secondary\">\n    Button\n  </Button>\n);",
+          "template": [
+            "const Secondary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "input-button--tertiary": {
+          "id": "input-button--tertiary",
+          "name": "Tertiary",
+          "snippet": "const Tertiary = () => (\n  <Button onClick={fn()} variant=\"tertiary\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Tertiary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"tertiary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "input-button--ghost": {
+          "id": "input-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = () => <Button onClick={fn()} variant=\"ghost\">Button</Button>;",
+          "template": [
+            "const Ghost = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Button"
+            },
+            "</Button>;"
+          ]
+        },
+        "input-button--destructive": {
+          "id": "input-button--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => (\n  <Button onClick={fn()} variant=\"destructive\">\n    Button\n  </Button>\n);",
+          "template": [
+            "const Destructive = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"destructive\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "input-button--loading": {
+          "id": "input-button--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <Button onClick={fn()} variant=\"primary\" loading>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Loading = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "loading",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

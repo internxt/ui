@@ -1,0 +1,161 @@
+{
+  "components": {
+    "input-radio-button": {
+      "id": "input-radio-button",
+      "path": "./src/stories/components/radioButton/RadioButton.stories.ts",
+      "name": "RadioButton",
+      "description": "RadioButton component\n\nA custom radio button component that allows the user to select one option from a group of choices.",
+      "jsDocTags": {
+        "property": [
+          "{boolean} checked\n- Determines whether the radio button is selected (checked) or not. If true, the radio button appears active.",
+          "{string} [id]\n- The unique identifier for the radio button element. Useful for associating labels or customizing the radio button.",
+          "{boolean} [disabled]\n- If true, disables the radio button, making it unclickable and visually indicating its inactive state.",
+          "{(e?: unknown) => void} onClick\n- A callback function triggered when the radio button is clicked.\nCan be used to handle custom behavior when the button is selected."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "RadioButton",
+        "exportName": "RadioButton",
+        "filePath": "src/components/input/radioButton/index.ts",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioButtonProps",
+              "fileName": "src/components/input/radioButton/RadioButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioButtonProps",
+                "fileName": "src/components/input/radioButton/RadioButton.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioButtonProps",
+              "fileName": "src/components/input/radioButton/RadioButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioButtonProps",
+                "fileName": "src/components/input/radioButton/RadioButton.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioButtonProps",
+              "fileName": "src/components/input/radioButton/RadioButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioButtonProps",
+                "fileName": "src/components/input/radioButton/RadioButton.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": true,
+            "type": {
+              "name": "(e?: unknown) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioButtonProps",
+              "fileName": "src/components/input/radioButton/RadioButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioButtonProps",
+                "fileName": "src/components/input/radioButton/RadioButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(e?: unknown) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e?: unknown) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "input-textarea": {
+      "id": "input-textarea",
+      "name": "TextArea",
+      "path": "./src/stories/components/textArea/TextArea.stories.tsx",
+      "import": "import { TextArea } from '@internxt/ui';",
+      "stories": {
+        "input-textarea--accent-color-default": {
+          "id": "input-textarea--accent-color-default",
+          "name": "Accent Color Default",
+          "snippet": "const AccentColorDefault = () => <TextArea />;",
+          "template": [
+            "const AccentColorDefault = () => <TextArea",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-textarea--accent-color-red": {
+          "id": "input-textarea--accent-color-red",
+          "name": "Accent Color Red",
+          "snippet": "const AccentColorRed = () => <TextArea accentColor=\"red\" />;",
+          "template": [
+            "const AccentColorRed = () => <TextArea",
+            {
+              "kind": "attr",
+              "arg": "accentColor",
+              "text": " accentColor=\"red\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accentColor"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

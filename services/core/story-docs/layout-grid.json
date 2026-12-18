@@ -1,0 +1,32 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "path": "./src/stories/components/grid/Grid.stories.tsx",
+      "import": "import { Grid } from '@internxt/ui';",
+      "stories": {
+        "layout-grid--default": {
+          "id": "layout-grid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Grid>\n  {Array.from({ length: 12 }).map((_, index) => (\n    <div\n      key={index}\n      className=\"flex items-center justify-center rounded-lg bg-gray-10 p-6 text-sm font-medium text-gray-80 shadow-sm\"\n    >\n      Grid Item {index + 1}\n    </div>\n  ))}\n</Grid>;",
+          "template": [
+            "const Default = () => <Grid",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  {Array.from({ length: 12 }).map((_, index) => (\n    <div\n      key={index}\n      className=\"flex items-center justify-center rounded-lg bg-gray-10 p-6 text-sm font-medium text-gray-80 shadow-sm\"\n    >\n      Grid Item {index + 1}\n    </div>\n  ))}\n</Grid>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

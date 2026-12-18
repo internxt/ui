@@ -1,0 +1,159 @@
+{
+  "components": {
+    "overlay-transparentmodal": {
+      "id": "overlay-transparentmodal",
+      "name": "TransparentModal",
+      "path": "./src/stories/components/modalTransparent/TransparentModal.stories.tsx",
+      "import": "import { Button, TransparentModal } from '@internxt/ui';",
+      "stories": {
+        "overlay-transparentmodal--default": {
+          "id": "overlay-transparentmodal--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => <TransparentModal\n  disableBackdrop={false}\n  isOpen={false}\n  className={baseModalStyles.className}\n>\n  <div className=\"flex flex-col h-full text-white justify-between\">\n    <h2 className=\"text-xl font-semibold\">Modal Title</h2>\n    <Button onClick={args.onClose} className=\"w-full bg-white/10 hover:bg-white/20 transition-colors\">\n      Close Modal\n    </Button>\n  </div>\n</TransparentModal>;",
+          "template": [
+            "const Default = (args) => <TransparentModal",
+            {
+              "kind": "attr",
+              "arg": "disableBackdrop",
+              "text": "\n  disableBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n  isOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className={baseModalStyles.className}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disableBackdrop",
+                "isOpen",
+                "className",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <div className=\"flex flex-col h-full text-white justify-between\">\n    <h2 className=\"text-xl font-semibold\">Modal Title</h2>\n    <Button",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "name": "onClick",
+              "text": " onClick={args.onClose}",
+              "space": " "
+            },
+            " className=\"w-full bg-white/10 hover:bg-white/20 transition-colors\">\n      Close Modal\n    </Button>\n  </div>\n</TransparentModal>;"
+          ],
+          "warning": "Incomplete snippet: `baseModalStyles` could not be resolved statically."
+        },
+        "overlay-transparentmodal--with-form": {
+          "id": "overlay-transparentmodal--with-form",
+          "name": "With Form",
+          "snippet": "const WithForm = (args) => <TransparentModal\n  disableBackdrop={false}\n  isOpen={false}\n  className=\"p-4\"\n>\n  <div className=\"flex flex-col h-full text-white space-y-7\">\n    <h2 className=\"text-xl font-semibold\">Sign In</h2>\n    <div className=\"flex-1 space-y-7\">\n      <input\n        type=\"email\"\n        placeholder=\"Email\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n      <input\n        type=\"password\"\n        placeholder=\"Password\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n    </div>\n    <Button onClick={args.onClose} className=\"w-full bg-white/10 hover:bg-white/20 transition-colors\">\n      Sign In\n    </Button>\n  </div>\n</TransparentModal>;",
+          "template": [
+            "const WithForm = (args) => <TransparentModal",
+            {
+              "kind": "attr",
+              "arg": "disableBackdrop",
+              "text": "\n  disableBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n  isOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"p-4\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disableBackdrop",
+                "isOpen",
+                "className",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <div className=\"flex flex-col h-full text-white space-y-7\">\n    <h2 className=\"text-xl font-semibold\">Sign In</h2>\n    <div className=\"flex-1 space-y-7\">\n      <input\n        type=\"email\"\n        placeholder=\"Email\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n      <input\n        type=\"password\"\n        placeholder=\"Password\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n    </div>\n    <Button",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "name": "onClick",
+              "text": " onClick={args.onClose}",
+              "space": " "
+            },
+            " className=\"w-full bg-white/10 hover:bg-white/20 transition-colors\">\n      Sign In\n    </Button>\n  </div>\n</TransparentModal>;"
+          ]
+        },
+        "overlay-transparentmodal--meeting-join": {
+          "id": "overlay-transparentmodal--meeting-join",
+          "name": "Meeting Join",
+          "snippet": "const MeetingJoin = (args) => <TransparentModal\n  disableBackdrop={false}\n  isOpen={false}\n  className={meetModalStyles.className}\n>\n  <div className=\"flex flex-col h-full text-white space-y-4\">\n    <h2 className=\"text-xl font-semibold\">Join Meeting</h2>\n    <div className=\"flex-1 mt-7 space-y-7\">\n      <input\n        type=\"text\"\n        placeholder=\"Enter your name\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n    </div>\n    <Button onClick={args.onClose} variant=\"primary\">\n      Join Meeting\n    </Button>\n  </div>\n</TransparentModal>;",
+          "template": [
+            "const MeetingJoin = (args) => <TransparentModal",
+            {
+              "kind": "attr",
+              "arg": "disableBackdrop",
+              "text": "\n  disableBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n  isOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className={meetModalStyles.className}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disableBackdrop",
+                "isOpen",
+                "className",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <div className=\"flex flex-col h-full text-white space-y-4\">\n    <h2 className=\"text-xl font-semibold\">Join Meeting</h2>\n    <div className=\"flex-1 mt-7 space-y-7\">\n      <input\n        type=\"text\"\n        placeholder=\"Enter your name\"\n        className=\"w-full p-2 rounded-lg bg-white/10 border border-white/15 focus:outline-none focus:border-white/30\"\n      />\n    </div>\n    <Button",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "name": "onClick",
+              "text": " onClick={args.onClose}",
+              "space": " "
+            },
+            " variant=\"primary\">\n      Join Meeting\n    </Button>\n  </div>\n</TransparentModal>;"
+          ],
+          "warning": "Incomplete snippet: `meetModalStyles` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

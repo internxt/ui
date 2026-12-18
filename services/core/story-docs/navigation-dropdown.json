@@ -1,0 +1,135 @@
+{
+  "components": {
+    "navigation-dropdown": {
+      "id": "navigation-dropdown",
+      "name": "Dropdown",
+      "path": "./src/stories/components/dropdown/Dropdown.stories.tsx",
+      "import": "import { DotsThree } from '@phosphor-icons/react';\nimport { Dropdown } from '@internxt/ui';",
+      "stories": {
+        "navigation-dropdown--right-align": {
+          "id": "navigation-dropdown--right-align",
+          "name": "Right Align",
+          "snippet": "const RightAlign = () => (\n  <Dropdown\n    classMenuItems=\"mt-1 w-max rounded-md border border-gray-10 bg-surface dark:bg-gray-5 py-1.5\"\n    options={[\n      { text: 'Option 1', onClick: () => alert('Option 1 selected') },\n      { text: 'Option 2', onClick: () => alert('Option 2 selected') },\n    ]}\n    menuItems={[\n      <div onClick={() => alert('Item 1 selected')}>{'Item 1'}</div>,\n      <div onClick={() => alert('Item 2 selected')}>{'Item 2'}</div>,\n    ]}\n    dropdownActionsContext={[\n      {\n        name: 'Action 1',\n        action: () => {\n          alert('Launched action 1');\n        },\n      },\n      { name: 'Action 2', action: () => alert('Launched action 2') },\n      { separator: true },\n      { name: 'Action 3', action: () => alert('Launched action 3') },\n    ]}\n    openDirection=\"right\"\n  >\n    <DotsThree size={24} className=\"text-gray-800 dark:text-white\" weight=\"bold\" />\n  </Dropdown>\n);",
+          "template": [
+            "const RightAlign = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "classMenuItems",
+              "text": "\n    classMenuItems=\"mt-1 w-max rounded-md border border-gray-10 bg-surface dark:bg-gray-5 py-1.5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { text: 'Option 1', onClick: () => alert('Option 1 selected') },\n      { text: 'Option 2', onClick: () => alert('Option 2 selected') },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuItems",
+              "text": "\n    menuItems={[\n      <div onClick={() => alert('Item 1 selected')}>{'Item 1'}</div>,\n      <div onClick={() => alert('Item 2 selected')}>{'Item 2'}</div>,\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dropdownActionsContext",
+              "text": "\n    dropdownActionsContext={[\n      {\n        name: 'Action 1',\n        action: () => {\n          alert('Launched action 1');\n        },\n      },\n      { name: 'Action 2', action: () => alert('Launched action 2') },\n      { separator: true },\n      { name: 'Action 3', action: () => alert('Launched action 3') },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "openDirection",
+              "text": "\n    openDirection=\"right\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classMenuItems",
+                "options",
+                "menuItems",
+                "dropdownActionsContext",
+                "openDirection",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DotsThree size={24} className=\"text-gray-800 dark:text-white\" weight=\"bold\" />",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "navigation-dropdown--left-align": {
+          "id": "navigation-dropdown--left-align",
+          "name": "Left Align",
+          "snippet": "const LeftAlign = () => (\n  <Dropdown\n    classMenuItems=\"mt-1 w-max rounded-md border border-gray-10 bg-surface dark:bg-gray-5 py-1.5\"\n    options={[\n      { text: 'Option 1', onClick: () => alert('Option 1 selected') },\n      { text: 'Option 2', onClick: () => alert('Option 2 selected') },\n    ]}\n    menuItems={[\n      <div onClick={() => alert('Item 1 selected')}>{'Item 1'}</div>,\n      <div onClick={() => alert('Item 2 selected')}>{'Item 2'}</div>,\n    ]}\n    dropdownActionsContext={[\n      {\n        name: 'Action 1',\n        action: () => {\n          alert('Launched action 1');\n        },\n      },\n      { name: 'Action 2', action: () => alert('Launched action 2') },\n      { separator: true },\n      { name: 'Action 3', action: () => alert('Launched action 3') },\n    ]}\n    openDirection=\"left\"\n  >\n    <DotsThree size={24} className=\"text-gray-800 dark:text-white\" weight=\"bold\" />\n  </Dropdown>\n);",
+          "template": [
+            "const LeftAlign = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "classMenuItems",
+              "text": "\n    classMenuItems=\"mt-1 w-max rounded-md border border-gray-10 bg-surface dark:bg-gray-5 py-1.5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { text: 'Option 1', onClick: () => alert('Option 1 selected') },\n      { text: 'Option 2', onClick: () => alert('Option 2 selected') },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menuItems",
+              "text": "\n    menuItems={[\n      <div onClick={() => alert('Item 1 selected')}>{'Item 1'}</div>,\n      <div onClick={() => alert('Item 2 selected')}>{'Item 2'}</div>,\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dropdownActionsContext",
+              "text": "\n    dropdownActionsContext={[\n      {\n        name: 'Action 1',\n        action: () => {\n          alert('Launched action 1');\n        },\n      },\n      { name: 'Action 2', action: () => alert('Launched action 2') },\n      { separator: true },\n      { name: 'Action 3', action: () => alert('Launched action 3') },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "openDirection",
+              "text": "\n    openDirection=\"left\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "classMenuItems",
+                "options",
+                "menuItems",
+                "dropdownActionsContext",
+                "openDirection",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DotsThree size={24} className=\"text-gray-800 dark:text-white\" weight=\"bold\" />",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "overlay-contextmenu": {
+      "id": "overlay-contextmenu",
+      "name": "ContextMenuWithNotifications",
+      "path": "./src/stories/components/contextMenu/ContextMenu.stories.tsx",
+      "import": "import { Button, ContextMenu } from '@internxt/ui';",
+      "stories": {
+        "overlay-contextmenu--default-context-menu": {
+          "id": "overlay-contextmenu--default-context-menu",
+          "name": "Default Context Menu",
+          "snippet": "const DefaultContextMenu = () => <ContextMenuWithNotifications\n  item=\"Sample Item\"\n  openedFromRightClick={false}\n  isContextMenuCutOff={false}\n/>;",
+          "template": [
+            "const DefaultContextMenu = () => <ContextMenuWithNotifications",
+            {
+              "kind": "attr",
+              "arg": "item",
+              "text": "\n  item=\"Sample Item\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "openedFromRightClick",
+              "text": "\n  openedFromRightClick={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isContextMenuCutOff",
+              "text": "\n  isContextMenuCutOff={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "item",
+                "openedFromRightClick",
+                "isContextMenuCutOff"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

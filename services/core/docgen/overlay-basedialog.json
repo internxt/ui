@@ -1,0 +1,516 @@
+{
+  "components": {
+    "overlay-basedialog": {
+      "id": "overlay-basedialog",
+      "path": "./src/stories/components/baseDialog/BaseDialog.stories.tsx",
+      "name": "BaseDialog",
+      "description": "BaseDialog component",
+      "jsDocTags": {
+        "property": [
+          "{boolean} isOpen\n- Controls whether the dialog is open or closed. If true, the dialog is visible.",
+          "{string} [title]\n- The title of the dialog, displayed at the top of the dialog box.",
+          "{boolean} [hideCloseButton]\n- If true, hides the close button (X icon) in the top right corner of the dialog.",
+          "{string} [subTitle]\n- A subtitle for the dialog, displayed below the title.",
+          "{boolean} [dialogRounded]\n- If true, applies a more rounded corner style to the dialog.",
+          "{JSX.Element | JSX.Element[]} children\n- The content to be displayed inside the dialog. Can be a single JSX element or an array of elements.",
+          "{string} [classes]\n- Custom classes for the outermost container of the dialog. Allows additional styling like margins or padding.",
+          "{string} [titleClasses]\n- Custom classes for styling the title element. Can modify font size, weight, etc.",
+          "{string} [panelClasses]\n- Custom classes for the main dialog panel, where the content is displayed.",
+          "{string} [closeClass]\n- Custom classes for the close button, allowing for customization of the button's appearance.",
+          "{IconWeight} [weightIcon]\n- Controls the thickness of the close button icon (X). Options range from \"thin\" to \"bold\".",
+          "{string} [bgColor]\n- Custom background color for the dialog. Defaults to a light surface color if not provided.",
+          "{() => void} onClose\n- Callback function triggered when the close button or overlay is clicked, used to close the dialog."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "BaseDialog",
+        "exportName": "BaseDialog",
+        "filePath": "src/components/overlay/baseDialog/index.ts",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "hideCloseButton": {
+            "name": "hideCloseButton",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "subTitle": {
+            "name": "subTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "dialogRounded": {
+            "name": "dialogRounded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "Element | Element[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "classes": {
+            "name": "classes",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "titleClasses": {
+            "name": "titleClasses",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "panelClasses": {
+            "name": "panelClasses",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "closeClass": {
+            "name": "closeClass",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "weightIcon": {
+            "name": "weightIcon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"thin\" | \"light\" | \"regular\" | \"bold\" | \"fill\" | \"duotone\"",
+              "value": [
+                {
+                  "value": "\"thin\""
+                },
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"regular\""
+                },
+                {
+                  "value": "\"bold\""
+                },
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"duotone\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "bgColor": {
+            "name": "bgColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          },
+          "dataTest": {
+            "name": "dataTest",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseDialogProps",
+              "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseDialogProps",
+                "fileName": "src/components/overlay/baseDialog/BaseDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hideCloseButton": {
+          "name": "hideCloseButton",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "subTitle": {
+          "name": "subTitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "dialogRounded": {
+          "name": "dialogRounded",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Element | Element[]"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | Element[]"
+            }
+          }
+        },
+        "classes": {
+          "name": "classes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "titleClasses": {
+          "name": "titleClasses",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "panelClasses": {
+          "name": "panelClasses",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "closeClass": {
+          "name": "closeClass",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "weightIcon": {
+          "name": "weightIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"thin\" | \"light\" | \"regular\" | \"bold\" | \"fill\" | \"duotone\"",
+            "name": "enum",
+            "value": [
+              "thin",
+              "light",
+              "regular",
+              "bold",
+              "fill",
+              "duotone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"thin\" | \"light\" | \"regular\" | \"bold\" | \"fill\" | \"duotone\""
+            }
+          }
+        },
+        "bgColor": {
+          "name": "bgColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "dataTest": {
+          "name": "dataTest",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

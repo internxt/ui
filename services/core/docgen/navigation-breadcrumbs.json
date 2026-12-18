@@ -1,0 +1,458 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "path": "./src/stories/components/breadcrumbs/breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "description": "Breadcrumbs component",
+      "jsDocTags": {
+        "property": [
+          "{BreadcrumbItemData[]} items\n- Array of breadcrumb items to be displayed, each containing a label, icon, and other related properties.",
+          "{string} [rootBreadcrumbItemDataCy]\n- Custom `data-cy` attribute  applied to the root breadcrumb item.",
+          "{Function} [menu]\n- Optional custom menu component for rendering a dropdown menu for breadcrumb items that need additional actions\nor options.",
+          "{Object[]} namePath\n- Array of objects representing the path and UUID of the breadcrumb item, used for handling navigation or selection.",
+          "{boolean} isSomeItemSelected\n- If true, indicates that some breadcrumb items are selected, affecting the display and behavior of the breadcrumbs.",
+          "{any[]} selectedItems\n- Array of selected breadcrumb items, used to manage the selection state and related actions.",
+          "{Function} onItemDropped\n- Callback function that is triggered when a breadcrumb item is dropped, used for handling drag-and-drop operations.",
+          "{Function} canItemDrop\n- Determines if a breadcrumb item can be dropped. Used for validating drop actions in the drag-and-drop interaction.",
+          "{FunctionComponent<SVGProps<SVGSVGElement>>} [itemComponent]\n- Optional custom component for rendering icons or other visual elements inside each breadcrumb item.",
+          "{string[]} acceptedTypes\n- Array of accepted drag-and-drop types for breadcrumb items,\nspecifying what types of items can be dragged and dropped.",
+          "{Dispatch} dispatch\n- The Redux dispatch function for dispatching actions related to the breadcrumb items.",
+          "{Functiodn} useDrop\n- Hook for dnd."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/components/navigation/breadcrumbs/index.ts",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "BreadcrumbItemData[]",
+              "element": {
+                "name": "BreadcrumbItemData"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "rootBreadcrumbItemDataCy": {
+            "name": "rootBreadcrumbItemDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "menu": {
+            "name": "menu",
+            "required": false,
+            "type": {
+              "name": "(props: BreadcrumbsMenuProps) => Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "namePath": {
+            "name": "namePath",
+            "required": true,
+            "type": {
+              "name": "{ name: string; uuid: string; }[]",
+              "element": {
+                "name": "{ name: string; uuid: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "isSomeItemSelected": {
+            "name": "isSomeItemSelected",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "selectedItems": {
+            "name": "selectedItems",
+            "required": true,
+            "type": {
+              "name": "U[]",
+              "element": {
+                "name": "U"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "onItemDropped": {
+            "name": "onItemDropped",
+            "required": true,
+            "type": {
+              "name": "(item: BreadcrumbItemData, namePath: { name: string; uuid: string; }[], isSomeItemSelected: boolean, selectedItems: U[], dispatch: T) => (draggedItem: U, monitor: DropTargetMonitor<...>) => Promise<...>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "canItemDrop": {
+            "name": "canItemDrop",
+            "required": true,
+            "type": {
+              "name": "(item: BreadcrumbItemData) => (draggedItem: U, monitor: DropTargetMonitor<unknown, unknown>) => boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "itemComponent": {
+            "name": "itemComponent",
+            "required": false,
+            "type": {
+              "name": "FunctionComponent<SVGProps<SVGSVGElement>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "acceptedTypes": {
+            "name": "acceptedTypes",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "dispatch": {
+            "name": "dispatch",
+            "required": true,
+            "type": {
+              "name": "Dispatch<AnyAction>",
+              "declared": "T"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "useDrop": {
+            "name": "useDrop",
+            "required": true,
+            "type": {
+              "name": "<DragObject = unknown, DropResult = unknown, CollectedProps = unknown>(specArg: FactoryOrInstance<DropTargetHookSpec<DragObject, DropResult, CollectedProps>>, deps?: unknown[] | undefined) => [...]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/navigation/breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends Dispatch, U"
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BreadcrumbItemData[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbItemData"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BreadcrumbItemData[]"
+            }
+          }
+        },
+        "rootBreadcrumbItemDataCy": {
+          "name": "rootBreadcrumbItemDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "menu": {
+          "name": "menu",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: BreadcrumbsMenuProps) => Element"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: BreadcrumbsMenuProps) => Element"
+            }
+          }
+        },
+        "namePath": {
+          "name": "namePath",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ name: string; uuid: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ name: string; uuid: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ name: string; uuid: string; }[]"
+            }
+          }
+        },
+        "isSomeItemSelected": {
+          "name": "isSomeItemSelected",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selectedItems": {
+          "name": "selectedItems",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "U[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "U"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "U[]"
+            }
+          }
+        },
+        "onItemDropped": {
+          "name": "onItemDropped",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(item: BreadcrumbItemData, namePath: { name: string; uuid: string; }[], isSomeItemSelected: boolean, selectedItems: U[], dispatch: T) => (draggedItem: U, monitor: DropTargetMonitor<...>) => Promise<...>"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: BreadcrumbItemData, namePath: { name: string; uuid: string; }[], isSomeItemSelected: boolean, selectedItems: U[], dispatch: T) => (draggedItem: U, monitor: DropTargetMonitor<...>) => Promise<...>"
+            }
+          }
+        },
+        "canItemDrop": {
+          "name": "canItemDrop",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(item: BreadcrumbItemData) => (draggedItem: U, monitor: DropTargetMonitor<unknown, unknown>) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: BreadcrumbItemData) => (draggedItem: U, monitor: DropTargetMonitor<unknown, unknown>) => boolean"
+            }
+          }
+        },
+        "itemComponent": {
+          "name": "itemComponent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FunctionComponent<SVGProps<SVGSVGElement>>"
+          },
+          "table": {
+            "type": {
+              "summary": "FunctionComponent<SVGProps<SVGSVGElement>>"
+            }
+          }
+        },
+        "acceptedTypes": {
+          "name": "acceptedTypes",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "dispatch": {
+          "name": "dispatch",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Dispatch<AnyAction>"
+          },
+          "table": {
+            "type": {
+              "summary": "Dispatch<AnyAction>"
+            }
+          }
+        },
+        "useDrop": {
+          "name": "useDrop",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "<DragObject = unknown, DropResult = unknown, CollectedProps = unknown>(specArg: FactoryOrInstance<DropTargetHookSpec<DragObject, DropResult, CollectedProps>>, deps?: unknown[] | undefined) => [...]"
+          },
+          "table": {
+            "type": {
+              "summary": "<DragObject = unknown, DropResult = unknown, CollectedProps = unknown>(specArg: FactoryOrInstance<DropTargetHookSpec<DragObject, DropResult, CollectedProps>>, deps?: unknown[] | undefined) => [...]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

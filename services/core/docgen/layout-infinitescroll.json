@@ -1,0 +1,230 @@
+{
+  "components": {
+    "layout-infinitescroll": {
+      "id": "layout-infinitescroll",
+      "path": "./src/stories/components/infiniteScroll/InfiniteScroll.stories.tsx",
+      "name": "InfiniteScroll",
+      "description": "InfiniteScroll component",
+      "jsDocTags": {
+        "param": [
+          "{InfiniteScrollProps} props - The properties of the component."
+        ],
+        "property": [
+          "{ReactNode} children\n- The child components or elements to be rendered inside the scrollable container.",
+          "{() => void} handleNextPage\n- A callback function that is triggered when the user reaches the bottom of the container\nand more items need to be loaded.",
+          "{boolean | undefined} hasMoreItems\n- A flag indicating whether there are more items to load. If `false`, the loader will not be shown,\nand no more items will be fetched.",
+          "{React.ReactNode} loader\n- The content to be shown as a loader while waiting for more items to load.",
+          "{string} [scrollableTarget]\n- An optional ID of the scrollable container that will be observed for scroll events.\nIf not provided, the default behavior is to observe the entire window.",
+          "{string} [classNameLoader]\n- An optional custom class name for the loader element, used to style the loader component."
+        ],
+        "returns": [
+          "{JSX.Element}\n- A JSX element containing the children with the loader attached to the last item, if there are more items to load.\n\nThe component uses the `IntersectionObserver` API to detect when the loader element (at the bottom of the list)\ncomes into view. When this happens, it triggers the `handleNextPage` callback to load the next set of items.\nIt also shows the loader element only when there are more items to load (`hasMoreItems` is `true`)."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "InfiniteScroll",
+        "exportName": "InfiniteScroll",
+        "filePath": "src/components/layout/infiniteScroll/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          },
+          "handleNextPage": {
+            "name": "handleNextPage",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          },
+          "hasMoreItems": {
+            "name": "hasMoreItems",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          },
+          "loader": {
+            "name": "loader",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          },
+          "scrollableTarget": {
+            "name": "scrollableTarget",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          },
+          "classNameLoader": {
+            "name": "classNameLoader",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InfiniteScrollProps",
+              "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InfiniteScrollProps",
+                "fileName": "src/components/layout/infiniteScroll/InfiniteScroll.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "handleNextPage": {
+          "name": "handleNextPage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "hasMoreItems": {
+          "name": "hasMoreItems",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "loader": {
+          "name": "loader",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "scrollableTarget": {
+          "name": "scrollableTarget",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classNameLoader": {
+          "name": "classNameLoader",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "components": {
+    "overlay-modal": {
+      "id": "overlay-modal",
+      "name": "Modal",
+      "path": "./src/stories/components/modal/Modal.stories.tsx",
+      "import": "import { Button, Modal } from '@internxt/ui';",
+      "stories": {
+        "overlay-modal--modal-example": {
+          "id": "overlay-modal--modal-example",
+          "name": "Modal Example",
+          "snippet": "const ModalExample = (args) => <Modal\n  isOpen={false}\n  maxWidth=\"max-w-sm\"\n  width=\"w-full\"\n  className=\"p-5\"\n  preventClosing={false}\n>\n  <div className=\"text-center\">\n    <h2 className=\"text-lg font-semibold\">Title</h2>\n    <p className=\"mt-2\">This is an example.</p>\n\n    <Button className=\"mt-4 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700\" onClick={args.onClose}>\n      Close\n    </Button>\n  </div>\n</Modal>;",
+          "template": [
+            "const ModalExample = (args) => <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n  isOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n  maxWidth=\"max-w-sm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width=\"w-full\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"p-5\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "preventClosing",
+              "text": "\n  preventClosing={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "maxWidth",
+                "width",
+                "className",
+                "preventClosing",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <div className=\"text-center\">\n    <h2 className=\"text-lg font-semibold\">Title</h2>\n    <p className=\"mt-2\">This is an example.</p>\n\n    <Button className=\"mt-4 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700\"",
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "name": "onClick",
+              "text": " onClick={args.onClose}",
+              "space": " "
+            },
+            ">\n      Close\n    </Button>\n  </div>\n</Modal>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

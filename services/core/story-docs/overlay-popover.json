@@ -1,0 +1,59 @@
+{
+  "components": {
+    "overlay-popover": {
+      "id": "overlay-popover",
+      "name": "Popover",
+      "path": "./src/stories/components/popover/Popover.stories.tsx",
+      "import": "import { Button, Popover } from '@internxt/ui';\nimport { UserCircle } from '@phosphor-icons/react';",
+      "stories": {
+        "overlay-popover--popover-example": {
+          "id": "overlay-popover--popover-example",
+          "name": "Popover Example",
+          "snippet": "const PopoverExample = () => (\n  <Popover\n    childrenButton={<button className=\"text-gray-800 p-2 rounded-full border border-gray-300\">\n      <UserCircle size={24} className=\"text-gray-800 dark:text-white\" />\n    </button>}\n    panel={(closePopover: () => void) => (\n      <div className=\"p-4 text-sm\">\n        <p className=\"mb-2\">This is the popover content.</p>\n        <Button onClick={closePopover} className=\"mt-2 text-blue-500 hover:text-blue-700\">\n          Close\n        </Button>\n      </div>\n    )}\n    className=\"\"\n    classButton=\"\"\n  />\n);",
+          "template": [
+            "const PopoverExample = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "childrenButton",
+              "text": "\n    childrenButton={<button className=\"text-gray-800 p-2 rounded-full border border-gray-300\">\n      <UserCircle size={24} className=\"text-gray-800 dark:text-white\" />\n    </button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "panel",
+              "text": "\n    panel={(closePopover: () => void) => (\n      <div className=\"p-4 text-sm\">\n        <p className=\"mb-2\">This is the popover content.</p>\n        <Button onClick={closePopover} className=\"mt-2 text-blue-500 hover:text-blue-700\">\n          Close\n        </Button>\n      </div>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classButton",
+              "text": "\n    classButton=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "childrenButton",
+                "panel",
+                "className",
+                "classButton"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

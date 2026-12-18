@@ -1,0 +1,92 @@
+{
+  "components": {
+    "layout-header": {
+      "id": "layout-header",
+      "name": "Header",
+      "path": "./src/stories/components/header/Header.stories.tsx",
+      "import": "import { Button, Header } from '@internxt/ui';",
+      "stories": {
+        "layout-header--test-header": {
+          "id": "layout-header--test-header",
+          "name": "Test Header",
+          "snippet": "const TestHeader = () => (\n  <Header\n    leftContent={<div className=\"flex items-center space-x-2 h-12 rounded-2xl border border-white/10 bg-black/50 p-2\">\n      <img src={IMAGE_SRC} alt=\"X Meet Logo\" className=\"h-7 w-7\" />\n      <span className=\"text-gray-400 font-semibold\">Meet</span>\n      <span className=\"text-xs text-yellow px-1 py-0.5 rounded bg-gray-800\">BETA</span>\n    </div>}\n    rightContent={<div className=\"flex space-x-2 flex-row\">\n      <Button variant=\"primary\" className=\"text-gray-300\">\n        Log in\n      </Button>\n      <Button variant=\"secondary\" className=\"bg-blue-600\">\n        Sign up\n      </Button>\n    </div>}\n    className=\"px-4 py-3\"\n  />\n);",
+          "template": [
+            "const TestHeader = () => (\n  <Header",
+            {
+              "kind": "attr",
+              "arg": "leftContent",
+              "text": "\n    leftContent={<div className=\"flex items-center space-x-2 h-12 rounded-2xl border border-white/10 bg-black/50 p-2\">\n      <img src={IMAGE_SRC} alt=\"X Meet Logo\" className=\"h-7 w-7\" />\n      <span className=\"text-gray-400 font-semibold\">Meet</span>\n      <span className=\"text-xs text-yellow px-1 py-0.5 rounded bg-gray-800\">BETA</span>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightContent",
+              "text": "\n    rightContent={<div className=\"flex space-x-2 flex-row\">\n      <Button variant=\"primary\" className=\"text-gray-300\">\n        Log in\n      </Button>\n      <Button variant=\"secondary\" className=\"bg-blue-600\">\n        Sign up\n      </Button>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"px-4 py-3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "leftContent",
+                "rightContent",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `IMAGE_SRC` could not be resolved statically."
+        },
+        "layout-header--custom-header": {
+          "id": "layout-header--custom-header",
+          "name": "Custom Header",
+          "snippet": "const CustomHeader = () => (\n  <Header\n    className=\"border-b p-4\"\n    leftContent={<div className=\"flex items-center space-x-4\">\n      <span className=\"text-xl font-bold text-gray-900\">My App</span>\n      <nav className=\"hidden md:flex space-x-4\">\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Home\n        </a>\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Features\n        </a>\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Pricing\n        </a>\n      </nav>\n    </div>}\n    rightContent={<div className=\"flex items-center space-x-4\">\n      <Button variant=\"secondary\" className=\"border-gray-300\">\n        Contact\n      </Button>\n      <Button variant=\"primary\" className=\"bg-indigo-600\">\n        Get Started\n      </Button>\n    </div>}\n  />\n);",
+          "template": [
+            "const CustomHeader = () => (\n  <Header",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"border-b p-4\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftContent",
+              "text": "\n    leftContent={<div className=\"flex items-center space-x-4\">\n      <span className=\"text-xl font-bold text-gray-900\">My App</span>\n      <nav className=\"hidden md:flex space-x-4\">\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Home\n        </a>\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Features\n        </a>\n        <a href=\"#\" className=\"text-gray-600 hover:text-gray-900\">\n          Pricing\n        </a>\n      </nav>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightContent",
+              "text": "\n    rightContent={<div className=\"flex items-center space-x-4\">\n      <Button variant=\"secondary\" className=\"border-gray-300\">\n        Contact\n      </Button>\n      <Button variant=\"primary\" className=\"bg-indigo-600\">\n        Get Started\n      </Button>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "leftContent",
+                "rightContent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

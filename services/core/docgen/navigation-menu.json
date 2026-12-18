@@ -1,0 +1,285 @@
+{
+  "components": {
+    "navigation-menu": {
+      "id": "navigation-menu",
+      "path": "./src/stories/components/menu/Menu.stories.tsx",
+      "name": "Menu",
+      "description": "Menu component",
+      "jsDocTags": {
+        "template": [
+          "T"
+        ],
+        "param": [
+          "{MenuProps<T>} props - Properties of the Menu component."
+        ],
+        "property": [
+          "{T} [item]\n- Optional item that may be used in menu actions (e.g., data passed for actions).",
+          "{boolean} [isOpen]\n- To know is Menu is visible.",
+          "{MenuItemsType<T>} [menu]\n- Optional array of menu items. Each item can define a separator, title, icon, action, etc.",
+          "{() => void} handleMenuClose\n- Function to close the menu.",
+          "{() => void} [genericEnterKey]\n- Optional callback for when the Enter key is pressed without selecting a menu item.",
+          "{string} [paddingX='px-4']\n- Optional padding for the X axis (horizontal) of each menu item. Defaults to `px-4`.",
+          "{string} [paddingY='py-1.5']\n- Optional padding for the Y axis (vertical) of each menu item. Defaults to `py-1.5`."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered Menu component.\n\nThe component handles key events such as Arrow Down, Arrow Up, and Enter for navigation and action execution.\nIt also supports mouse interactions for hovering and selecting menu items.\n\nEach menu item can have an action, an optional keyboard shortcut, and an icon.\nIf the item is disabled or marked as a title, it won't be clickable.\n\nIt features a dynamic index for item selection, with keyboard and mouse-based navigation."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Menu",
+        "exportName": "Menu",
+        "filePath": "src/components/navigation/menu/index.ts",
+        "props": {
+          "item": {
+            "name": "item",
+            "required": false,
+            "type": {
+              "name": "T"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "menu": {
+            "name": "menu",
+            "required": false,
+            "type": {
+              "name": "MenuItemsType<T>",
+              "element": {
+                "name": "MenuItemType<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "handleMenuClose": {
+            "name": "handleMenuClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "genericEnterKey": {
+            "name": "genericEnterKey",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "paddingX": {
+            "name": "paddingX",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'px-4'"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          },
+          "paddingY": {
+            "name": "paddingY",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'py-1.5'"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/navigation/menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/navigation/menu/Menu.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T"
+      },
+      "argTypes": {
+        "item": {
+          "name": "item",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "T"
+          },
+          "table": {
+            "type": {
+              "summary": "T"
+            }
+          }
+        },
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "menu": {
+          "name": "menu",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MenuItemsType<T>",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItemType<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MenuItemsType<T>"
+            }
+          }
+        },
+        "handleMenuClose": {
+          "name": "handleMenuClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "genericEnterKey": {
+          "name": "genericEnterKey",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "paddingX": {
+          "name": "paddingX",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'px-4'"
+            }
+          }
+        },
+        "paddingY": {
+          "name": "paddingY",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'py-1.5'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -44,5 +44,5 @@ export interface TrayListProps {
  *
  * @returns {JSX.Element} The rendered TrayList component
  */
-declare const TrayList: ({ mails, selectedEmails, loading, checked, activeEmail, hasMoreItems, emptyState, onMailSelected, onMailChecked, onLoadMore, }: TrayListProps) => import("react/jsx-runtime").JSX.Element;
+declare const TrayList: ({ mails, selectedEmails, loading, checked, activeEmail, hasMoreItems, emptyState, onMailSelected, onMailChecked, onLoadMore, }: TrayListProps) => import('../../../../node_modules/react').JSX.Element;
 export default TrayList;

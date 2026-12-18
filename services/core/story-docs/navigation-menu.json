@@ -1,0 +1,92 @@
+{
+  "components": {
+    "navigation-menu": {
+      "id": "navigation-menu",
+      "name": "Menu",
+      "path": "./src/stories/components/menu/Menu.stories.tsx",
+      "import": "import { Menu } from '@internxt/ui';",
+      "stories": {
+        "navigation-menu--default": {
+          "id": "navigation-menu--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Menu\n    item={{ id: 1, name: 'Sample Item' }}\n    isOpen\n    menu={[\n      { name: 'Title', isTitle: () => true },\n      { separator: true },\n      { name: 'Option 1', action: () => alert('Option 1 selected') },\n      { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected') },\n      { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected') },\n      {\n        name: 'Option 4',\n        action: () => alert('Option 4 selected'),\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "item",
+              "text": "\n    item={{ id: 1, name: 'Sample Item' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menu",
+              "text": "\n    menu={[\n      { name: 'Title', isTitle: () => true },\n      { separator: true },\n      { name: 'Option 1', action: () => alert('Option 1 selected') },\n      { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected') },\n      { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected') },\n      {\n        name: 'Option 4',\n        action: () => alert('Option 4 selected'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "item",
+                "isOpen",
+                "menu"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-menu--with-icons": {
+          "id": "navigation-menu--with-icons",
+          "name": "With Icons",
+          "snippet": "const WithIcons = () => (\n  <Menu\n    item={{ id: 1, name: 'Sample Item' }}\n    isOpen\n    menu={[\n      { name: 'Title', isTitle: () => true },\n      { separator: true },\n      { name: 'Option 1', action: () => alert('Option 1 selected'), icon: ExampleIconCurrent },\n      { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected'), icon: ExampleIconRed },\n      { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected'), icon: ExampleIconBlue },\n      {\n        name: 'Option 4',\n        action: () => alert('Option 4 selected'),\n        icon: ExampleIconGreen,\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const WithIcons = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "item",
+              "text": "\n    item={{ id: 1, name: 'Sample Item' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menu",
+              "text": "\n    menu={[\n      { name: 'Title', isTitle: () => true },\n      { separator: true },\n      { name: 'Option 1', action: () => alert('Option 1 selected'), icon: ExampleIconCurrent },\n      { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected'), icon: ExampleIconRed },\n      { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected'), icon: ExampleIconBlue },\n      {\n        name: 'Option 4',\n        action: () => alert('Option 4 selected'),\n        icon: ExampleIconGreen,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "item",
+                "isOpen",
+                "menu"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `ExampleIconCurrent`, `ExampleIconRed`, `ExampleIconBlue`, `ExampleIconGreen` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

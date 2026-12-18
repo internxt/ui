@@ -6,5 +6,5 @@ export interface TransparentModalProps {
     className?: string;
     disableBackdrop?: boolean;
 }
-declare const TransparentModal: ({ isOpen, onClose, children, className, disableBackdrop }: TransparentModalProps) => import("react/jsx-runtime").JSX.Element | null;
+declare const TransparentModal: ({ isOpen, onClose, children, className, disableBackdrop }: TransparentModalProps) => import('../../../../node_modules/react').JSX.Element | null;
 export default TransparentModal;

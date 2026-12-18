@@ -1,0 +1,253 @@
+{
+  "components": {
+    "input-textarea": {
+      "id": "input-textarea",
+      "path": "./src/stories/components/textArea/TextArea.stories.tsx",
+      "name": "TextArea",
+      "description": "TextArea component",
+      "jsDocTags": {
+        "param": [
+          "{TextAreaComponentProps} props - Properties of the TextArea component."
+        ],
+        "property": [
+          "{boolean} [disabled=false]\n- Optional flag to disable the text area. Defaults to false if not specified.",
+          "{'red'} [accentColor]\n- Optional accent color for the text area.",
+          "{string} [placeholder='']\n- Optional placeholder text that is displayed when the text area is empty.",
+          "{string} [value='']\n- Optional value for the text area. The content inside the text area is controlled by this value.",
+          "{(e: React.ChangeEvent<HTMLTextAreaElement>) => void} [onChange]\n- Optional callback function triggered when the text area value changes. Receives the event object as an argument.",
+          "{string} [name]\n- Optional name attribute for the text area, typically used for form submissions."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered TextArea component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "TextArea",
+        "exportName": "TextArea",
+        "filePath": "src/components/input/textArea/index.ts",
+        "props": {
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          },
+          "accentColor": {
+            "name": "accentColor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"red\"",
+              "value": [
+                {
+                  "value": "\"red\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(e: ChangeEvent<HTMLTextAreaElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextAreaComponentProps",
+              "fileName": "src/components/input/textArea/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaComponentProps",
+                "fileName": "src/components/input/textArea/TextArea.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "accentColor": {
+          "name": "accentColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"red\"",
+            "name": "enum",
+            "value": [
+              "red"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"red\""
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: ChangeEvent<HTMLTextAreaElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: ChangeEvent<HTMLTextAreaElement>) => void"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

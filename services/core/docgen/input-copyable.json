@@ -1,0 +1,208 @@
+{
+  "components": {
+    "input-copyable": {
+      "id": "input-copyable",
+      "path": "./src/stories/components/copyable/Copyable.stories.tsx",
+      "name": "Copyable",
+      "description": "Copyable component",
+      "jsDocTags": {
+        "property": [
+          "{string} [className]\n- Custom classes for the outer container.",
+          "{string} [classText]\n- Custom classes for the selected text.",
+          "{string} text\n- The text content to be displayed and copied to the clipboard.",
+          "{string} copiedText\n- The text to display in the tooltip when the content has been copied.",
+          "{string} copyToClipboardText\n- The text to display in the tooltip when the content can be copied to the clipboard."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Copyable",
+        "exportName": "Copyable",
+        "filePath": "src/components/input/copyable/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "CopyableProps",
+              "fileName": "src/components/input/copyable/Copyable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CopyableProps",
+                "fileName": "src/components/input/copyable/Copyable.tsx"
+              }
+            ]
+          },
+          "classText": {
+            "name": "classText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'select-text text-gray-80'"
+            },
+            "parent": {
+              "name": "CopyableProps",
+              "fileName": "src/components/input/copyable/Copyable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CopyableProps",
+                "fileName": "src/components/input/copyable/Copyable.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CopyableProps",
+              "fileName": "src/components/input/copyable/Copyable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CopyableProps",
+                "fileName": "src/components/input/copyable/Copyable.tsx"
+              }
+            ]
+          },
+          "copiedText": {
+            "name": "copiedText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Copied!'"
+            },
+            "parent": {
+              "name": "CopyableProps",
+              "fileName": "src/components/input/copyable/Copyable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CopyableProps",
+                "fileName": "src/components/input/copyable/Copyable.tsx"
+              }
+            ]
+          },
+          "copyToClipboardText": {
+            "name": "copyToClipboardText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Copy to clipboard'"
+            },
+            "parent": {
+              "name": "CopyableProps",
+              "fileName": "src/components/input/copyable/Copyable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CopyableProps",
+                "fileName": "src/components/input/copyable/Copyable.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "classText": {
+          "name": "classText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'select-text text-gray-80'"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "copiedText": {
+          "name": "copiedText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Copied!'"
+            }
+          }
+        },
+        "copyToClipboardText": {
+          "name": "copyToClipboardText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Copy to clipboard'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

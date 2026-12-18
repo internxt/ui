@@ -1,0 +1,211 @@
+{
+  "components": {
+    "overlay-popover": {
+      "id": "overlay-popover",
+      "path": "./src/stories/components/popover/Popover.stories.tsx",
+      "name": "Popover",
+      "description": "Popover component",
+      "jsDocTags": {
+        "property": [
+          "{ReactNode} childrenButton\n- The content to be displayed inside the trigger button.",
+          "{(closePopover: () => void) => ReactNode} panel\n- A function that returns the content to be displayed inside the popover panel.\nIt receives a `closePopover` function as a parameter, which can be used to programmatically close the popover.",
+          "{string} [className]\n- Additional custom classes for the outermost container of the popover.\nCan be used for positioning or adding custom styles.",
+          "{string} [classButton]\n- Custom classes for the trigger button."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered Popover component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Popover",
+        "exportName": "Popover",
+        "filePath": "src/components/overlay/popover/index.ts",
+        "props": {
+          "childrenButton": {
+            "name": "childrenButton",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/overlay/popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/overlay/popover/Popover.tsx"
+              }
+            ]
+          },
+          "panel": {
+            "name": "panel",
+            "required": true,
+            "type": {
+              "name": "(closePopover: () => void) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/overlay/popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/overlay/popover/Popover.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/overlay/popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/overlay/popover/Popover.tsx"
+              }
+            ]
+          },
+          "classButton": {
+            "name": "classButton",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/overlay/popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/overlay/popover/Popover.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'right'"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/overlay/popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/overlay/popover/Popover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "childrenButton": {
+          "name": "childrenButton",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "panel": {
+          "name": "panel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(closePopover: () => void) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(closePopover: () => void) => ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "classButton": {
+          "name": "classButton",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "'right'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

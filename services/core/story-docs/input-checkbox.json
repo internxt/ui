@@ -1,0 +1,191 @@
+{
+  "components": {
+    "input-checkbox": {
+      "id": "input-checkbox",
+      "name": "Checkbox",
+      "path": "./src/stories/components/checkbox/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@internxt/ui';",
+      "stories": {
+        "input-checkbox--enabled": {
+          "id": "input-checkbox--enabled",
+          "name": "Enabled",
+          "snippet": "const Enabled = () => <Checkbox checked={false} />;",
+          "template": [
+            "const Enabled = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-checkbox--disabled": {
+          "id": "input-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Checkbox checked={false} disabled />;",
+          "template": [
+            "const Disabled = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-checkbox--checked": {
+          "id": "input-checkbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <Checkbox checked />;",
+          "template": [
+            "const Checked = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-checkbox--checked-and-disabled": {
+          "id": "input-checkbox--checked-and-disabled",
+          "name": "Checked And Disabled",
+          "snippet": "const CheckedAndDisabled = () => <Checkbox checked disabled />;",
+          "template": [
+            "const CheckedAndDisabled = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-checkbox--indeterminate": {
+          "id": "input-checkbox--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => <Checkbox checked indeterminate />;",
+          "template": [
+            "const Indeterminate = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": " indeterminate",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "indeterminate"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-checkbox--indeterminate-disabled": {
+          "id": "input-checkbox--indeterminate-disabled",
+          "name": "Indeterminate Disabled",
+          "snippet": "const IndeterminateDisabled = () => <Checkbox indeterminate disabled />;",
+          "template": [
+            "const IndeterminateDisabled = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": " indeterminate",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "indeterminate",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

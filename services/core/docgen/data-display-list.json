@@ -1,0 +1,1028 @@
+{
+  "components": {
+    "data-display-list": {
+      "id": "data-display-list",
+      "path": "./src/stories/components/list/List.stories.tsx",
+      "name": "List",
+      "description": "List component",
+      "jsDocTags": {
+        "property": [
+          "{HeaderProps<T, F>[]} header\n- Array of headers for the list. Each header defines the properties of the columns displayed.",
+          "{string} [checkboxDataCy]\n- Optional `data-cy` attribute used for testing checkboxes in the list.",
+          "{T[]} items\n- Array of items to be displayed in the list. Each item corresponds to the data for each row.",
+          "{(props: T) => JSX.Element}[] itemComposition\n- Array of functions that return JSX elements for rendering each item in the list.",
+          "{T[]} selectedItems\n- Array of selected items.",
+          "{(props: T) => void} [onClick]\n- Optional callback triggered when an item is clicked.",
+          "{(props: T) => void} [onDoubleClick]\n- Optional callback triggered when an item is double-clicked.",
+          "{(props: T) => void} [onEnterPressed]\n- Optional callback triggered when the Enter key is pressed on an item.",
+          "{(changes: { props: T; value: boolean }[]) => void} onSelectedItemsChanged\n- Callback triggered when the selection state of the items changes.",
+          "{boolean} [isLoading]\n- Optional flag indicating if the list is loading. If true, a loading state will be shown.",
+          "{boolean} [forceLoading]\n- Optional flag to force the loading state, even if no items are loading.",
+          "{JSX.Element[]} [skinSkeleton]\n- Optional array of skeleton elements to be displayed while the list is loading.",
+          "{ReactNode} [emptyState]\n- Optional content to display when there are no items in the list and no loading state.",
+          "{() => void} [onNextPage]\n- Optional callback triggered when the user scrolls to load the next page of items.",
+          "{({ field: F; direction: 'ASC' | 'DESC' }) => void} [onOrderByChanged]\n- Optional callback triggered when the user changes the sorting order of the list.",
+          "{{ field: F; direction: 'ASC' | 'DESC' }} [orderBy]\n- Optional object specifying the current sorting state of the list.",
+          "{boolean} [hasMoreItems]\n- Optional flag indicating if there are more items to load.",
+          "{MenuItemsType<T>} [menu]\n- Optional menu items to be displayed for each item in the list.",
+          "{boolean} [displayMenuDiv]\n- Optional flag to control whether the menu is displayed as a separate div.",
+          "{string} [className]\n- Optional CSS class name to apply additional styles to the list container.",
+          "{Array<'selectAll' | 'unselectAll' | 'multiselect' | Array<'delete' & (() => void)>>} [keyboardShortcuts]\n- Optional array of keyboard shortcut actions to be handled.",
+          "{boolean} [disableKeyboardShortcuts]\n- Optional flag to disable keyboard shortcuts for the list.",
+          "{boolean} [disableItemCompositionStyles]\n- Optional flag to disable custom styles for item composition.",
+          "{() => void} [onMouseEnter]\n- Optional callback triggered when the mouse enters the list.",
+          "{() => void} [onMouseLeave]\n- Optional callback triggered when the mouse leaves the list.",
+          "{string} [headerBackgroundColor]\n- Optional background color for the header.",
+          "{(item: T) => string | number} [getItemId]\n- Function returning the unique identity of an item (used for selection, context menu and React keys).\nOptional when `T` has a required `id`, in which case it defaults to `item.id`. Required otherwise.",
+          "{\n   { onShiftFKeysPressed?: () => void; onRKeyPressed?: () => void; onBackspaceKeyPressed?: () => void }\n} [keyBoardShortcutActions]\n- Optional object with custom actions for specific keyboard shortcuts like Shift+F, R, and Backspace."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered list component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "List",
+        "exportName": "List",
+        "filePath": "src/components/data-display/list/index.ts",
+        "props": {
+          "header": {
+            "name": "header",
+            "required": true,
+            "type": {
+              "name": "HeaderProps<T, F>[]",
+              "element": {
+                "name": "HeaderProps<T, F>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "checkboxDataCy": {
+            "name": "checkboxDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "T[]",
+              "element": {
+                "name": "T"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "itemComposition": {
+            "name": "itemComposition",
+            "required": true,
+            "type": {
+              "name": "((props: T) => Element)[]",
+              "element": {
+                "name": "(props: T) => Element"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "selectedItems": {
+            "name": "selectedItems",
+            "required": true,
+            "type": {
+              "name": "T[]",
+              "element": {
+                "name": "T"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(props: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "(props: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onEnterPressed": {
+            "name": "onEnterPressed",
+            "required": false,
+            "type": {
+              "name": "(props: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onSelectedItemsChanged": {
+            "name": "onSelectedItemsChanged",
+            "required": true,
+            "type": {
+              "name": "(changes: { props: T; value: boolean; }[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "forceLoading": {
+            "name": "forceLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "skinSkeleton": {
+            "name": "skinSkeleton",
+            "required": false,
+            "type": {
+              "name": "Element[]",
+              "element": {
+                "name": "Element"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "emptyState": {
+            "name": "emptyState",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onNextPage": {
+            "name": "onNextPage",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onOrderByChanged": {
+            "name": "onOrderByChanged",
+            "required": false,
+            "type": {
+              "name": "(value: { field: F; direction: \"ASC\" | \"DESC\"; }) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "orderBy": {
+            "name": "orderBy",
+            "required": false,
+            "type": {
+              "name": "{ field: F; direction: \"ASC\" | \"DESC\"; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "hasMoreItems": {
+            "name": "hasMoreItems",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "menu": {
+            "name": "menu",
+            "required": false,
+            "type": {
+              "name": "MenuItemsType<T>",
+              "element": {
+                "name": "MenuItemType<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "displayMenuDiv": {
+            "name": "displayMenuDiv",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "keyboardShortcuts": {
+            "name": "keyboardShortcuts",
+            "required": false,
+            "type": {
+              "name": "(\"selectAll\" | \"unselectAll\" | \"multiselect\" | (\"delete\" & (() => void))[])[]",
+              "element": {
+                "name": "\"selectAll\" | \"unselectAll\" | \"multiselect\" | (\"delete\" & (() => void))[]"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "disableKeyboardShortcuts": {
+            "name": "disableKeyboardShortcuts",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "disableItemCompositionStyles": {
+            "name": "disableItemCompositionStyles",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "onMouseLeave": {
+            "name": "onMouseLeave",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "headerBackgroundColor": {
+            "name": "headerBackgroundColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'bg-surface'"
+            },
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "keyBoardShortcutActions": {
+            "name": "keyBoardShortcutActions",
+            "required": false,
+            "type": {
+              "name": "{ onShiftFKeysPressed?: (() => void) | undefined; onRKeyPressed?: (() => void) | undefined; onBackspaceKeyPressed?: (() => void) | undefined; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseListProps",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BaseListProps",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          },
+          "getItemId": {
+            "name": "getItemId",
+            "required": false,
+            "type": {
+              "name": "GetItemId<T> | GetItemId<T> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GetItemIdProp",
+              "fileName": "src/components/data-display/list/List.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/list/List.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/list/List.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T, F extends keyof T"
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "HeaderProps<T, F>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "HeaderProps<T, F>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "HeaderProps<T, F>[]"
+            }
+          }
+        },
+        "checkboxDataCy": {
+          "name": "checkboxDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "T"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "T[]"
+            }
+          }
+        },
+        "itemComposition": {
+          "name": "itemComposition",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "((props: T) => Element)[]",
+            "name": "array",
+            "value": {
+              "name": "function",
+              "value": "(props: T) => Element"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "((props: T) => Element)[]"
+            }
+          }
+        },
+        "selectedItems": {
+          "name": "selectedItems",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "T"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "T[]"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: T) => void"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: T) => void"
+            }
+          }
+        },
+        "onEnterPressed": {
+          "name": "onEnterPressed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: T) => void"
+            }
+          }
+        },
+        "onSelectedItemsChanged": {
+          "name": "onSelectedItemsChanged",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(changes: { props: T; value: boolean; }[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(changes: { props: T; value: boolean; }[]) => void"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "forceLoading": {
+          "name": "forceLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "skinSkeleton": {
+          "name": "skinSkeleton",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "Element[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Element"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Element[]"
+            }
+          }
+        },
+        "emptyState": {
+          "name": "emptyState",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onNextPage": {
+          "name": "onNextPage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onOrderByChanged": {
+          "name": "onOrderByChanged",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: { field: F; direction: \"ASC\" | \"DESC\"; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: { field: F; direction: \"ASC\" | \"DESC\"; }) => void"
+            }
+          }
+        },
+        "orderBy": {
+          "name": "orderBy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ field: F; direction: \"ASC\" | \"DESC\"; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ field: F; direction: \"ASC\" | \"DESC\"; }"
+            }
+          }
+        },
+        "hasMoreItems": {
+          "name": "hasMoreItems",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "menu": {
+          "name": "menu",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MenuItemsType<T>",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItemType<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MenuItemsType<T>"
+            }
+          }
+        },
+        "displayMenuDiv": {
+          "name": "displayMenuDiv",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "keyboardShortcuts": {
+          "name": "keyboardShortcuts",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "(\"selectAll\" | \"unselectAll\" | \"multiselect\" | (\"delete\" & (() => void))[])[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "\"selectAll\" | \"unselectAll\" | \"multiselect\" | (\"delete\" & (() => void))[]"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(\"selectAll\" | \"unselectAll\" | \"multiselect\" | (\"delete\" & (() => void))[])[]"
+            }
+          }
+        },
+        "disableKeyboardShortcuts": {
+          "name": "disableKeyboardShortcuts",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disableItemCompositionStyles": {
+          "name": "disableItemCompositionStyles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onMouseLeave": {
+          "name": "onMouseLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "headerBackgroundColor": {
+          "name": "headerBackgroundColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'bg-surface'"
+            }
+          }
+        },
+        "keyBoardShortcutActions": {
+          "name": "keyBoardShortcutActions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ onShiftFKeysPressed?: (() => void) | undefined; onRKeyPressed?: (() => void) | undefined; onBackspaceKeyPressed?: (() => void) | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ onShiftFKeysPressed?: (() => void) | undefined; onRKeyPressed?: (() => void) | undefined; onBackspaceKeyPressed?: (() => void) | undefined; }"
+            }
+          }
+        },
+        "getItemId": {
+          "name": "getItemId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GetItemId<T> | GetItemId<T> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "GetItemId<T> | GetItemId<T> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

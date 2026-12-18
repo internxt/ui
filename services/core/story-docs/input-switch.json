@@ -1,0 +1,109 @@
+{
+  "components": {
+    "input-switch": {
+      "id": "input-switch",
+      "name": "SwitchComponent",
+      "path": "./src/stories/components/switch/Switch.stories.ts",
+      "import": "import { SwitchComponent } from '@internxt/ui';",
+      "stories": {
+        "input-switch--medium": {
+          "id": "input-switch--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <SwitchComponent disabled={false} size=\"md\" />;",
+          "template": [
+            "const Medium = () => <SwitchComponent",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-switch--large": {
+          "id": "input-switch--large",
+          "name": "Large",
+          "snippet": "const Large = () => <SwitchComponent disabled={false} size=\"lg\" />;",
+          "template": [
+            "const Large = () => <SwitchComponent",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-switch--extra-large": {
+          "id": "input-switch--extra-large",
+          "name": "Extra Large",
+          "snippet": "const ExtraLarge = () => <SwitchComponent disabled={false} size=\"xl\" />;",
+          "template": [
+            "const ExtraLarge = () => <SwitchComponent",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"xl\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

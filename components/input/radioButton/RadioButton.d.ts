@@ -22,5 +22,5 @@ export interface RadioButtonProps {
  * - A callback function triggered when the radio button is clicked.
  * Can be used to handle custom behavior when the button is selected.
  */
-declare const RadioButton: ({ checked, id, disabled, onClick }: RadioButtonProps) => import("react/jsx-runtime").JSX.Element;
+declare const RadioButton: ({ checked, id, disabled, onClick }: RadioButtonProps) => import('../../../../node_modules/react').JSX.Element;
 export default RadioButton;

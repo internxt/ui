@@ -1,0 +1,506 @@
+{
+  "components": {
+    "navigation-sidenav": {
+      "id": "navigation-sidenav",
+      "name": "Sidenav",
+      "path": "./src/stories/components/sidenav/Sidenav.stories.tsx",
+      "import": "import { Button, Sidenav } from '@internxt/ui';\nimport {\n  EnvelopeSimpleIcon,\n  HardDrivesIcon,\n  LockKeyIcon,\n  NotePencilIcon,\n  ShieldCheckIcon,\n  FileIcon,\n  TrashIcon,\n} from '@phosphor-icons/react';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "navigation-sidenav--default": {
+          "id": "navigation-sidenav--default",
+          "name": "Default",
+          "snippet": "const Default = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const Default = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--collapsed": {
+          "id": "navigation-sidenav--collapsed",
+          "name": "Collapsed",
+          "snippet": "const Collapsed = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const Collapsed = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--with-subsections-expanded": {
+          "id": "navigation-sidenav--with-subsections-expanded",
+          "name": "With Subsections Expanded",
+          "snippet": "const WithSubsectionsExpanded = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const WithSubsectionsExpanded = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--without-primary-action": {
+          "id": "navigation-sidenav--without-primary-action",
+          "name": "Without Primary Action",
+          "snippet": "const WithoutPrimaryAction = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={undefined} collapsedPrimaryAction={undefined} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const WithoutPrimaryAction = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--without-storage": {
+          "id": "navigation-sidenav--without-storage",
+          "name": "Without Storage",
+          "snippet": "const WithoutStorage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={undefined}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const WithoutStorage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--high-storage-usage": {
+          "id": "navigation-sidenav--high-storage-usage",
+          "name": "High Storage Usage",
+          "snippet": "const HighStorageUsage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '9.5 GB',\n        limit: '10 GB',\n        percentage: 95,\n        upgradeLabel: 'Upgrade now',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const HighStorageUsage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '9.5 GB',\n        limit: '10 GB',\n        percentage: 95,\n        upgradeLabel: 'Upgrade now',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--minimal": {
+          "id": "navigation-sidenav--minimal",
+          "name": "Minimal",
+          "snippet": "const Minimal = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Drive',\n        onClick: action('Header clicked'),\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const Minimal = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Drive',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ]
+        },
+        "navigation-sidenav--without-collapse-button": {
+          "id": "navigation-sidenav--without-collapse-button",
+          "name": "Without Collapse Button",
+          "snippet": "const WithoutCollapseButton = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const WithoutCollapseButton = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '2.8 GB',\n        limit: '4 GB',\n        percentage: 70,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: false,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        },
+        "navigation-sidenav--loading-storage": {
+          "id": "navigation-sidenav--loading-storage",
+          "name": "Loading Storage",
+          "snippet": "const LoadingStorage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }} primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>} collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>} suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }} storage={{\n        usage: '0 GB',\n        limit: '0 GB',\n        percentage: 0,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: true,\n      }}\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};",
+          "template": [
+            "const LoadingStorage = (args: SidenavProps) => {\n  const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();\n\n  const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {\n    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({\n      ...opt,\n      isActive: idx === optionIndex,\n    }));\n\n    if (isSubsection) {\n      setArgs({ options: updatedOptions });\n      return;\n    }\n\n    // If clicking \"Labels\" option (index 4), toggle subsections\n    if (optionIndex === 4) {\n      setArgs({ options: updatedOptions, showSubsections: !showSubsections });\n    } else {\n      setArgs({ options: updatedOptions, showSubsections: false });\n    }\n  };\n\n  const handleToggleCollapse = args.onToggleCollapse\n    ? () => {\n        setArgs({ isCollapsed: !isCollapsed });\n        args.onToggleCollapse?.();\n      }\n    : undefined;\n\n  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({\n    ...option,\n    onClick: () => handleOptionClick(index, !!option.subsection),\n  }));\n\n  return (\n    <Sidenav",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n      header={{\n        logo: 'https://internxt.com/favicon.ico',\n        title: 'Mail',\n        onClick: action('Header clicked'),\n      }}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": " primaryAction={<Button className=\"flex flex-row items-center w-full gap-2\" onClick={action('New message clicked')}>\n        <NotePencilIcon size={24} />\n        <p>New message</p>\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedPrimaryAction",
+              "text": " collapsedPrimaryAction={<Button onClick={action('New message clicked')}>\n        <NotePencilIcon size={20} />\n      </Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "suiteLauncher",
+              "text": " suiteLauncher={{\n        suiteArray: SUITE_ARRAY,\n        soonText: 'Soon',\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "storage",
+              "text": " storage={{\n        usage: '0 GB',\n        limit: '0 GB',\n        percentage: 0,\n        upgradeLabel: 'Upgrade',\n        onUpgradeClick: action('Upgrade clicked'),\n        isLoading: true,\n      }}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "showSubsections",
+                "isCollapsed",
+                "onToggleCollapse",
+                "header",
+                "primaryAction",
+                "collapsedPrimaryAction",
+                "suiteLauncher",
+                "storage"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={optionsWithHandlers}\n      showSubsections={showSubsections}\n      isCollapsed={isCollapsed}\n      onToggleCollapse={handleToggleCollapse}\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `SUITE_ARRAY`, `MAIL_OPTIONS` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

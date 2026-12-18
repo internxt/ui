@@ -1,0 +1,283 @@
+{
+  "components": {
+    "overlay-tooltip": {
+      "id": "overlay-tooltip",
+      "name": "Tooltip",
+      "path": "./src/stories/components/tooltip/Tooltip.stories.tsx",
+      "import": "import { Button, Tooltip } from '@internxt/ui';",
+      "stories": {
+        "overlay-tooltip--without-arrow": {
+          "id": "overlay-tooltip--without-arrow",
+          "name": "Without Arrow",
+          "snippet": "const WithoutArrow = () => <Tooltip\n  title=\"Tooltip Title\"\n  subtitle=\"Optional subtitle\"\n  popsFrom=\"top\"\n  arrow={false}\n  delayInMs={300}\n>{buttonHover}</Tooltip>;",
+          "template": [
+            "const WithoutArrow = () => <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tooltip Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Optional subtitle\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popsFrom",
+              "text": "\n  popsFrom=\"top\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": "\n  arrow={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "delayInMs",
+              "text": "\n  delayInMs={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "subtitle",
+                "popsFrom",
+                "arrow",
+                "delayInMs",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>{buttonHover}</Tooltip>;"
+          ]
+        },
+        "overlay-tooltip--pops-from-top": {
+          "id": "overlay-tooltip--pops-from-top",
+          "name": "Pops From Top",
+          "snippet": "const PopsFromTop = () => <Tooltip\n  title=\"Tooltip Title\"\n  subtitle=\"Optional subtitle\"\n  popsFrom=\"top\"\n  arrow\n  delayInMs={300}\n>{buttonHover}</Tooltip>;",
+          "template": [
+            "const PopsFromTop = () => <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tooltip Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Optional subtitle\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popsFrom",
+              "text": "\n  popsFrom=\"top\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": "\n  arrow",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "delayInMs",
+              "text": "\n  delayInMs={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "subtitle",
+                "popsFrom",
+                "arrow",
+                "delayInMs",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>{buttonHover}</Tooltip>;"
+          ]
+        },
+        "overlay-tooltip--pops-from-left": {
+          "id": "overlay-tooltip--pops-from-left",
+          "name": "Pops From Left",
+          "snippet": "const PopsFromLeft = () => <Tooltip\n  title=\"Tooltip Title\"\n  subtitle=\"Optional subtitle\"\n  popsFrom=\"left\"\n  arrow\n  delayInMs={300}\n>{buttonHover}</Tooltip>;",
+          "template": [
+            "const PopsFromLeft = () => <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tooltip Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Optional subtitle\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popsFrom",
+              "text": "\n  popsFrom=\"left\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": "\n  arrow",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "delayInMs",
+              "text": "\n  delayInMs={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "subtitle",
+                "popsFrom",
+                "arrow",
+                "delayInMs",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>{buttonHover}</Tooltip>;"
+          ]
+        },
+        "overlay-tooltip--pops-from-right": {
+          "id": "overlay-tooltip--pops-from-right",
+          "name": "Pops From Right",
+          "snippet": "const PopsFromRight = () => <Tooltip\n  title=\"Tooltip Title\"\n  subtitle=\"Optional subtitle\"\n  popsFrom=\"right\"\n  arrow\n  delayInMs={300}\n>{buttonHover}</Tooltip>;",
+          "template": [
+            "const PopsFromRight = () => <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tooltip Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Optional subtitle\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popsFrom",
+              "text": "\n  popsFrom=\"right\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": "\n  arrow",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "delayInMs",
+              "text": "\n  delayInMs={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "subtitle",
+                "popsFrom",
+                "arrow",
+                "delayInMs",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>{buttonHover}</Tooltip>;"
+          ]
+        },
+        "overlay-tooltip--pops-from-bottom": {
+          "id": "overlay-tooltip--pops-from-bottom",
+          "name": "Pops From Bottom",
+          "snippet": "const PopsFromBottom = () => <Tooltip\n  title=\"Tooltip Title\"\n  subtitle=\"Optional subtitle\"\n  popsFrom=\"bottom\"\n  arrow\n  delayInMs={300}\n>{buttonHover}</Tooltip>;",
+          "template": [
+            "const PopsFromBottom = () => <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tooltip Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"Optional subtitle\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "popsFrom",
+              "text": "\n  popsFrom=\"bottom\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "arrow",
+              "text": "\n  arrow",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "delayInMs",
+              "text": "\n  delayInMs={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "subtitle",
+                "popsFrom",
+                "arrow",
+                "delayInMs",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>{buttonHover}</Tooltip>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

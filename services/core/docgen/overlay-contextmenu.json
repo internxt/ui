@@ -1,0 +1,369 @@
+{
+  "components": {
+    "overlay-contextmenu": {
+      "id": "overlay-contextmenu",
+      "path": "./src/stories/components/contextMenu/ContextMenu.stories.tsx",
+      "name": "ContextMenuWithNotifications",
+      "description": "Properties for `ContextMenuProps<T>`",
+      "jsDocTags": {
+        "template": [
+          "T - Generic type representing the item to which the context menu applies."
+        ],
+        "property": [
+          "{T} item\n- The current item associated with the context menu.\nThis object is passed to each menu option's `action` and `disabled` functions.",
+          "{React.MutableRefObject<HTMLDivElement | null>} menuItemsRef\n- A mutable ref to the `div` containing the context menu. Used for handling the menu's positioning and visibility.",
+          "{MenuType<T>} [menu]\n- An array of menu options, where each option includes properties like `name`, `icon`, `action`, etc.\nThe `MenuType<T>` type allows some options to be separators (`separator: boolean`).",
+          "{boolean} openedFromRightClick\n- Indicates whether the context menu was opened via a right-click (`true`).\nDetermines whether the menu's position is set based on the click location or a predefined position.",
+          "{boolean} [isOpen]\n- To know is Menu is visible.",
+          "{number} posX\n- X-coordinate for the menu's position, used if `openedFromRightClick` is `true`.",
+          "{number} posY\n- Y-coordinate for the menu's position, used if `openedFromRightClick` is `true`.",
+          "{boolean} isContextMenuCutOff\n- Specifies whether the menu should align to the bottom of the screen to prevent it\nfrom being cut off on smaller screens. Switches menu positioning between top or bottom.",
+          "{() => void} genericEnterKey\n- A callback that executes if the Enter key is pressed without a selected menu option.\nCan be used to define a default action.",
+          "{() => void} handleMenuClose\n- Function to close the context menu. Called after an action is executed or when pressing Enter in the menu."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ContextMenu",
+        "exportName": "ContextMenu",
+        "filePath": "src/components/overlay/contextMenu/index.ts",
+        "props": {
+          "item": {
+            "name": "item",
+            "required": true,
+            "type": {
+              "name": "T"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "menuItemsRef": {
+            "name": "menuItemsRef",
+            "required": true,
+            "type": {
+              "name": "MutableRefObject<HTMLDivElement | null>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "menu": {
+            "name": "menu",
+            "required": false,
+            "type": {
+              "name": "MenuItemsType<T>",
+              "element": {
+                "name": "MenuItemType<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "openedFromRightClick": {
+            "name": "openedFromRightClick",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "posX": {
+            "name": "posX",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "posY": {
+            "name": "posY",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "isContextMenuCutOff": {
+            "name": "isContextMenuCutOff",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "genericEnterKey": {
+            "name": "genericEnterKey",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          },
+          "handleMenuClose": {
+            "name": "handleMenuClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ContextMenuProps",
+              "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ContextMenuProps",
+                "fileName": "src/components/overlay/contextMenu/ContextMenu.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T"
+      },
+      "argTypes": {
+        "item": {
+          "name": "item",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "T"
+          },
+          "table": {
+            "type": {
+              "summary": "T"
+            }
+          }
+        },
+        "menuItemsRef": {
+          "name": "menuItemsRef",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "MutableRefObject<HTMLDivElement | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "MutableRefObject<HTMLDivElement | null>"
+            }
+          }
+        },
+        "menu": {
+          "name": "menu",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MenuItemsType<T>",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItemType<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MenuItemsType<T>"
+            }
+          }
+        },
+        "openedFromRightClick": {
+          "name": "openedFromRightClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "posX": {
+          "name": "posX",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "posY": {
+          "name": "posY",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "isContextMenuCutOff": {
+          "name": "isContextMenuCutOff",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "genericEnterKey": {
+          "name": "genericEnterKey",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "handleMenuClose": {
+          "name": "handleMenuClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

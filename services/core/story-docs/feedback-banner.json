@@ -1,0 +1,393 @@
+{
+  "components": {
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "name": "UsageWarningBanner",
+      "path": "./src/stories/components/usageBanner/Banner.stories.tsx",
+      "import": "import { UsageWarningBanner } from '@internxt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "feedback-banner--default": {
+          "id": "feedback-banner--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <UsageWarningBanner\n    onUpgradeClick={fn()}\n    onCloseButtonClick={fn()}\n    closeButtonLabel=\"Close\"\n    usage=\"600MB\"\n    limit=\"1GB\"\n    percentage={60}\n    barClassName=\"bg-yellow-60\"\n    title=\"Get more space for your files\"\n    description={<>\n      <p>\n        Unlock additional storage with an exclusive <strong>85% discount</strong> on your upgrade\n      </p>\n      <p>Access advanced features like file version history, Rclone, NAS support, premium support, and more</p>\n    </>}\n    upgradeLabel=\"Get offer\"\n    isLoading={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <UsageWarningBanner",
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCloseButtonClick",
+              "text": "\n    onCloseButtonClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeButtonLabel",
+              "text": "\n    closeButtonLabel=\"Close\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"600MB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"1GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "barClassName",
+              "text": "\n    barClassName=\"bg-yellow-60\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Get more space for your files\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={<>\n      <p>\n        Unlock additional storage with an exclusive <strong>85% discount</strong> on your upgrade\n      </p>\n      <p>Access advanced features like file version history, Rclone, NAS support, premium support, and more</p>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Get offer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onUpgradeClick",
+                "onCloseButtonClick",
+                "closeButtonLabel",
+                "usage",
+                "limit",
+                "percentage",
+                "barClassName",
+                "title",
+                "description",
+                "upgradeLabel",
+                "isLoading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-banner--low-usage": {
+          "id": "feedback-banner--low-usage",
+          "name": "Low Usage",
+          "snippet": "const LowUsage = () => (\n  <UsageWarningBanner\n    onUpgradeClick={fn()}\n    onCloseButtonClick={fn()}\n    closeButtonLabel=\"Close\"\n    usage=\"800MB\"\n    limit=\"1GB\"\n    percentage={80}\n    barClassName=\"bg-orange-60\"\n    title=\"Your storage is filling up\"\n    description={<>\n      <p>\n        Upgrade today with an exclusive <strong>85% discount</strong> and keep uploading without interruptions\n      </p>\n      <p>\n        Get more storage plus advanced features like file version history, NAS support, Rclone integration, and\n        premium support\n      </p>\n    </>}\n    upgradeLabel=\"Get offer\"\n    isLoading={false}\n  />\n);",
+          "template": [
+            "const LowUsage = () => (\n  <UsageWarningBanner",
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCloseButtonClick",
+              "text": "\n    onCloseButtonClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeButtonLabel",
+              "text": "\n    closeButtonLabel=\"Close\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"800MB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"1GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "barClassName",
+              "text": "\n    barClassName=\"bg-orange-60\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Your storage is filling up\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={<>\n      <p>\n        Upgrade today with an exclusive <strong>85% discount</strong> and keep uploading without interruptions\n      </p>\n      <p>\n        Get more storage plus advanced features like file version history, NAS support, Rclone integration, and\n        premium support\n      </p>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Get offer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onUpgradeClick",
+                "onCloseButtonClick",
+                "closeButtonLabel",
+                "usage",
+                "limit",
+                "percentage",
+                "barClassName",
+                "title",
+                "description",
+                "upgradeLabel",
+                "isLoading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-banner--almost-full": {
+          "id": "feedback-banner--almost-full",
+          "name": "Almost Full",
+          "snippet": "const AlmostFull = () => (\n  <UsageWarningBanner\n    onUpgradeClick={fn()}\n    onCloseButtonClick={fn()}\n    closeButtonLabel=\"Close\"\n    usage=\"950MB\"\n    limit=\"1GB\"\n    percentage={95}\n    barClassName=\"bg-danger\"\n    title=\"Your storage is almost full\"\n    description={<>\n      <p>You may soon be unable to upload new files</p>\n      <p>\n        Upgrade now with an exclusive <strong>85% discount</strong> to continue storing and syncing your files without\n        limits\n      </p>\n    </>}\n    upgradeLabel=\"Get offer\"\n    isLoading={false}\n  />\n);",
+          "template": [
+            "const AlmostFull = () => (\n  <UsageWarningBanner",
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCloseButtonClick",
+              "text": "\n    onCloseButtonClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeButtonLabel",
+              "text": "\n    closeButtonLabel=\"Close\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"950MB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"1GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={95}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "barClassName",
+              "text": "\n    barClassName=\"bg-danger\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Your storage is almost full\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={<>\n      <p>You may soon be unable to upload new files</p>\n      <p>\n        Upgrade now with an exclusive <strong>85% discount</strong> to continue storing and syncing your files without\n        limits\n      </p>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Get offer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onUpgradeClick",
+                "onCloseButtonClick",
+                "closeButtonLabel",
+                "usage",
+                "limit",
+                "percentage",
+                "barClassName",
+                "title",
+                "description",
+                "upgradeLabel",
+                "isLoading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-banner--loading": {
+          "id": "feedback-banner--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <UsageWarningBanner\n    onUpgradeClick={fn()}\n    onCloseButtonClick={fn()}\n    closeButtonLabel=\"Close\"\n    usage=\"600MB\"\n    limit=\"1GB\"\n    percentage={60}\n    barClassName=\"bg-yellow-60\"\n    title=\"Get more space for your files\"\n    description={<>\n      <p>\n        Unlock additional storage with an exclusive <strong>85% discount</strong> on your upgrade\n      </p>\n      <p>Access advanced features like file version history, Rclone, NAS support, premium support, and more</p>\n    </>}\n    upgradeLabel=\"Get offer\"\n    isLoading\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <UsageWarningBanner",
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCloseButtonClick",
+              "text": "\n    onCloseButtonClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeButtonLabel",
+              "text": "\n    closeButtonLabel=\"Close\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"600MB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"1GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "barClassName",
+              "text": "\n    barClassName=\"bg-yellow-60\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Get more space for your files\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description={<>\n      <p>\n        Unlock additional storage with an exclusive <strong>85% discount</strong> on your upgrade\n      </p>\n      <p>Access advanced features like file version history, Rclone, NAS support, premium support, and more</p>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Get offer\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onUpgradeClick",
+                "onCloseButtonClick",
+                "closeButtonLabel",
+                "usage",
+                "limit",
+                "percentage",
+                "barClassName",
+                "title",
+                "description",
+                "upgradeLabel",
+                "isLoading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

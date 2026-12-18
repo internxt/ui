@@ -1,0 +1,305 @@
+{
+  "components": {
+    "overlay-modal": {
+      "id": "overlay-modal",
+      "path": "./src/stories/components/modal/Modal.stories.tsx",
+      "name": "Modal",
+      "description": "Modal component",
+      "jsDocTags": {
+        "param": [
+          "{ModalProps} props - Properties of the Modal component."
+        ],
+        "property": [
+          "{boolean} isOpen\n- Controls the visibility of the modal. If `true`, the modal is shown; if `false`, the modal is hidden.",
+          "{() => void} onClose\n- Callback function that is called when the modal is closed.\nThis function is triggered by clicking outside the modal or\npressing the 'Escape' key (unless `preventClosing` is `true`).",
+          "{ReactNode} children\n- The content to be displayed inside the modal.",
+          "{string} [maxWidth]\n- Optional maximum width for the modal. Defaults to `'max-w-lg'` if not specified.",
+          "{string} [className]\n- Optional custom class names to apply to the modal content wrapper.",
+          "{string} [width]\n- Optional width for the modal. Defaults to `'w-full'` if not specified.",
+          "{boolean} [preventClosing=false]\n- Optional flag to prevent the modal from closing when clicking outside or pressing the 'Escape' key.",
+          "{boolean} [stopMouseDownPropagation=false]\n- Optional flag to stop event propagation on mousedown events."
+        ],
+        "returns": [
+          "{JSX.Element | null}\n- The rendered Modal component, or `null` if `isOpen` is `false`.\n\nThe component uses a series of hooks and effects to manage modal transitions and handle click and key press events.\nIt supports smooth opacity and scale transitions during opening and closing,\nand prevents interaction with the modal's background during the transitions.\n\nThe `preventClosing` prop ensures the modal stays open when interacting outside of the modal or pressing 'Escape'.\n\nThe modal is displayed with a fixed position in the center of the screen, with a backdrop overlay.\nThe content of the modal is rendered inside a flex container with transition effects to animate its appearance."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Modal",
+        "exportName": "Modal",
+        "filePath": "src/components/overlay/modal/index.ts",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "preventClosing": {
+            "name": "preventClosing",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          },
+          "stopMouseDownPropagation": {
+            "name": "stopMouseDownPropagation",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/overlay/modal/Modal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/overlay/modal/Modal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "preventClosing": {
+          "name": "preventClosing",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "stopMouseDownPropagation": {
+          "name": "stopMouseDownPropagation",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

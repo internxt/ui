@@ -51,5 +51,5 @@ export interface RangeSliderProps {
  *
  * The component also provides accessibility through the `aria-label` attribute.
  */
-declare const RangeSlider: ({ value, min, max, step, className, disabled, ariaLabel, onChange, }: RangeSliderProps) => import("react/jsx-runtime").JSX.Element;
+declare const RangeSlider: ({ value, min, max, step, className, disabled, ariaLabel, onChange, }: RangeSliderProps) => import('../../../../node_modules/react').JSX.Element;
 export default RangeSlider;

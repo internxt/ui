@@ -1,0 +1,63 @@
+{
+  "components": {
+    "layout-infinitescroll": {
+      "id": "layout-infinitescroll",
+      "name": "InfiniteScroll",
+      "path": "./src/stories/components/infiniteScroll/InfiniteScroll.stories.tsx",
+      "import": "import { InfiniteScroll } from '@internxt/ui';",
+      "stories": {
+        "layout-infinitescroll--default": {
+          "id": "layout-infinitescroll--default",
+          "name": "Default",
+          "snippet": "const Default = () => <InfiniteScrollWrapper hasMoreItems />;",
+          "template": [
+            "const Default = () => <InfiniteScrollWrapper",
+            {
+              "kind": "attr",
+              "arg": "hasMoreItems",
+              "text": " hasMoreItems",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hasMoreItems"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "layout-infinitescroll--no-more-items": {
+          "id": "layout-infinitescroll--no-more-items",
+          "name": "No More Items",
+          "snippet": "const NoMoreItems = () => <InfiniteScrollWrapper hasMoreItems={false} />;",
+          "template": [
+            "const NoMoreItems = () => <InfiniteScrollWrapper",
+            {
+              "kind": "attr",
+              "arg": "hasMoreItems",
+              "text": " hasMoreItems={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "hasMoreItems"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

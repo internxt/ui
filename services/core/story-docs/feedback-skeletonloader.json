@@ -1,0 +1,38 @@
+{
+  "components": {
+    "feedback-skeletonloader": {
+      "id": "feedback-skeletonloader",
+      "name": "SkeletonLoader",
+      "path": "./src/stories/components/skeletonLoader/SkeletonLoader.stories.tsx",
+      "import": "import { SkeletonLoader } from '@internxt/ui';",
+      "stories": {
+        "feedback-skeletonloader--list-layout": {
+          "id": "feedback-skeletonloader--list-layout",
+          "name": "List Layout",
+          "snippet": "const ListLayout = () => <SkeletonLoader\n  skeleton={new Array(5).fill(0).map((_row, index) => ({\n    skeletonItem: [\n      <div key={`skin-skeleton-1-${index}`} className=\"mr-3 flex w-full flex-row items-center space-x-4\">\n        <div className=\"h-8 w-8 rounded-md bg-gray-5\" />\n        <div className=\"h-4 w-full rounded bg-gray-5\" />\n      </div>,\n      <div key={`skin-skeleton-2-${index}`} className=\"h-4 w-64 rounded bg-gray-5\" />,\n      <div key={`skin-skeleton-3-${index}`} className=\"ml-3 h-4 w-24 rounded bg-gray-5\" />,\n    ],\n    columns: ['flex grow items-center min-w-driveNameHeader', 'w-date', 'w-size'],\n  }))}\n/>;",
+          "template": [
+            "const ListLayout = () => <SkeletonLoader",
+            {
+              "kind": "attr",
+              "arg": "skeleton",
+              "text": "\n  skeleton={new Array(5).fill(0).map((_row, index) => ({\n    skeletonItem: [\n      <div key={`skin-skeleton-1-${index}`} className=\"mr-3 flex w-full flex-row items-center space-x-4\">\n        <div className=\"h-8 w-8 rounded-md bg-gray-5\" />\n        <div className=\"h-4 w-full rounded bg-gray-5\" />\n      </div>,\n      <div key={`skin-skeleton-2-${index}`} className=\"h-4 w-64 rounded bg-gray-5\" />,\n      <div key={`skin-skeleton-3-${index}`} className=\"ml-3 h-4 w-24 rounded bg-gray-5\" />,\n    ],\n    columns: ['flex grow items-center min-w-driveNameHeader', 'w-date', 'w-size'],\n  }))}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "skeleton"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

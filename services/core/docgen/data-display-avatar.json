@@ -1,0 +1,248 @@
+{
+  "components": {
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "path": "./src/stories/components/avatar/Avatar.stories.ts",
+      "name": "Avatar",
+      "description": "Renders an avatar component which can be either a picture or a default avatar with initials.",
+      "jsDocTags": {
+        "param": [
+          "{Object} props - The properties for the Avatar component.",
+          "{string} props.fullName - The full name of the user, used to generate initials if no image is provided.",
+          "{number} [props.diameter=80] - The diameter of the avatar in pixels. Ignored if `size` is provided.",
+          "{SIZE_KEYS} [props.size] - Predefined size for the avatar. If provided, overrides the `diameter`.\n                           The associated value in `SIZES` will be used as the diameter. Possible values are:\n                            - `'xxs'`: 28px\n                            - `'xs'`: 36px\n                            - `'sm'`: 40px\n                            - `'base'`: 48px\n                            - `'lg'`: 80px\n                            - `'xl'`: 128px",
+          "{string|null} [props.src] - The URL of the image to display as the avatar. If not provided, initials are shown",
+          "{string} [props.className=''] - Additional CSS classes to apply to the avatar component.",
+          "{Object} [props.style={}] - Additional inline styles to apply to the avatar component."
+        ],
+        "returns": [
+          "{JSX.Element} The rendered avatar component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/components/data-display/avatar/index.ts",
+        "props": {
+          "fullName": {
+            "name": "fullName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "diameter": {
+            "name": "diameter",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "80"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"xxs\" | \"xs\" | \"sm\" | \"base\" | \"lg\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"xxs\""
+                },
+                {
+                  "value": "\"xs\""
+                },
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"base\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "Record<string, string | number>"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-display/avatar/Avatar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fullName": {
+          "name": "fullName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "diameter": {
+          "name": "diameter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "80"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"xxs\" | \"xs\" | \"sm\" | \"base\" | \"lg\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "xxs",
+              "xs",
+              "sm",
+              "base",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"xxs\" | \"xs\" | \"sm\" | \"base\" | \"lg\" | \"xl\""
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, string | number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, string | number>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

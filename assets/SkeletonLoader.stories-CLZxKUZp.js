@@ -1,0 +1,6 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{t}from"./jsx-runtime-D4cZ444P.js";import{n,t as r}from"./skeletonLoader-CyjBjzbG.js";var i,a,o,s,c;function l(){return(l=e((()=>{r(),i=t(),a={title:`Feedback/SkeletonLoader`,component:n,parameters:{layout:`centered`},tags:[`autodocs`]},o=[,,,,,].fill(0).map((e,t)=>({skeletonItem:[i.jsxs(`div`,{className:`mr-3 flex w-full flex-row items-center space-x-4`,children:[i.jsx(`div`,{className:`h-8 w-8 rounded-md bg-gray-5`}),i.jsx(`div`,{className:`h-4 w-full rounded bg-gray-5`})]},`skin-skeleton-1-${t}`),i.jsx(`div`,{className:`h-4 w-64 rounded bg-gray-5`},`skin-skeleton-2-${t}`),i.jsx(`div`,{className:`ml-3 h-4 w-24 rounded bg-gray-5`},`skin-skeleton-3-${t}`)],columns:[`flex grow items-center min-w-driveNameHeader`,`w-date`,`w-size`]})),s={args:{skeleton:o},render:e=>i.jsx(n,{...e})},c=[`ListLayout`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  args: {
+    skeleton: skeletonData,
+  },
+  render: (args) => <SkeletonLoader {...args} />,
+}`,...s.parameters?.docs?.source}}}})))()}l();export{s as ListLayout,c as __namedExportsOrder,a as default};

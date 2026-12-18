@@ -1,0 +1,167 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "path": "./src/stories/components/grid/Grid.stories.tsx",
+      "name": "Grid",
+      "description": "Grid component\n\nA responsive grid container that automatically adjusts columns from 2 (mobile) up to 6 (extra large screens).",
+      "jsDocTags": {
+        "param": [
+          "{GridProps} props - The properties of the component."
+        ],
+        "property": [
+          "{ReactNode} [children]\n- The child components or elements to be rendered inside the grid container.",
+          "{string} [className]\n- Optional custom CSS classes for additional styling or layout adjustments overriding default tailwind classes.",
+          "{string} [id]\n- Optional ID for the grid container element.",
+          "{string} [dataCy]\n- Custom data attribute used for e2e Cypress test targeting."
+        ],
+        "returns": [
+          "{JSX.Element}\n- A JSX element containing the children formatted inside a grid."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Grid",
+        "exportName": "Grid",
+        "filePath": "src/components/layout/grid/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/components/layout/grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/components/layout/grid/Grid.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/components/layout/grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/components/layout/grid/Grid.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/components/layout/grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/components/layout/grid/Grid.tsx"
+              }
+            ]
+          },
+          "dataCy": {
+            "name": "dataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridProps",
+              "fileName": "src/components/layout/grid/Grid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridProps",
+                "fileName": "src/components/layout/grid/Grid.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "dataCy": {
+          "name": "dataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

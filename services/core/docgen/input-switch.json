@@ -1,0 +1,256 @@
+{
+  "components": {
+    "input-switch": {
+      "id": "input-switch",
+      "path": "./src/stories/components/switch/Switch.stories.ts",
+      "name": "SwitchComponent",
+      "description": "SwitchComponent\n\nA toggle switch component that allows users to toggle between two states: on/off or checked/unchecked.",
+      "jsDocTags": {
+        "property": [
+          "{string} size\n- Defines the size of the switch. Options are 'md', 'lg', or 'xl'.",
+          "{string} [id]\n- The unique identifier for the switch element.",
+          "{string} [dataTestId]\n- A custom data attribute for use in testing or identifying the switch in the DOM.",
+          "{boolean} [disabled]\n- If true, disables the switch, making it unclickable and visually indicating its inactive state.",
+          "{(checked: boolean) => void} [onCheckedChange]\n- A callback function triggered whenever the checked state changes. Receives the new checked state as an argument.",
+          "{(e?: unknown) => void} [onClick]\n- A callback function triggered when the switch is clicked. Allows for custom click behavior."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SwitchComponent",
+        "exportName": "SwitchComponent",
+        "filePath": "src/components/input/switch/index.ts",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"lg\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          },
+          "dataTestId": {
+            "name": "dataTestId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'switch'"
+            },
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          },
+          "onCheckedChange": {
+            "name": "onCheckedChange",
+            "required": false,
+            "type": {
+              "name": "(checked: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(e?: unknown) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchComponentProps",
+              "fileName": "src/components/input/switch/Switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchComponentProps",
+                "fileName": "src/components/input/switch/Switch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"lg\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"lg\" | \"xl\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "dataTestId": {
+          "name": "dataTestId",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'switch'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onCheckedChange": {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e?: unknown) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e?: unknown) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

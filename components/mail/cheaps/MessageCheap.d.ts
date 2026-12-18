@@ -16,5 +16,5 @@ export interface MessageCheapProps {
     onClick: (id: string, isRead?: boolean) => void;
     onSelect?: (id: string) => void;
 }
-declare const MessageCheap: ({ email, active, selected, participants, onClick, onSelect }: MessageCheapProps) => import("react/jsx-runtime").JSX.Element;
+declare const MessageCheap: ({ email, active, selected, participants, onClick, onSelect }: MessageCheapProps) => import('../../../../node_modules/react').JSX.Element;
 export default MessageCheap;

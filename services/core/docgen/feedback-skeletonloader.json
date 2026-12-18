@@ -1,0 +1,64 @@
+{
+  "components": {
+    "feedback-skeletonloader": {
+      "id": "feedback-skeletonloader",
+      "path": "./src/stories/components/skeletonLoader/SkeletonLoader.stories.tsx",
+      "name": "SkeletonLoader",
+      "description": "SkeletonLoader component to display loading placeholders in list layouts.",
+      "jsDocTags": {
+        "param": [
+          "skeleton - Array of skeleton items, {skeletonItem, columns}\n         - The params of each skeletonItem:\n                    - skeletonItem: - Array of elements representing the loading placeholders.\n                    - columns: - An array of CSS class names for each column, defining their layout and style."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SkeletonLoader",
+        "exportName": "SkeletonLoader",
+        "filePath": "src/components/feedback/skeletonLoader/index.ts",
+        "props": {
+          "skeleton": {
+            "name": "skeleton",
+            "required": true,
+            "type": {
+              "name": "SkeletonLoaderItemProps[]",
+              "element": {
+                "name": "SkeletonLoaderItemProps"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonLoaderProps",
+              "fileName": "src/components/feedback/skeletonLoader/SkeletonLoader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SkeletonLoaderProps",
+                "fileName": "src/components/feedback/skeletonLoader/SkeletonLoader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "skeleton": {
+          "name": "skeleton",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SkeletonLoaderItemProps[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SkeletonLoaderItemProps"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SkeletonLoaderItemProps[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

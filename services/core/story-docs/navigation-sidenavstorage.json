@@ -1,0 +1,394 @@
+{
+  "components": {
+    "navigation-sidenavstorage": {
+      "id": "navigation-sidenavstorage",
+      "name": "SidenavStorage",
+      "path": "./src/stories/components/sidenav/SidenavStorage.stories.tsx",
+      "import": "import { CloudWarningIcon } from '@phosphor-icons/react';\nimport { SidenavStorage } from '@internxt/ui';\nimport { action } from 'storybook/actions';",
+      "stories": {
+        "navigation-sidenavstorage--default": {
+          "id": "navigation-sidenavstorage--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SidenavStorage\n    usage=\"2.8 GB\"\n    limit=\"4 GB\"\n    percentage={70}\n    upgradeLabel=\"Upgrade\"\n    isLoading={false}\n    onUpgradeClick={action('Upgrade clicked')}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"2.8 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"4 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Upgrade\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-sidenavstorage--loading": {
+          "id": "navigation-sidenavstorage--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <SidenavStorage\n    usage=\"2.8 GB\"\n    limit=\"4 GB\"\n    percentage={70}\n    upgradeLabel=\"Upgrade\"\n    isLoading\n    onUpgradeClick={action('Upgrade clicked')}\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"2.8 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"4 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Upgrade\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-sidenavstorage--high-usage": {
+          "id": "navigation-sidenavstorage--high-usage",
+          "name": "High Usage",
+          "snippet": "const HighUsage = () => (\n  <SidenavStorage\n    usage=\"9.5 GB\"\n    limit=\"10 GB\"\n    percentage={95}\n    upgradeLabel=\"Upgrade now\"\n    isLoading={false}\n    onUpgradeClick={action('Upgrade clicked')}\n    barClassName=\"bg-danger\"\n    containerClassName=\"bg-alert rounded-xl border border-alert-dark gap-2\"\n    advertisement={<div className=\"flex flex-row gap-0.5 items-center\">\n      <CloudWarningIcon weight=\"fill\" className=\"size-5 inline-block text-yellow-60 mr-1\" />\n      <p className=\"text-sm font-semibold\">Buy space 85% off</p>\n    </div>}\n  />\n);",
+          "template": [
+            "const HighUsage = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"9.5 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"10 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={95}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Upgrade now\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "barClassName",
+              "text": "\n    barClassName=\"bg-danger\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "containerClassName",
+              "text": "\n    containerClassName=\"bg-alert rounded-xl border border-alert-dark gap-2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "advertisement",
+              "text": "\n    advertisement={<div className=\"flex flex-row gap-0.5 items-center\">\n      <CloudWarningIcon weight=\"fill\" className=\"size-5 inline-block text-yellow-60 mr-1\" />\n      <p className=\"text-sm font-semibold\">Buy space 85% off</p>\n    </div>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick",
+                "barClassName",
+                "containerClassName",
+                "advertisement"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-sidenavstorage--low-usage": {
+          "id": "navigation-sidenavstorage--low-usage",
+          "name": "Low Usage",
+          "snippet": "const LowUsage = () => (\n  <SidenavStorage\n    usage=\"500 MB\"\n    limit=\"4 GB\"\n    percentage={12}\n    upgradeLabel=\"Upgrade\"\n    isLoading={false}\n    onUpgradeClick={action('Upgrade clicked')}\n  />\n);",
+          "template": [
+            "const LowUsage = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"500 MB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"4 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Upgrade\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-sidenavstorage--full": {
+          "id": "navigation-sidenavstorage--full",
+          "name": "Full",
+          "snippet": "const Full = () => (\n  <SidenavStorage\n    usage=\"10 GB\"\n    limit=\"10 GB\"\n    percentage={100}\n    upgradeLabel=\"Upgrade\"\n    isLoading={false}\n    onUpgradeClick={action('Upgrade clicked')}\n  />\n);",
+          "template": [
+            "const Full = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"10 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"10 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel=\"Upgrade\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "navigation-sidenavstorage--without-upgrade-button": {
+          "id": "navigation-sidenavstorage--without-upgrade-button",
+          "name": "Without Upgrade Button",
+          "snippet": "const WithoutUpgradeButton = () => (\n  <SidenavStorage\n    usage=\"2.8 GB\"\n    limit=\"4 GB\"\n    percentage={70}\n    upgradeLabel={undefined}\n    isLoading={false}\n    onUpgradeClick={action('Upgrade clicked')}\n  />\n);",
+          "template": [
+            "const WithoutUpgradeButton = () => (\n  <SidenavStorage",
+            {
+              "kind": "attr",
+              "arg": "usage",
+              "text": "\n    usage=\"2.8 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "limit",
+              "text": "\n    limit=\"4 GB\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentage",
+              "text": "\n    percentage={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "upgradeLabel",
+              "text": "\n    upgradeLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUpgradeClick",
+              "text": "\n    onUpgradeClick={action('Upgrade clicked')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "usage",
+                "limit",
+                "percentage",
+                "upgradeLabel",
+                "isLoading",
+                "onUpgradeClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

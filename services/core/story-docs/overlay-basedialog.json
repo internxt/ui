@@ -1,0 +1,273 @@
+{
+  "components": {
+    "overlay-basedialog": {
+      "id": "overlay-basedialog",
+      "name": "BaseDialog",
+      "path": "./src/stories/components/baseDialog/BaseDialog.stories.tsx",
+      "import": "import { BaseDialog, Button } from '@internxt/ui';",
+      "stories": {
+        "overlay-basedialog--default": {
+          "id": "overlay-basedialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BaseDialog\n    isOpen\n    title=\"Dialog Title\"\n    subTitle=\"Dialog Subtitle\"\n    onClose={() => alert('Dialog closed')}\n    bgColor=\"bg-white\"\n    dialogRounded\n    weightIcon=\"bold\"\n  >\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>\n  </BaseDialog>\n);",
+          "template": [
+            "const Default = () => (\n  <BaseDialog",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Dialog Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subTitle",
+              "text": "\n    subTitle=\"Dialog Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => alert('Dialog closed')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bgColor",
+              "text": "\n    bgColor=\"bg-white\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dialogRounded",
+              "text": "\n    dialogRounded",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weightIcon",
+              "text": "\n    weightIcon=\"bold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "title",
+                "subTitle",
+                "onClose",
+                "bgColor",
+                "dialogRounded",
+                "weightIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </BaseDialog>\n);"
+          ]
+        },
+        "overlay-basedialog--without-close-button": {
+          "id": "overlay-basedialog--without-close-button",
+          "name": "Without Close Button",
+          "snippet": "const WithoutCloseButton = () => (\n  <BaseDialog\n    isOpen\n    title=\"Dialog Title\"\n    subTitle=\"Dialog Subtitle\"\n    onClose={() => alert('Dialog closed')}\n    bgColor=\"bg-white\"\n    dialogRounded\n    weightIcon=\"bold\"\n    hideCloseButton\n  >\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>\n  </BaseDialog>\n);",
+          "template": [
+            "const WithoutCloseButton = () => (\n  <BaseDialog",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Dialog Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subTitle",
+              "text": "\n    subTitle=\"Dialog Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => alert('Dialog closed')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bgColor",
+              "text": "\n    bgColor=\"bg-white\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dialogRounded",
+              "text": "\n    dialogRounded",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weightIcon",
+              "text": "\n    weightIcon=\"bold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideCloseButton",
+              "text": "\n    hideCloseButton",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "title",
+                "subTitle",
+                "onClose",
+                "bgColor",
+                "dialogRounded",
+                "weightIcon",
+                "hideCloseButton",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </BaseDialog>\n);"
+          ]
+        },
+        "overlay-basedialog--custom-styles": {
+          "id": "overlay-basedialog--custom-styles",
+          "name": "Custom Styles",
+          "snippet": "const CustomStyles = () => (\n  <BaseDialog\n    isOpen\n    title=\"Dialog Title\"\n    subTitle=\"Dialog Subtitle\"\n    onClose={() => alert('Dialog closed')}\n    bgColor=\"bg-white\"\n    dialogRounded\n    weightIcon=\"bold\"\n    classes=\"p-6 shadow-lg\"\n    panelClasses=\"border border-red\"\n    titleClasses=\"font-semibold\"\n    closeClass=\"border border-red text-green hover:text-red\"\n  >\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>\n  </BaseDialog>\n);",
+          "template": [
+            "const CustomStyles = () => (\n  <BaseDialog",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Dialog Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subTitle",
+              "text": "\n    subTitle=\"Dialog Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => alert('Dialog closed')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bgColor",
+              "text": "\n    bgColor=\"bg-white\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dialogRounded",
+              "text": "\n    dialogRounded",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weightIcon",
+              "text": "\n    weightIcon=\"bold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "classes",
+              "text": "\n    classes=\"p-6 shadow-lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "panelClasses",
+              "text": "\n    panelClasses=\"border border-red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "titleClasses",
+              "text": "\n    titleClasses=\"font-semibold\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeClass",
+              "text": "\n    closeClass=\"border border-red text-green hover:text-red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "title",
+                "subTitle",
+                "onClose",
+                "bgColor",
+                "dialogRounded",
+                "weightIcon",
+                "classes",
+                "panelClasses",
+                "titleClasses",
+                "closeClass",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div className=\"p-6 space-y-4\">\n      <div>Dialog content</div>\n      <Button> Test button</Button>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </BaseDialog>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

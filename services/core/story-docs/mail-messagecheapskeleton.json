@@ -1,0 +1,38 @@
+{
+  "components": {
+    "mail-messagecheapskeleton": {
+      "id": "mail-messagecheapskeleton",
+      "name": "MessageCheapSkeleton",
+      "path": "./src/stories/components/mail/tray/message/MessageCheapSkeleton.stories.tsx",
+      "import": "import { MessageCheapSkeleton } from '@internxt/ui';",
+      "stories": {
+        "mail-messagecheapskeleton--default": {
+          "id": "mail-messagecheapskeleton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <MessageCheapSkeleton />;",
+          "template": [
+            "const Default = () => <MessageCheapSkeleton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "mail-messagecheapskeleton--multiple": {
+          "id": "mail-messagecheapskeleton--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => (\n  <div className=\"flex flex-col w-[400px]\">\n    {new Array(5).fill(0).map((_, index) => (\n      <MessageCheapSkeleton key={index} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Multiple = () => (\n  <div className=\"flex flex-col w-[400px]\">\n    {new Array(5).fill(0).map((_, index) => (\n      <MessageCheapSkeleton key={index} />\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

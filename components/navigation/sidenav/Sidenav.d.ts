@@ -61,5 +61,5 @@ export interface SidenavProps {
  * @property {object} notification - Optional structured notification rendered above the storage section (hidden when collapsed). Accepts message, actionLabel, onAction, and an optional type ('warning').
  * @property {() => void} onToggleCollapse - A callback function triggered when the collapse button is clicked
  */
-declare const Sidenav: ({ header, primaryAction, suiteLauncher, collapsedPrimaryAction, options, showSubsections, isCollapsed, storage, notification, onToggleCollapse, }: SidenavProps) => import("react/jsx-runtime").JSX.Element;
+declare const Sidenav: ({ header, primaryAction, suiteLauncher, collapsedPrimaryAction, options, showSubsections, isCollapsed, storage, notification, onToggleCollapse, }: SidenavProps) => import('../../../../node_modules/react').JSX.Element;
 export default Sidenav;

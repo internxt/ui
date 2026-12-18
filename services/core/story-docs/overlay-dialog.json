@@ -1,0 +1,94 @@
+{
+  "components": {
+    "overlay-dialog": {
+      "id": "overlay-dialog",
+      "name": "Dialog",
+      "path": "./src/stories/components/dialog/Dialog.stories.tsx",
+      "import": "import { Button, Dialog } from '@internxt/ui';",
+      "stories": {
+        "overlay-dialog--dialog-example": {
+          "id": "overlay-dialog--dialog-example",
+          "name": "Dialog Example",
+          "snippet": "const DialogExample = () => <Dialog\n  isOpen={false}\n  title=\"Dialog Title\"\n  subtitle=\"This is a subtitle for the dialog.\"\n  primaryAction=\"Confirm\"\n  secondaryAction=\"Cancel\"\n  primaryActionColor=\"primary\"\n  isLoading={false}\n  onPrimaryAction={() => alert('Primary action executed!')}\n  onSecondaryAction={() => alert('Secondary action executed!')}\n/>;",
+          "template": [
+            "const DialogExample = () => <Dialog",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n  isOpen={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Dialog Title\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n  subtitle=\"This is a subtitle for the dialog.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryAction",
+              "text": "\n  primaryAction=\"Confirm\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "secondaryAction",
+              "text": "\n  secondaryAction=\"Cancel\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "primaryActionColor",
+              "text": "\n  primaryActionColor=\"primary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n  isLoading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPrimaryAction",
+              "text": "\n  onPrimaryAction={() => alert('Primary action executed!')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSecondaryAction",
+              "text": "\n  onSecondaryAction={() => alert('Secondary action executed!')}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "title",
+                "subtitle",
+                "primaryAction",
+                "secondaryAction",
+                "primaryActionColor",
+                "isLoading",
+                "onPrimaryAction",
+                "onSecondaryAction"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

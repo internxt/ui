@@ -1,0 +1,15 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{M as t,N as n,P as r}from"./iframe-CA-sszD-.js";import{t as i}from"./jsx-runtime-D4cZ444P.js";import{n as a,t as o}from"./button-C6Cvx42Z.js";import{n as s,t as c}from"./ContextMenu-QHJWMyfE.js";function l(){return(l=e((()=>{s()})))()}var u,d,f,p,m,h,g,_,v;function y(){return(y=e((()=>{n(),u=t(),l(),o(),d=i(),r(),{useArgs:f}=__STORYBOOK_MODULE_PREVIEW_API__,p=({message:e,onClose:t})=>d.jsxs(`div`,{style:{padding:`10px`,borderRadius:`5px`},children:[e,d.jsx(a,{onClick:t,children:`Clear`})]}),m=()=>{let[e,t]=u.useState(null),n=u.useRef(null),r=()=>t(null);return d.jsx(`div`,{style:{position:`relative`},children:d.jsxs(`div`,{style:{width:`500px`,height:`350px`,border:`1px solid #ccc`,position:`relative`},children:[e?d.jsx(p,{message:e,onClose:r}):d.jsx(p,{message:`Select an option (you can use keys).`,onClose:r}),d.jsx(c,{item:`Sample Item`,menu:[{name:`Title`,action:()=>{},isTitle:()=>!0},{name:`Option 1`,action:e=>t(`Selected Option 1 for ${e}`)},{name:`Option 2`,action:e=>t(`Selected Option 2 for ${e}`),disabled:()=>!0},{separator:!0},{name:`Option 3`,action:e=>t(`Selected Option 3 for ${e}`)},{name:`Option 4`,action:e=>t(`Selected Option 4 for ${e}`),disabled:()=>!0},{name:`Option 5`,action:e=>t(`Selected Option 5 for ${e}`),disabled:()=>!0},{separator:!0},{name:`Option 6`,action:e=>t(`Selected Option 6 for ${e}`),disabled:()=>!0},{name:`Option 7`,action:e=>t(`Selected Option 7 for ${e}`)},{name:`Option 8`,action:e=>t(`Selected Option 8 for ${e}`)}],menuItemsRef:n,openedFromRightClick:!1,posX:0,posY:0,isContextMenuCutOff:!1,genericEnterKey:()=>{},handleMenuClose:()=>{},isOpen:!0})]})})},h=(e,t)=>{let[{openedFromRightClick:n,posX:r,posY:i},a]=f();return d.jsx(`div`,{style:{padding:`20px`},children:e({...t,args:{...t.allArgs,openedFromRightClick:n,posX:r,posY:i,handleMenuClose:()=>a({openedFromRightClick:!1})}})})},g={title:`Overlay/ContextMenu`,component:m,decorators:[h],tags:[`autodocs`],parameters:{layout:`centered`},argTypes:{item:{control:`text`},menu:{control:`object`},openedFromRightClick:{control:`boolean`},posX:{control:`number`},posY:{control:`number`},isContextMenuCutOff:{control:`boolean`},genericEnterKey:{action:`genericEnterKey`},handleMenuClose:{action:`handleMenuClose`}}},_={args:{item:`Sample Item`,openedFromRightClick:!1,isContextMenuCutOff:!1},parameters:{docs:{description:{story:`A basic example of a context menu with sample items and notifications for actions.`}}},render:e=>d.jsx(m,{...e})},v=[`DefaultContextMenu`],_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{
+  args: {
+    item: 'Sample Item',
+    openedFromRightClick: false,
+    isContextMenuCutOff: false,
+  },
+  parameters: {
+    docs: {
+      description: {
+        story: 'A basic example of a context menu with sample items and notifications for actions.',
+      },
+    },
+  },
+  render: (args) => <ContextMenuWithNotifications {...args} />,
+}`,..._.parameters?.docs?.source}}}})))()}y();export{_ as DefaultContextMenu,v as __namedExportsOrder,g as default};

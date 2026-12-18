@@ -1,0 +1,285 @@
+{
+  "components": {
+    "overlay-tooltip": {
+      "id": "overlay-tooltip",
+      "path": "./src/stories/components/tooltip/Tooltip.stories.tsx",
+      "name": "Tooltip",
+      "description": "Tooltip component",
+      "jsDocTags": {
+        "property": [
+          "{ReactNode} children\n- The content that triggers the tooltip when hovered over.",
+          "{string} title\n- The main text displayed inside the tooltip. This is required.",
+          "{string} [subtitle]\n- An optional subtitle displayed below the main title inside the tooltip.",
+          "{'right' | 'left' | 'top' | 'bottom'} popsFrom\n- Determines the direction from which the tooltip appears relative to the trigger element.\n- \"right\": Tooltip appears to the right of the element.\n- \"left\": Tooltip appears to the left of the element.\n- \"top\": Tooltip appears above the element.\n- \"bottom\": Tooltip appears below the element.",
+          "{string} [className]\n- Additional CSS classes to style the tooltip container. Use to override default styles.",
+          "{number} [delayInMs]\n- The delay (in milliseconds) before hiding the tooltip after the mouse leaves the trigger element.\n- If not provided, the tooltip hides immediately.",
+          "{boolean} [arrow=true]\n- Whether to display the arrow pointing to the trigger element.\n- Default is true."
+        ],
+        "returns": [
+          "{JSX.Element}\n- A tooltip component that shows additional information when hovering over its children."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "src/components/overlay/tooltip/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "popsFrom": {
+            "name": "popsFrom",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"right\" | \"left\" | \"top\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "delayInMs": {
+            "name": "delayInMs",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          },
+          "arrow": {
+            "name": "arrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/overlay/tooltip/Tooltip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "popsFrom": {
+          "name": "popsFrom",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"right\" | \"left\" | \"top\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "right",
+              "left",
+              "top",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"right\" | \"left\" | \"top\" | \"bottom\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "delayInMs": {
+          "name": "delayInMs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "arrow": {
+          "name": "arrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

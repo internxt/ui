@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-display-table": {
+      "id": "data-display-table",
+      "name": "Table",
+      "path": "./src/stories/components/table/Table.stories.tsx",
+      "import": "import { Table, TableBody, TableCell, TableHeader, TableRow } from '@internxt/ui';",
+      "stories": {
+        "data-display-table--default": {
+          "id": "data-display-table--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Table>\n    <TableHeader>\n      <TableRow>\n        <TableCell isHeader>Date</TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Name</p>\n          </div>\n        </TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Activity</p>\n          </div>\n        </TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Access</p>\n          </div>\n        </TableCell>\n      </TableRow>\n    </TableHeader>\n    <TableBody>\n      {mockData.map((item, index) => (\n        <TableRow key={index}>\n          <TableCell isHeader>{item.date}</TableCell>\n          <TableCell className=\"pl-10\">\n            <div>{item.memberName}</div>\n            <div className=\"text-sm text-gray-50\">{item.memberEmail}</div>\n          </TableCell>\n          <TableCell className=\"pl-10\">\n            <span className={`${item.activity.color} font-medium`}>{item.activity.action}</span>\n          </TableCell>\n          <TableCell className=\"pl-10\">{item.access}</TableCell>\n        </TableRow>\n      ))}\n    </TableBody>\n  </Table>\n);",
+          "template": [
+            "const Default = () => (\n  <Table>\n    <TableHeader>\n      <TableRow>\n        <TableCell isHeader>Date</TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Name</p>\n          </div>\n        </TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Activity</p>\n          </div>\n        </TableCell>\n        <TableCell isHeader>\n          <div className=\"flex flex-row gap-6\">\n            <div className=\"border border-gray-10\" />\n            <p>Access</p>\n          </div>\n        </TableCell>\n      </TableRow>\n    </TableHeader>\n    <TableBody>\n      {mockData.map((item, index) => (\n        <TableRow key={index}>\n          <TableCell isHeader>{item.date}</TableCell>\n          <TableCell className=\"pl-10\">\n            <div>{item.memberName}</div>\n            <div className=\"text-sm text-gray-50\">{item.memberEmail}</div>\n          </TableCell>\n          <TableCell className=\"pl-10\">\n            <span className={`${item.activity.color} font-medium`}>{item.activity.action}</span>\n          </TableCell>\n          <TableCell className=\"pl-10\">{item.access}</TableCell>\n        </TableRow>\n      ))}\n    </TableBody>\n  </Table>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

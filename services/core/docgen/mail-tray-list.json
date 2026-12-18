@@ -1,0 +1,396 @@
+{
+  "components": {
+    "mail-tray-list": {
+      "id": "mail-tray-list",
+      "path": "./src/stories/components/mail/tray/Tray.stories.tsx",
+      "name": "TrayList",
+      "jsDocTags": {
+        "param": [
+          "{TrayListProps} TrayListProps - Props for the TrayList component"
+        ],
+        "prop": [
+          "{Array} TrayListProps.mails - An array of email objects",
+          "{string[]} TrayListProps.selectedEmails - An array of selected email IDs",
+          "{boolean} TrayListProps.loading - A boolean indicating loading state",
+          "{boolean} TrayListProps.checked - A boolean indicating whether all emails are checked",
+          "{string} TrayListProps.activeEmail - The ID of the currently active email",
+          "{boolean} TrayListProps.hasMoreItems - A boolean indicating whether there are more items to load",
+          "{ReactNode} TrayListProps.emptyState - A JSX element to display when there are no emails",
+          "{(id: string) => void} TrayListProps.onMailSelected - A function to handle email selection",
+          "{() => void} TrayListProps.onLoadMore - A function to load more emails"
+        ],
+        "returns": [
+          "{JSX.Element} The rendered TrayList component"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "TrayList",
+        "exportName": "default",
+        "filePath": "src/components/mail/tray/TrayList.tsx",
+        "props": {
+          "mails": {
+            "name": "mails",
+            "required": true,
+            "type": {
+              "name": "{ id: string; from: { name: string; avatar: string; }[]; subject: string; createdAt: string; body: string; read: boolean; }[]",
+              "element": {
+                "name": "{ id: string; from: { name: string; avatar: string; }[]; subject: string; createdAt: string; body: string; read: boolean; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "selectedEmails": {
+            "name": "selectedEmails",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "activeEmail": {
+            "name": "activeEmail",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "hasMoreItems": {
+            "name": "hasMoreItems",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "emptyState": {
+            "name": "emptyState",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "onMailSelected": {
+            "name": "onMailSelected",
+            "required": false,
+            "type": {
+              "name": "(id: string, isRead?: boolean | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "onMailChecked": {
+            "name": "onMailChecked",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          },
+          "onLoadMore": {
+            "name": "onLoadMore",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "TrayListProps",
+              "fileName": "src/components/mail/tray/TrayList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TrayListProps",
+                "fileName": "src/components/mail/tray/TrayList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mails": {
+          "name": "mails",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ id: string; from: { name: string; avatar: string; }[]; subject: string; createdAt: string; body: string; read: boolean; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ id: string; from: { name: string; avatar: string; }[]; subject: string; createdAt: string; body: string; read: boolean; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ id: string; from: { name: string; avatar: string; }[]; subject: string; createdAt: string; body: string; read: boolean; }[]"
+            }
+          }
+        },
+        "selectedEmails": {
+          "name": "selectedEmails",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "activeEmail": {
+          "name": "activeEmail",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hasMoreItems": {
+          "name": "hasMoreItems",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "emptyState": {
+          "name": "emptyState",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onMailSelected": {
+          "name": "onMailSelected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string, isRead?: boolean | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string, isRead?: boolean | undefined) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        },
+        "onMailChecked": {
+          "name": "onMailChecked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "onLoadMore": {
+          "name": "onLoadMore",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

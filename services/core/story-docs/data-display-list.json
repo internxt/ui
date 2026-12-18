@@ -1,0 +1,121 @@
+{
+  "components": {
+    "data-display-list": {
+      "id": "data-display-list",
+      "name": "List",
+      "path": "./src/stories/components/list/List.stories.tsx",
+      "import": "import { List } from '@internxt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "data-display-list--list-layout": {
+          "id": "data-display-list--list-layout",
+          "name": "List Layout",
+          "snippet": "const ListLayout = () => <ListWrapper\n  header={[\n    {\n      label: 'Name',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'name',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Power',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'power',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Type',\n      width: 'flex grow w-size',\n      name: 'type',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n  ]}\n  disableKeyboardShortcuts\n  items={[\n    { id: 1, name: 'Son Goku', power: 1500000, type: 'Saiyan' },\n    { id: 2, name: 'Vegeta', power: 1000000, type: 'Saiyan' },\n    { id: 3, name: 'Piccolo', power: 800000, type: 'Namekian' },\n    { id: 4, name: 'Son Gohan', power: 1000000, type: 'Saiyan' },\n    { id: 5, name: 'Krillin', power: 150000, type: 'Human' },\n    { id: 6, name: 'Trunks', power: 600000, type: 'Saiyan' },\n    { id: 7, name: 'Frieza', power: 1200000, type: 'Alien' },\n    { id: 8, name: 'Cell', power: 950000, type: 'Android' },\n    { id: 9, name: 'Majin Buu', power: 950000, type: 'Majin' },\n    { id: 12, name: 'Bulma', power: 5, type: 'Human' },\n    { id: 13, name: 'Yamcha', power: 50000, type: 'Human' },\n    { id: 14, name: 'Tien Shinhan', power: 180000, type: 'Human' },\n    { id: 15, name: 'Android 18', power: 900000, type: 'Android' },\n    { id: 16, name: 'Master Roshi', power: 10000, type: 'Human' },\n  ]}\n  itemComposition={[\n    (props) => (\n      <div\n        style={{\n          textAlign: 'left',\n          fontWeight: 'bold',\n        }}\n      >\n        {props.name}\n      </div>\n    ),\n    (props) => (\n      <div\n        style={{\n          color: 'darkblue',\n        }}\n      >\n        {props.power}\n      </div>\n    ),\n    (props) => <div style={{}}>{props.type}</div>,\n  ]}\n  className=\"max-h-[500px] overflow-y-auto\"\n/>;",
+          "template": [
+            "const ListLayout = () => <ListWrapper",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n  header={[\n    {\n      label: 'Name',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'name',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Power',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'power',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Type',\n      width: 'flex grow w-size',\n      name: 'type',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disableKeyboardShortcuts",
+              "text": "\n  disableKeyboardShortcuts",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { id: 1, name: 'Son Goku', power: 1500000, type: 'Saiyan' },\n    { id: 2, name: 'Vegeta', power: 1000000, type: 'Saiyan' },\n    { id: 3, name: 'Piccolo', power: 800000, type: 'Namekian' },\n    { id: 4, name: 'Son Gohan', power: 1000000, type: 'Saiyan' },\n    { id: 5, name: 'Krillin', power: 150000, type: 'Human' },\n    { id: 6, name: 'Trunks', power: 600000, type: 'Saiyan' },\n    { id: 7, name: 'Frieza', power: 1200000, type: 'Alien' },\n    { id: 8, name: 'Cell', power: 950000, type: 'Android' },\n    { id: 9, name: 'Majin Buu', power: 950000, type: 'Majin' },\n    { id: 12, name: 'Bulma', power: 5, type: 'Human' },\n    { id: 13, name: 'Yamcha', power: 50000, type: 'Human' },\n    { id: 14, name: 'Tien Shinhan', power: 180000, type: 'Human' },\n    { id: 15, name: 'Android 18', power: 900000, type: 'Android' },\n    { id: 16, name: 'Master Roshi', power: 10000, type: 'Human' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComposition",
+              "text": "\n  itemComposition={[\n    (props) => (\n      <div\n        style={{\n          textAlign: 'left',\n          fontWeight: 'bold',\n        }}\n      >\n        {props.name}\n      </div>\n    ),\n    (props) => (\n      <div\n        style={{\n          color: 'darkblue',\n        }}\n      >\n        {props.power}\n      </div>\n    ),\n    (props) => <div style={{}}>{props.type}</div>,\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "header",
+                "disableKeyboardShortcuts",
+                "items",
+                "itemComposition"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  className=\"max-h-[500px] overflow-y-auto\"\n/>;"
+          ]
+        },
+        "data-display-list--large-list": {
+          "id": "data-display-list--large-list",
+          "name": "Large List",
+          "snippet": "const LargeList = () => <ListWrapper\n  header={[\n    {\n      label: 'Name',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'name',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Power',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'power',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Type',\n      width: 'flex grow w-size',\n      name: 'type',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n  ]}\n  disableKeyboardShortcuts={false}\n  items={Array.from({ length: 5000 }, (_, i) => ({\n    id: i + 1,\n    name: `Fighter ${i + 1}`,\n    power: (i * 7919) % 1000000,\n    type: ['Saiyan', 'Human', 'Android', 'Namekian'][i % 4],\n  }))}\n  itemComposition={[\n    (props) => (\n      <div\n        style={{\n          textAlign: 'left',\n          fontWeight: 'bold',\n        }}\n      >\n        {props.name}\n      </div>\n    ),\n    (props) => (\n      <div\n        style={{\n          color: 'darkblue',\n        }}\n      >\n        {props.power}\n      </div>\n    ),\n    (props) => <div style={{}}>{props.type}</div>,\n  ]}\n  onEnterPressed={fn()}\n  keyBoardShortcutActions={{ onRKeyPressed: fn(), onBackspaceKeyPressed: fn() }}\n  className=\"h-screen overflow-y-auto\"\n/>;",
+          "template": [
+            "const LargeList = () => <ListWrapper",
+            {
+              "kind": "attr",
+              "arg": "header",
+              "text": "\n  header={[\n    {\n      label: 'Name',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'name',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Power',\n      width: 'flex grow min-w-driveNameHeader',\n      name: 'power',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n    {\n      label: 'Type',\n      width: 'flex grow w-size',\n      name: 'type',\n      orderable: true,\n      defaultDirection: 'ASC',\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disableKeyboardShortcuts",
+              "text": "\n  disableKeyboardShortcuts={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={Array.from({ length: 5000 }, (_, i) => ({\n    id: i + 1,\n    name: `Fighter ${i + 1}`,\n    power: (i * 7919) % 1000000,\n    type: ['Saiyan', 'Human', 'Android', 'Namekian'][i % 4],\n  }))}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComposition",
+              "text": "\n  itemComposition={[\n    (props) => (\n      <div\n        style={{\n          textAlign: 'left',\n          fontWeight: 'bold',\n        }}\n      >\n        {props.name}\n      </div>\n    ),\n    (props) => (\n      <div\n        style={{\n          color: 'darkblue',\n        }}\n      >\n        {props.power}\n      </div>\n    ),\n    (props) => <div style={{}}>{props.type}</div>,\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterPressed",
+              "text": "\n  onEnterPressed={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyBoardShortcutActions",
+              "text": "\n  keyBoardShortcutActions={{ onRKeyPressed: fn(), onBackspaceKeyPressed: fn() }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "header",
+                "disableKeyboardShortcuts",
+                "items",
+                "itemComposition",
+                "onEnterPressed",
+                "keyBoardShortcutActions"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  className=\"h-screen overflow-y-auto\"\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

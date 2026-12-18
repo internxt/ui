@@ -1,0 +1,98 @@
+{
+  "components": {
+    "input-copyable": {
+      "id": "input-copyable",
+      "name": "Copyable",
+      "path": "./src/stories/components/copyable/Copyable.stories.tsx",
+      "import": "import { Copyable } from '@internxt/ui';",
+      "stories": {
+        "input-copyable--default": {
+          "id": "input-copyable--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Copyable\n  text=\"Sample text to copy\"\n  copiedText=\"Copied!\"\n  copyToClipboardText=\"Copy to clipboard\"\n/>;",
+          "template": [
+            "const Default = () => <Copyable",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n  text=\"Sample text to copy\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "copiedText",
+              "text": "\n  copiedText=\"Copied!\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyToClipboardText",
+              "text": "\n  copyToClipboardText=\"Copy to clipboard\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "copiedText",
+                "copyToClipboardText"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "input-copyable--with-custom-class-name": {
+          "id": "input-copyable--with-custom-class-name",
+          "name": "With Custom Class Name",
+          "snippet": "const WithCustomClassName = () => <Copyable\n  text=\"Sample text to copy\"\n  copiedText=\"Done!\"\n  copyToClipboardText=\"Copy text\"\n  classText=\"text-green\"\n/>;",
+          "template": [
+            "const WithCustomClassName = () => <Copyable",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n  text=\"Sample text to copy\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "copiedText",
+              "text": "\n  copiedText=\"Done!\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyToClipboardText",
+              "text": "\n  copyToClipboardText=\"Copy text\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "classText",
+              "text": "\n  classText=\"text-green\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "text",
+                "copiedText",
+                "copyToClipboardText",
+                "classText"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

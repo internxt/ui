@@ -1,0 +1,342 @@
+{
+  "components": {
+    "input-rangeslider": {
+      "id": "input-rangeslider",
+      "path": "./src/stories/components/slider/RangeSlider.stories.ts",
+      "name": "RangeSlider",
+      "description": "RangeSlider component",
+      "jsDocTags": {
+        "param": [
+          "{RangeSliderProps} props - Properties of the RangeSlider component."
+        ],
+        "property": [
+          "{number} value\n- The current value of the slider.",
+          "{number} [min=0]\n- The minimum value of the slider. Defaults to 0 if not specified.",
+          "{number} max\n- The maximum value of the slider.",
+          "{number} [step]\n- The step interval for the slider. Defines how much the value increments or decrements on each step.",
+          "{number} [percentageForProgressSliderBar]\n- Optional. This value could control the width or progress of the slider,\nbut it's not used in the component directly.",
+          "{string} [className]\n- Optional class name to apply custom styles to the slider container.",
+          "{(value: number) => void} onChange\n- Callback function triggered when the slider value changes. Receives the new value as an argument.",
+          "{boolean} [disabled=false]\n- Optional flag to disable the slider. Defaults to false if not specified.",
+          "{string} [ariaLabel=\"Range slider\"]\n- Optional ARIA label for accessibility purposes. Defaults to 'Range slider' if not specified."
+        ],
+        "returns": [
+          "{JSX.Element}\n- The rendered RangeSlider component.\n\nThe slider visually represents its value with a linear gradient background.\nThe background dynamically adjusts as the slider's value changes, reflecting the percentage of progress.\nThe slider supports custom min, max, and step values, and handles input changes via the `onChange` callback.\n\nThe component also provides accessibility through the `aria-label` attribute."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "RangeSlider",
+        "exportName": "RangeSlider",
+        "filePath": "src/components/input/slider/index.ts",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "percentageForProgressSliderBar": {
+            "name": "percentageForProgressSliderBar",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Range slider'"
+            },
+            "parent": {
+              "name": "RangeSliderProps",
+              "fileName": "src/components/input/slider/RangeSlider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RangeSliderProps",
+                "fileName": "src/components/input/slider/RangeSlider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "percentageForProgressSliderBar": {
+          "name": "percentageForProgressSliderBar",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Range slider'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "components": {
+    "mail-messagecheap": {
+      "id": "mail-messagecheap",
+      "path": "./src/stories/components/mail/tray/message/MessageCheap.stories.tsx",
+      "name": "MessageCheap",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MessageCheap",
+        "exportName": "default",
+        "filePath": "src/components/mail/cheaps/MessageCheap.tsx",
+        "props": {
+          "email": {
+            "name": "email",
+            "required": true,
+            "type": {
+              "name": "{ id: string; from: { name: string; avatar: string; }; subject: string; createdAt: string; body: string; read: boolean; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          },
+          "participants": {
+            "name": "participants",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": true,
+            "type": {
+              "name": "(id: string, isRead?: boolean | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MessageCheapProps",
+              "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MessageCheapProps",
+                "fileName": "src/components/mail/cheaps/MessageCheap.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "email": {
+          "name": "email",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ id: string; from: { name: string; avatar: string; }; subject: string; createdAt: string; body: string; read: boolean; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ id: string; from: { name: string; avatar: string; }; subject: string; createdAt: string; body: string; read: boolean; }"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "participants": {
+          "name": "participants",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string, isRead?: boolean | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string, isRead?: boolean | undefined) => void"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

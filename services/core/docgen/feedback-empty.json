@@ -1,0 +1,192 @@
+{
+  "components": {
+    "feedback-empty": {
+      "id": "feedback-empty",
+      "path": "./src/stories/components/empty/Empty.stories.tsx",
+      "name": "Empty",
+      "description": "Empty component\n\nThis component is used to display a message or placeholder content when there is no data or items available.\nIt allows for a customizable icon, title, subtitle, and an optional action button.",
+      "jsDocTags": {
+        "property": [
+          "{JSX.Element} icon\n- The icon to be displayed at the top of the component. This can be any valid React element.",
+          "{string} title\n- The main title or heading to be displayed in the component.",
+          "{string} subtitle\n- A secondary subtitle or description.",
+          "{object} [action]\n- An optional object containing details for an action button that can be displayed.",
+          "{string} action.text\n- The text to display on the action button.",
+          "{Function} [contextMenuClick]\n- An optional function to handle right-click (context menu) interactions on the component."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Empty",
+        "exportName": "Empty",
+        "filePath": "src/components/feedback/empty/index.ts",
+        "props": {
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "Element"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyProps",
+              "fileName": "src/components/feedback/empty/Empty.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyProps",
+                "fileName": "src/components/feedback/empty/Empty.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyProps",
+              "fileName": "src/components/feedback/empty/Empty.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyProps",
+                "fileName": "src/components/feedback/empty/Empty.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyProps",
+              "fileName": "src/components/feedback/empty/Empty.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyProps",
+                "fileName": "src/components/feedback/empty/Empty.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "{ text: string; icon: Icon; style: \"plain\" | \"elevated\"; onClick: () => void; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyProps",
+              "fileName": "src/components/feedback/empty/Empty.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyProps",
+                "fileName": "src/components/feedback/empty/Empty.tsx"
+              }
+            ]
+          },
+          "contextMenuClick": {
+            "name": "contextMenuClick",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<HTMLDivElement, MouseEvent>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyProps",
+              "fileName": "src/components/feedback/empty/Empty.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyProps",
+                "fileName": "src/components/feedback/empty/Empty.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Element"
+          },
+          "table": {
+            "type": {
+              "summary": "Element"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ text: string; icon: Icon; style: \"plain\" | \"elevated\"; onClick: () => void; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ text: string; icon: Icon; style: \"plain\" | \"elevated\"; onClick: () => void; }"
+            }
+          }
+        },
+        "contextMenuClick": {
+          "name": "contextMenuClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<HTMLDivElement, MouseEvent>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<HTMLDivElement, MouseEvent>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

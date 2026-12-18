@@ -1,0 +1,376 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./src/stories/components/breadcrumbs/breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs, Menu } from '@internxt/ui';\nimport { CaretDown } from '@phosphor-icons/react';\nimport { DndProvider, useDrop } from 'react-dnd';\nimport { useState, useRef, useEffect } from 'react';",
+      "stories": {
+        "navigation-breadcrumbs--default-breadcrumbs": {
+          "id": "navigation-breadcrumbs--default-breadcrumbs",
+          "name": "Default Breadcrumbs",
+          "snippet": "const DefaultBreadcrumbs = () => (\n  <Breadcrumbs\n    items={[\n      { uuid: '1', label: 'Home', icon: null, active: true },\n      { uuid: '2', label: 'Category', icon: null, active: true },\n      { uuid: '3', label: 'Product', icon: null, active: false },\n    ]}\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}\n    isSomeItemSelected={false}\n    selectedItems={[]}\n    onItemDropped={() => () => Promise.resolve()}\n    canItemDrop={() => () => true}\n    acceptedTypes={['breadcrumb']}\n    dispatch={{}}\n    itemComponent={() => <ExampleIconBlue />}\n    useDrop={useDrop}\n  />\n);",
+          "template": [
+            "const DefaultBreadcrumbs = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { uuid: '1', label: 'Home', icon: null, active: true },\n      { uuid: '2', label: 'Category', icon: null, active: true },\n      { uuid: '3', label: 'Product', icon: null, active: false },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "namePath",
+              "text": "\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSomeItemSelected",
+              "text": "\n    isSomeItemSelected={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedItems",
+              "text": "\n    selectedItems={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemDropped",
+              "text": "\n    onItemDropped={() => () => Promise.resolve()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "canItemDrop",
+              "text": "\n    canItemDrop={() => () => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "acceptedTypes",
+              "text": "\n    acceptedTypes={['breadcrumb']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dispatch",
+              "text": "\n    dispatch={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComponent",
+              "text": "\n    itemComponent={() => <ExampleIconBlue />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useDrop",
+              "text": "\n    useDrop={useDrop}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "namePath",
+                "isSomeItemSelected",
+                "selectedItems",
+                "onItemDropped",
+                "canItemDrop",
+                "acceptedTypes",
+                "dispatch",
+                "itemComponent",
+                "useDrop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `ExampleIconBlue` could not be resolved statically."
+        },
+        "navigation-breadcrumbs--breadcrumb-with-hidden-items": {
+          "id": "navigation-breadcrumbs--breadcrumb-with-hidden-items",
+          "name": "Breadcrumb With Hidden Items",
+          "snippet": "const BreadcrumbWithHiddenItems = () => (\n  <Breadcrumbs\n    items={[\n      ...breadcrumbItems,\n      { uuid: '4', label: 'Extra Item', icon: null, active: false },\n      { uuid: '5', label: 'More Items', icon: null, active: false },\n    ]}\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}\n    isSomeItemSelected={false}\n    selectedItems={[]}\n    onItemDropped={() => () => Promise.resolve()}\n    canItemDrop={() => () => true}\n    acceptedTypes={['breadcrumb']}\n    dispatch={{}}\n    itemComponent={() => <ExampleIconBlue />}\n    useDrop={useDrop}\n  />\n);",
+          "template": [
+            "const BreadcrumbWithHiddenItems = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      ...breadcrumbItems,\n      { uuid: '4', label: 'Extra Item', icon: null, active: false },\n      { uuid: '5', label: 'More Items', icon: null, active: false },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "namePath",
+              "text": "\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSomeItemSelected",
+              "text": "\n    isSomeItemSelected={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedItems",
+              "text": "\n    selectedItems={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemDropped",
+              "text": "\n    onItemDropped={() => () => Promise.resolve()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "canItemDrop",
+              "text": "\n    canItemDrop={() => () => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "acceptedTypes",
+              "text": "\n    acceptedTypes={['breadcrumb']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dispatch",
+              "text": "\n    dispatch={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComponent",
+              "text": "\n    itemComponent={() => <ExampleIconBlue />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useDrop",
+              "text": "\n    useDrop={useDrop}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "namePath",
+                "isSomeItemSelected",
+                "selectedItems",
+                "onItemDropped",
+                "canItemDrop",
+                "acceptedTypes",
+                "dispatch",
+                "itemComponent",
+                "useDrop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `breadcrumbItems`, `ExampleIconBlue` could not be resolved statically."
+        },
+        "navigation-breadcrumbs--breadcrumb-with-icons": {
+          "id": "navigation-breadcrumbs--breadcrumb-with-icons",
+          "name": "Breadcrumb With Icons",
+          "snippet": "const BreadcrumbWithIcons = () => (\n  <Breadcrumbs\n    items={[\n      ...breadcrumbItems,\n      { uuid: '4', label: 'Extra Item', icon: <ExampleIconGreen />, active: false },\n      { uuid: '5', label: 'More Items', icon: <ExampleIconGreen />, active: false },\n    ]}\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}\n    isSomeItemSelected={false}\n    selectedItems={[]}\n    onItemDropped={() => () => Promise.resolve()}\n    canItemDrop={() => () => true}\n    acceptedTypes={['breadcrumb']}\n    dispatch={{}}\n    itemComponent={() => <ExampleIconBlue />}\n    useDrop={useDrop}\n  />\n);",
+          "template": [
+            "const BreadcrumbWithIcons = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      ...breadcrumbItems,\n      { uuid: '4', label: 'Extra Item', icon: <ExampleIconGreen />, active: false },\n      { uuid: '5', label: 'More Items', icon: <ExampleIconGreen />, active: false },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "namePath",
+              "text": "\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSomeItemSelected",
+              "text": "\n    isSomeItemSelected={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedItems",
+              "text": "\n    selectedItems={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemDropped",
+              "text": "\n    onItemDropped={() => () => Promise.resolve()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "canItemDrop",
+              "text": "\n    canItemDrop={() => () => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "acceptedTypes",
+              "text": "\n    acceptedTypes={['breadcrumb']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dispatch",
+              "text": "\n    dispatch={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComponent",
+              "text": "\n    itemComponent={() => <ExampleIconBlue />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useDrop",
+              "text": "\n    useDrop={useDrop}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "namePath",
+                "isSomeItemSelected",
+                "selectedItems",
+                "onItemDropped",
+                "canItemDrop",
+                "acceptedTypes",
+                "dispatch",
+                "itemComponent",
+                "useDrop"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `breadcrumbItems`, `ExampleIconGreen`, `ExampleIconBlue` could not be resolved statically."
+        },
+        "navigation-breadcrumbs--breadcrumbs-with-custom-menu": {
+          "id": "navigation-breadcrumbs--breadcrumbs-with-custom-menu",
+          "name": "Breadcrumbs With Custom Menu",
+          "snippet": "const BreadcrumbsWithCustomMenu = () => (\n  <Breadcrumbs\n    items={[\n      { uuid: '1', label: 'Home', icon: null, active: true },\n      { uuid: '2', label: 'Category', icon: null, active: true },\n      { uuid: '3', label: 'Product', icon: null, active: false },\n    ]}\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}\n    isSomeItemSelected={false}\n    selectedItems={[]}\n    onItemDropped={() => () => Promise.resolve()}\n    canItemDrop={() => () => true}\n    acceptedTypes={['breadcrumb']}\n    dispatch={{}}\n    itemComponent={() => <ExampleIconBlue />}\n    useDrop={useDrop}\n    menu={(props: BreadcrumbsMenuProps): JSX.Element => {\n      const [isVisible, setIsVisible] = useState(true);\n      const [menuPosition, setMenuPosition] = useState({ top: 0, left: 0 });\n      const labelRef = useRef<HTMLSpanElement | null>(null);\n\n      useEffect(() => {\n        if (isVisible && labelRef.current) {\n          const rect = labelRef.current.getBoundingClientRect();\n          setMenuPosition({\n            top: rect.bottom + window.scrollY,\n            left: rect.left + window.scrollX,\n          });\n        }\n      }, [isVisible]);\n\n      const handleClick = () => {\n        setIsVisible(!isVisible);\n      };\n      return (\n        <>\n          <span ref={labelRef} onClick={handleClick} style={{ cursor: 'pointer' }}>\n            {props.item.label}\n          </span>\n          {isVisible && (\n            <div\n              style={{\n                position: 'absolute',\n                top: menuPosition.top,\n                left: menuPosition.left,\n                backgroundColor: 'white',\n                border: '1px solid #ccc',\n                zIndex: 10,\n              }}\n            >\n              <Menu\n                item={{ id: 1, name: 'Sample Item' }}\n                handleMenuClose={handleClick}\n                isOpen={false}\n                menu={[\n                  { name: 'Title', isTitle: () => true },\n                  { separator: true },\n                  { name: 'Option 1', action: () => alert('Option 1 selected') },\n                  { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected') },\n                  { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected') },\n                  {\n                    name: 'Option 4',\n                    action: () => alert('Option 4 selected'),\n                  },\n                ]}\n              />\n            </div>\n          )}\n          <CaretDown onClick={handleClick} weight=\"fill\" />\n        </>\n      );\n    }}\n  />\n);",
+          "template": [
+            "const BreadcrumbsWithCustomMenu = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { uuid: '1', label: 'Home', icon: null, active: true },\n      { uuid: '2', label: 'Category', icon: null, active: true },\n      { uuid: '3', label: 'Product', icon: null, active: false },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "namePath",
+              "text": "\n    namePath={[\n      { name: 'Home', uuid: '1' },\n      { name: 'Category', uuid: '2' },\n      { name: 'Product', uuid: '3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSomeItemSelected",
+              "text": "\n    isSomeItemSelected={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedItems",
+              "text": "\n    selectedItems={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemDropped",
+              "text": "\n    onItemDropped={() => () => Promise.resolve()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "canItemDrop",
+              "text": "\n    canItemDrop={() => () => true}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "acceptedTypes",
+              "text": "\n    acceptedTypes={['breadcrumb']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dispatch",
+              "text": "\n    dispatch={{}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemComponent",
+              "text": "\n    itemComponent={() => <ExampleIconBlue />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useDrop",
+              "text": "\n    useDrop={useDrop}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "menu",
+              "text": "\n    menu={(props: BreadcrumbsMenuProps): JSX.Element => {\n      const [isVisible, setIsVisible] = useState(true);\n      const [menuPosition, setMenuPosition] = useState({ top: 0, left: 0 });\n      const labelRef = useRef<HTMLSpanElement | null>(null);\n\n      useEffect(() => {\n        if (isVisible && labelRef.current) {\n          const rect = labelRef.current.getBoundingClientRect();\n          setMenuPosition({\n            top: rect.bottom + window.scrollY,\n            left: rect.left + window.scrollX,\n          });\n        }\n      }, [isVisible]);\n\n      const handleClick = () => {\n        setIsVisible(!isVisible);\n      };\n      return (\n        <>\n          <span ref={labelRef} onClick={handleClick} style={{ cursor: 'pointer' }}>\n            {props.item.label}\n          </span>\n          {isVisible && (\n            <div\n              style={{\n                position: 'absolute',\n                top: menuPosition.top,\n                left: menuPosition.left,\n                backgroundColor: 'white',\n                border: '1px solid #ccc',\n                zIndex: 10,\n              }}\n            >\n              <Menu\n                item={{ id: 1, name: 'Sample Item' }}\n                handleMenuClose={handleClick}\n                isOpen={false}\n                menu={[\n                  { name: 'Title', isTitle: () => true },\n                  { separator: true },\n                  { name: 'Option 1', action: () => alert('Option 1 selected') },\n                  { name: 'Option 2', disabled: () => true, action: () => alert('Option 2 selected') },\n                  { name: 'Option 3', disabled: () => false, action: () => alert('Option 3 selected') },\n                  {\n                    name: 'Option 4',\n                    action: () => alert('Option 4 selected'),\n                  },\n                ]}\n              />\n            </div>\n          )}\n          <CaretDown onClick={handleClick} weight=\"fill\" />\n        </>\n      );\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "namePath",
+                "isSomeItemSelected",
+                "selectedItems",
+                "onItemDropped",
+                "canItemDrop",
+                "acceptedTypes",
+                "dispatch",
+                "itemComponent",
+                "useDrop",
+                "menu"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `ExampleIconBlue` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "input-radio-button": {
+      "id": "input-radio-button",
+      "name": "RadioButton",
+      "path": "./src/stories/components/radioButton/RadioButton.stories.ts",
+      "import": "import { RadioButton } from '@internxt/ui';",
+      "stories": {
+        "input-radio-button--radio-button-checked": {
+          "id": "input-radio-button--radio-button-checked",
+          "name": "Radio Button Checked",
+          "snippet": "const RadioButtonChecked = () => <RadioButton checked />;",
+          "template": [
+            "const RadioButtonChecked = () => <RadioButton",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

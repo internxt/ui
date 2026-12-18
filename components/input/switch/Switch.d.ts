@@ -29,5 +29,5 @@ export interface SwitchComponentProps {
  * @property {(e?: unknown) => void} [onClick]
  * - A callback function triggered when the switch is clicked. Allows for custom click behavior.
  */
-declare const SwitchComponent: ({ disabled, id, dataTestId, size, onClick, onCheckedChange, }: SwitchComponentProps) => import("react/jsx-runtime").JSX.Element;
+declare const SwitchComponent: ({ disabled, id, dataTestId, size, onClick, onCheckedChange, }: SwitchComponentProps) => import('../../../../node_modules/react').JSX.Element;
 export default SwitchComponent;

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "input-rangeslider": {
+      "id": "input-rangeslider",
+      "name": "RangeSlider",
+      "path": "./src/stories/components/slider/RangeSlider.stories.ts",
+      "import": "import { RangeSlider } from '@internxt/ui';",
+      "stories": {
+        "input-rangeslider--range-slider-component": {
+          "id": "input-rangeslider--range-slider-component",
+          "name": "Range Slider Component",
+          "snippet": "const RangeSliderComponent = () => <RangeSlider min={0} max={100} value={50} />;",
+          "template": [
+            "const RangeSliderComponent = () => <RangeSlider",
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": " min={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " max={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={50}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "min",
+                "max",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

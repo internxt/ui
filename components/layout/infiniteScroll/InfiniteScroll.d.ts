@@ -40,5 +40,5 @@ export interface InfiniteScrollProps {
  * comes into view. When this happens, it triggers the `handleNextPage` callback to load the next set of items.
  * It also shows the loader element only when there are more items to load (`hasMoreItems` is `true`).
  */
-declare const InfiniteScroll: ({ children, handleNextPage, hasMoreItems, loader, scrollableTarget, classNameLoader, }: InfiniteScrollProps) => import("react/jsx-runtime").JSX.Element;
+declare const InfiniteScroll: ({ children, handleNextPage, hasMoreItems, loader, scrollableTarget, classNameLoader, }: InfiniteScrollProps) => React.JSX.Element;
 export default InfiniteScroll;

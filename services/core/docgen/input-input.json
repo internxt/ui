@@ -1,0 +1,914 @@
+{
+  "components": {
+    "input-input": {
+      "id": "input-input",
+      "path": "./src/stories/components/input/Input.stories.ts",
+      "name": "Input",
+      "description": "Input component",
+      "jsDocTags": {
+        "property": [
+          "{string} [className]\n- Optional custom class name to be applied to the outermost container of the input.",
+          "{string} [label]\n- The label for the input field.",
+          "{'default' | 'search' | 'password' | 'email'} [variant]\n- The variant of the input field. Determines the input type and visual style.\n- 'default': Regular input field.\n- 'search': Search field with a magnifying glass icon.\n- 'password': Password input with an option to toggle visibility.\n- 'email': Email input with specific email validation.",
+          "{'error' | 'warning' | 'success'} [accent]\n- Optional accent color for the input border and message.\n- 'error': Red border and error message.\n- 'warning': Orange border and warning message.\n- 'success': Green border and success message.",
+          "{boolean} [disabled]\n- If true, disables the input field, preventing user interaction.",
+          "{string} [placeholder]\n- The placeholder text displayed inside the input when it is empty.",
+          "{string} [value]\n- The current value of the input field.",
+          "{number} [maxLength]\n- Maximum number of characters allowed in the input field.",
+          "{(v: string) => void} [onChange]\n- Callback function that is called whenever the input value changes.",
+          "{() => void} [onClear]\n- Callback function that is called when the clear button is clicked in the search variant.",
+          "{() => void} [onFocus]\n- Callback function that is called when the input gains focus.",
+          "{() => void} [onBlur]\n- Callback function that is called when the input loses focus.",
+          "{string} [message]\n- Optional message displayed below the input. Used for feedback like error or success.",
+          "{boolean} [autofocus]\n- If true, the input will automatically gain focus when the component is rendered.",
+          "{'on' | 'off'} [autoComplete]\n- Controls the auto-completion behavior of the input. Defaults to 'on'.",
+          "{string} [dataTest]\n- Optional data attribute for testing purposes, used for targeting the input element in tests.",
+          "{string} [name]\n- The name attribute of the input field, used in form submissions.",
+          "{boolean} [required]\n- If true, the input is marked as required for form validation.",
+          "{string} [labelDataCy]\n- Optional data attribute for targeting the label element in tests.",
+          "{string} [inputDataCy]\n- Optional data attribute for targeting the input element itself in tests.",
+          "{string} [inputClassName]\n- Optional custom class name to be applied directly to the input element.\n- These classes will be added after the default classes and can override them.",
+          "{string} [borderRadius='rounded-md']\n- Optional Tailwind class to control the border radius of the input.\n- Defaults to 'rounded-md' if not specified.",
+          "{string} [fontClasses='text-lg font-normal']\n- Optional Tailwind class to control the font size and font weight of the input.\n- Defaults to 'text-lg font-normal' if not specified.",
+          "{(e: KeyboardEvent<HTMLInputElement>) => void} [onKeyDown]\n- Callback function for handling keydown events in the input field."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/input/input/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"search\" | \"password\" | \"email\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"password\""
+                },
+                {
+                  "value": "\"email\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "accent": {
+            "name": "accent",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"warning\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "maxLength": {
+            "name": "maxLength",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(v: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "message": {
+            "name": "message",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "autofocus": {
+            "name": "autofocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "autoComplete": {
+            "name": "autoComplete",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"on\" | \"off\"",
+              "value": [
+                {
+                  "value": "\"on\""
+                },
+                {
+                  "value": "\"off\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'on'"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "dataTest": {
+            "name": "dataTest",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "labelDataCy": {
+            "name": "labelDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "inputDataCy": {
+            "name": "inputDataCy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "(e: KeyboardEvent<HTMLInputElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "borderRadius": {
+            "name": "borderRadius",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'rounded-md'"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          },
+          "fontClasses": {
+            "name": "fontClasses",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'text-lg font-normal'"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input/Input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"search\" | \"password\" | \"email\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "search",
+              "password",
+              "email"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"search\" | \"password\" | \"email\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "accent": {
+          "name": "accent",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"warning\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "warning",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"warning\" | \"success\""
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "maxLength": {
+          "name": "maxLength",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: string) => void"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "message": {
+          "name": "message",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autofocus": {
+          "name": "autofocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "autoComplete": {
+          "name": "autoComplete",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"on\" | \"off\"",
+            "name": "enum",
+            "value": [
+              "on",
+              "off"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"on\" | \"off\""
+            },
+            "defaultValue": {
+              "summary": "'on'"
+            }
+          }
+        },
+        "dataTest": {
+          "name": "dataTest",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "labelDataCy": {
+          "name": "labelDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputDataCy": {
+          "name": "inputDataCy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: KeyboardEvent<HTMLInputElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: KeyboardEvent<HTMLInputElement>) => void"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "borderRadius": {
+          "name": "borderRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'rounded-md'"
+            }
+          }
+        },
+        "fontClasses": {
+          "name": "fontClasses",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'text-lg font-normal'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

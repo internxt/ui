@@ -1,0 +1,321 @@
+{
+  "components": {
+    "navigation-dropdown": {
+      "id": "navigation-dropdown",
+      "path": "./src/stories/components/dropdown/Dropdown.stories.tsx",
+      "name": "Dropdown",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Dropdown",
+        "exportName": "Dropdown",
+        "filePath": "src/components/navigation/dropdown/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode | ((obj: { open: boolean; }) => Element)"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": false,
+            "type": {
+              "name": "{ text: string; onClick: () => void; }[]",
+              "element": {
+                "name": "{ text: string; onClick: () => void; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "classButton": {
+            "name": "classButton",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "menuItems": {
+            "name": "menuItems",
+            "required": false,
+            "type": {
+              "name": "ReactNode[]",
+              "element": {
+                "name": "ReactNode"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "classMenuItems": {
+            "name": "classMenuItems",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "openDirection": {
+            "name": "openDirection",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "dropdownActionsContext": {
+            "name": "dropdownActionsContext",
+            "required": false,
+            "type": {
+              "name": "MenuItemType<T>[]",
+              "element": {
+                "name": "MenuItemType<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "item": {
+            "name": "item",
+            "required": false,
+            "type": {
+              "name": "T"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{} as T"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/navigation/dropdown/Dropdown.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T"
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode | ((obj: { open: boolean; }) => Element)"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode | ((obj: { open: boolean; }) => Element)"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "{ text: string; onClick: () => void; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ text: string; onClick: () => void; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ text: string; onClick: () => void; }[]"
+            }
+          }
+        },
+        "classButton": {
+          "name": "classButton",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "menuItems": {
+          "name": "menuItems",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ReactNode[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode[]"
+            }
+          }
+        },
+        "classMenuItems": {
+          "name": "classMenuItems",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "openDirection": {
+          "name": "openDirection",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\""
+            }
+          }
+        },
+        "dropdownActionsContext": {
+          "name": "dropdownActionsContext",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MenuItemType<T>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItemType<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MenuItemType<T>[]"
+            }
+          }
+        },
+        "item": {
+          "name": "item",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "T"
+          },
+          "table": {
+            "type": {
+              "summary": "T"
+            },
+            "defaultValue": {
+              "summary": "{} as T"
+            }
+          }
+        }
+      }
+    }
+  }
+}

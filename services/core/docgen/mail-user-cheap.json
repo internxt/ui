@@ -1,0 +1,123 @@
+{
+  "components": {
+    "mail-user-cheap": {
+      "id": "mail-user-cheap",
+      "path": "./src/stories/components/mail/cheaps/user/UserCheap.stories.tsx",
+      "name": "UserCheap",
+      "description": "A cheap user component to render a user's information.",
+      "jsDocTags": {
+        "param": [
+          "{UserCheapProps} props - The props object.",
+          "{string} props.fullName - The user's full name.",
+          "{string} props.email - The user's email address.",
+          "{string} [props.avatar] - The user's avatar URL. If not provided, the avatar will be generated from the user's name."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "UserCheap",
+        "exportName": "default",
+        "filePath": "src/components/mail/cheaps/user/UserCheap.tsx",
+        "props": {
+          "fullName": {
+            "name": "fullName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UserCheapProps",
+              "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UserCheapProps",
+                "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+              }
+            ]
+          },
+          "email": {
+            "name": "email",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UserCheapProps",
+              "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UserCheapProps",
+                "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "UserCheapProps",
+              "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+            },
+            "declarations": [
+              {
+                "name": "UserCheapProps",
+                "fileName": "src/components/mail/cheaps/user/UserCheap.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fullName": {
+          "name": "fullName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "email": {
+          "name": "email",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

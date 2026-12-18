@@ -1,0 +1,317 @@
+{
+  "components": {
+    "input-input": {
+      "id": "input-input",
+      "name": "Input",
+      "path": "./src/stories/components/input/Input.stories.ts",
+      "import": "import { Input } from '@internxt/ui';",
+      "stories": {
+        "input-input--text": {
+          "id": "input-input--text",
+          "name": "Text",
+          "snippet": "const Text = () => (\n  <Input\n    label=\"Text Input\"\n    variant=\"default\"\n    value=\"\"\n    placeholder=\"Type something...\"\n    maxLength={20}\n  />\n);",
+          "template": [
+            "const Text = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Text Input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Type something...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "placeholder",
+                "maxLength"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--search": {
+          "id": "input-input--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n  <Input\n    label=\"Search Input\"\n    variant=\"search\"\n    value=\"\"\n    placeholder=\"Search...\"\n  />\n);",
+          "template": [
+            "const Search = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Search Input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--password": {
+          "id": "input-input--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <Input\n    label=\"Password Input\"\n    variant=\"password\"\n    value=\"\"\n    placeholder=\"Enter password...\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Password Input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Enter password...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--success-message": {
+          "id": "input-input--success-message",
+          "name": "Success Message",
+          "snippet": "const SuccessMessage = () => (\n  <Input\n    label=\"Input with Success Message\"\n    variant=\"default\"\n    value=\"\"\n    message=\"Your input is correct!\"\n    accent=\"success\"\n  />\n);",
+          "template": [
+            "const SuccessMessage = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Input with Success Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"Your input is correct!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accent",
+              "text": "\n    accent=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "message",
+                "accent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--error-message": {
+          "id": "input-input--error-message",
+          "name": "Error Message",
+          "snippet": "const ErrorMessage = () => (\n  <Input\n    label=\"Input with Error Message\"\n    variant=\"default\"\n    value=\"\"\n    message=\"There was an error!\"\n    accent=\"error\"\n  />\n);",
+          "template": [
+            "const ErrorMessage = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Input with Error Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"There was an error!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accent",
+              "text": "\n    accent=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "message",
+                "accent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "input-input--warning-message": {
+          "id": "input-input--warning-message",
+          "name": "Warning Message",
+          "snippet": "const WarningMessage = () => (\n  <Input\n    label=\"Input with Warning Message\"\n    variant=\"default\"\n    value=\"\"\n    message=\"This is a warning!\"\n    accent=\"warning\"\n  />\n);",
+          "template": [
+            "const WarningMessage = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Input with Warning Message\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"This is a warning!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accent",
+              "text": "\n    accent=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "value",
+                "message",
+                "accent"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

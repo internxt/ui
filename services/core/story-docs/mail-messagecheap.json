@@ -1,0 +1,247 @@
+{
+  "components": {
+    "mail-messagecheap": {
+      "id": "mail-messagecheap",
+      "name": "MessageCheap",
+      "path": "./src/stories/components/mail/tray/message/MessageCheap.stories.tsx",
+      "import": "import { MessageCheap } from '@internxt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "mail-messagecheap--default": {
+          "id": "mail-messagecheap--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}\n    active={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-messagecheap--active": {
+          "id": "mail-messagecheap--active",
+          "name": "Active",
+          "snippet": "const Active = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}\n    active\n  />\n);",
+          "template": [
+            "const Active = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-messagecheap--read": {
+          "id": "mail-messagecheap--read",
+          "name": "Read",
+          "snippet": "const Read = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: true,\n    }}\n    active={false}\n  />\n);",
+          "template": [
+            "const Read = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-messagecheap--unread": {
+          "id": "mail-messagecheap--unread",
+          "name": "Unread",
+          "snippet": "const Unread = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}\n    active={false}\n  />\n);",
+          "template": [
+            "const Unread = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '1',\n      from: { name: 'John Doe', avatar: '' },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-messagecheap--long-content": {
+          "id": "mail-messagecheap--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '2',\n      from: { name: 'Alexander Maximilian Richardson III', avatar: '' },\n      subject: 'Important: Project deadline extension request for Q4 deliverables',\n      createdAt: 'Yesterday',\n      body: 'This is a very long email body that should be truncated when it exceeds the available width of the container.',\n      read: false,\n    }}\n    active={false}\n  />\n);",
+          "template": [
+            "const LongContent = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '2',\n      from: { name: 'Alexander Maximilian Richardson III', avatar: '' },\n      subject: 'Important: Project deadline extension request for Q4 deliverables',\n      createdAt: 'Yesterday',\n      body: 'This is a very long email body that should be truncated when it exceeds the available width of the container.',\n      read: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-messagecheap--with-avatar": {
+          "id": "mail-messagecheap--with-avatar",
+          "name": "With Avatar",
+          "snippet": "const WithAvatar = () => (\n  <MessageCheap\n    onClick={fn()}\n    email={{\n      id: '1',\n      from: {\n        name: 'Jane Smith',\n        avatar: 'https://i.pravatar.cc/150?img=5',\n      },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}\n    active={false}\n  />\n);",
+          "template": [
+            "const WithAvatar = () => (\n  <MessageCheap",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email={{\n      id: '1',\n      from: {\n        name: 'Jane Smith',\n        avatar: 'https://i.pravatar.cc/150?img=5',\n      },\n      subject: 'Meeting tomorrow',\n      createdAt: '10:30 AM',\n      body: 'Hi, just a reminder about our meeting tomorrow at 3pm.',\n      read: false,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "email",
+                "active"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

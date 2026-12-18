@@ -28,5 +28,5 @@ interface ListHeaderProps<T, F> {
     onOrderableColumnClicked: (column: HeaderProps<T, F>) => void;
     onClose?: () => void;
 }
-declare const ListHeader: <T, F extends keyof T>({ selectedItems, onTopSelectionCheckboxClick, items, header, orderBy, onOrderableColumnClicked, menu, displayMenuDiv, isVerticalScrollbarVisible, checkboxDataCy, onClose, }: ListHeaderProps<T, F>) => import("react/jsx-runtime").JSX.Element;
+declare const ListHeader: <T, F extends keyof T>({ selectedItems, onTopSelectionCheckboxClick, items, header, orderBy, onOrderableColumnClicked, menu, displayMenuDiv, isVerticalScrollbarVisible, checkboxDataCy, onClose, }: ListHeaderProps<T, F>) => import('../../../../node_modules/react').JSX.Element;
 export default ListHeader;

@@ -1,0 +1,79 @@
+{
+  "components": {
+    "data-display-card": {
+      "id": "data-display-card",
+      "name": "Card",
+      "path": "./src/stories/components/card/Card.stories.tsx",
+      "import": "import { Card } from '@internxt/ui';",
+      "stories": {
+        "data-display-card--default": {
+          "id": "data-display-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Card className=\"\">\n    <div>\n      <h3 className=\"text-xl font-semibold\">Default Card</h3>\n      <p className=\"text-gray-700\">This is a simple card.</p>\n    </div>\n  </Card>\n);",
+          "template": [
+            "const Default = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div>\n      <h3 className=\"text-xl font-semibold\">Default Card</h3>\n      <p className=\"text-gray-700\">This is a simple card.</p>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "data-display-card--custom-styled-card": {
+          "id": "data-display-card--custom-styled-card",
+          "name": "Custom Styled Card",
+          "snippet": "const CustomStyledCard = () => (\n  <Card className=\"bg-primary/10 border-primary/20\">\n    <div>\n      <h3 className=\"text-xl font-semibold text-primary\">Custom Card</h3>\n      <p className=\"text-gray-500\">This card has custom styles.</p>\n    </div>\n  </Card>\n);",
+          "template": [
+            "const CustomStyledCard = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"bg-primary/10 border-primary/20\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div>\n      <h3 className=\"text-xl font-semibold text-primary\">Custom Card</h3>\n      <p className=\"text-gray-500\">This card has custom styles.</p>\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

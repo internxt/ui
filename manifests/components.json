@@ -1,0 +1,397 @@
+{
+  "v": 1,
+  "components": {
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "name": "Avatar",
+      "description": "Renders an avatar component which can be either a picture or a default avatar with initials.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-avatar.json#/components/data-display-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-avatar.json#/components/data-display-avatar"
+      }
+    },
+    "overlay-basedialog": {
+      "id": "overlay-basedialog",
+      "name": "BaseDialog",
+      "description": "BaseDialog component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-basedialog.json#/components/overlay-basedialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-basedialog.json#/components/overlay-basedialog"
+      }
+    },
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "description": "Breadcrumbs component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      }
+    },
+    "input-button": {
+      "id": "input-button",
+      "name": "Button",
+      "description": "Button component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-button.json#/components/input-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-button.json#/components/input-button"
+      }
+    },
+    "input-circlebutton": {
+      "id": "input-circlebutton",
+      "name": "CircleButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-circlebutton.json#/components/input-circlebutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-circlebutton.json#/components/input-circlebutton"
+      }
+    },
+    "data-display-card": {
+      "id": "data-display-card",
+      "name": "Card",
+      "description": "Card component",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-card.json#/components/data-display-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-card.json#/components/data-display-card"
+      }
+    },
+    "input-checkbox": {
+      "id": "input-checkbox",
+      "name": "Checkbox",
+      "description": "Checkbox component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-checkbox.json#/components/input-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-checkbox.json#/components/input-checkbox"
+      }
+    },
+    "overlay-contextmenu": {
+      "id": "overlay-contextmenu",
+      "name": "ContextMenuWithNotifications",
+      "description": "Properties for `ContextMenuProps<T>`",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-contextmenu.json#/components/overlay-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-contextmenu.json#/components/overlay-contextmenu"
+      }
+    },
+    "input-copyable": {
+      "id": "input-copyable",
+      "name": "Copyable",
+      "description": "Copyable component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-copyable.json#/components/input-copyable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-copyable.json#/components/input-copyable"
+      }
+    },
+    "overlay-dialog": {
+      "id": "overlay-dialog",
+      "name": "Dialog",
+      "description": "Dialog component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-dialog.json#/components/overlay-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-dialog.json#/components/overlay-dialog"
+      }
+    },
+    "navigation-dropdown": {
+      "id": "navigation-dropdown",
+      "name": "Dropdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-dropdown.json#/components/navigation-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-dropdown.json#/components/navigation-dropdown"
+      }
+    },
+    "feedback-empty": {
+      "id": "feedback-empty",
+      "name": "Empty",
+      "description": "Empty component\n\nThis component is used to display a message or placeholder content when there is no data or items available.\nIt allows for a customizable icon, title, subtitle, and an optional action button.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-empty.json#/components/feedback-empty"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-empty.json#/components/feedback-empty"
+      }
+    },
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "description": "Grid component\n\nA responsive grid container that automatically adjusts columns from 2 (mobile) up to 6 (extra large screens).",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-grid.json#/components/layout-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-grid.json#/components/layout-grid"
+      }
+    },
+    "layout-header": {
+      "id": "layout-header",
+      "name": "Header",
+      "description": "Header component\n\nA flexible header component that can contain any content on its left and right sides.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-header.json#/components/layout-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-header.json#/components/layout-header"
+      }
+    },
+    "layout-infinitescroll": {
+      "id": "layout-infinitescroll",
+      "name": "InfiniteScroll",
+      "description": "InfiniteScroll component",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-infinitescroll.json#/components/layout-infinitescroll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-infinitescroll.json#/components/layout-infinitescroll"
+      }
+    },
+    "input-input": {
+      "id": "input-input",
+      "name": "Input",
+      "description": "Input component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-input.json#/components/input-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-input.json#/components/input-input"
+      }
+    },
+    "data-display-list": {
+      "id": "data-display-list",
+      "name": "List",
+      "description": "List component",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-list.json#/components/data-display-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-list.json#/components/data-display-list"
+      }
+    },
+    "feedback-loader": {
+      "id": "feedback-loader",
+      "name": "Loader",
+      "description": "Loader component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-loader.json#/components/feedback-loader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-loader.json#/components/feedback-loader"
+      }
+    },
+    "mail-user-cheap": {
+      "id": "mail-user-cheap",
+      "name": "UserCheap",
+      "description": "A cheap user component to render a user's information.",
+      "docgen": {
+        "$ref": "../services/core/docgen/mail-user-cheap.json#/components/mail-user-cheap"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/mail-user-cheap.json#/components/mail-user-cheap"
+      }
+    },
+    "mail-tray-list": {
+      "id": "mail-tray-list",
+      "name": "TrayList",
+      "docgen": {
+        "$ref": "../services/core/docgen/mail-tray-list.json#/components/mail-tray-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/mail-tray-list.json#/components/mail-tray-list"
+      }
+    },
+    "mail-messagecheap": {
+      "id": "mail-messagecheap",
+      "name": "MessageCheap",
+      "docgen": {
+        "$ref": "../services/core/docgen/mail-messagecheap.json#/components/mail-messagecheap"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/mail-messagecheap.json#/components/mail-messagecheap"
+      }
+    },
+    "mail-messagecheapskeleton": {
+      "id": "mail-messagecheapskeleton",
+      "name": "MessageCheapSkeleton",
+      "docgen": {
+        "$ref": "../services/core/docgen/mail-messagecheapskeleton.json#/components/mail-messagecheapskeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/mail-messagecheapskeleton.json#/components/mail-messagecheapskeleton"
+      }
+    },
+    "navigation-menu": {
+      "id": "navigation-menu",
+      "name": "Menu",
+      "description": "Menu component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-menu.json#/components/navigation-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-menu.json#/components/navigation-menu"
+      }
+    },
+    "overlay-modal": {
+      "id": "overlay-modal",
+      "name": "Modal",
+      "description": "Modal component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-modal.json#/components/overlay-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-modal.json#/components/overlay-modal"
+      }
+    },
+    "overlay-transparentmodal": {
+      "id": "overlay-transparentmodal",
+      "name": "TransparentModal",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-transparentmodal.json#/components/overlay-transparentmodal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-transparentmodal.json#/components/overlay-transparentmodal"
+      }
+    },
+    "overlay-popover": {
+      "id": "overlay-popover",
+      "name": "Popover",
+      "description": "Popover component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-popover.json#/components/overlay-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-popover.json#/components/overlay-popover"
+      }
+    },
+    "input-radio-button": {
+      "id": "input-radio-button",
+      "name": "RadioButton",
+      "description": "RadioButton component\n\nA custom radio button component that allows the user to select one option from a group of choices.",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-radio-button.json#/components/input-radio-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-radio-button.json#/components/input-radio-button"
+      }
+    },
+    "navigation-sidenav": {
+      "id": "navigation-sidenav",
+      "name": "Sidenav",
+      "description": "Sidenav component\n\nA custom sidenav component that provides a sidebar with options for navigation and interaction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-sidenav.json#/components/navigation-sidenav"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-sidenav.json#/components/navigation-sidenav"
+      }
+    },
+    "navigation-sidenavstorage": {
+      "id": "navigation-sidenavstorage",
+      "name": "SidenavStorage",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-sidenavstorage.json#/components/navigation-sidenavstorage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-sidenavstorage.json#/components/navigation-sidenavstorage"
+      }
+    },
+    "feedback-skeletonloader": {
+      "id": "feedback-skeletonloader",
+      "name": "SkeletonLoader",
+      "description": "SkeletonLoader component to display loading placeholders in list layouts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-skeletonloader.json#/components/feedback-skeletonloader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-skeletonloader.json#/components/feedback-skeletonloader"
+      }
+    },
+    "input-rangeslider": {
+      "id": "input-rangeslider",
+      "name": "RangeSlider",
+      "description": "RangeSlider component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-rangeslider.json#/components/input-rangeslider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-rangeslider.json#/components/input-rangeslider"
+      }
+    },
+    "input-switch": {
+      "id": "input-switch",
+      "name": "SwitchComponent",
+      "description": "SwitchComponent\n\nA toggle switch component that allows users to toggle between two states: on/off or checked/unchecked.",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-switch.json#/components/input-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-switch.json#/components/input-switch"
+      }
+    },
+    "data-display-table": {
+      "id": "data-display-table",
+      "name": "Table",
+      "description": "Table component\n\nA container for tabular data. Wraps the `<table>` element with a div for additional styling or layout purposes.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-table.json#/components/data-display-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-table.json#/components/data-display-table"
+      }
+    },
+    "input-textarea": {
+      "id": "input-textarea",
+      "name": "TextArea",
+      "description": "TextArea component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-textarea.json#/components/input-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-textarea.json#/components/input-textarea"
+      }
+    },
+    "overlay-tooltip": {
+      "id": "overlay-tooltip",
+      "name": "Tooltip",
+      "description": "Tooltip component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlay-tooltip.json#/components/overlay-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlay-tooltip.json#/components/overlay-tooltip"
+      }
+    },
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "name": "UsageWarningBanner",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-banner.json#/components/feedback-banner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-banner.json#/components/feedback-banner"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

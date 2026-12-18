@@ -1,0 +1,148 @@
+{
+  "components": {
+    "mail-user-cheap": {
+      "id": "mail-user-cheap",
+      "name": "UserCheap",
+      "path": "./src/stories/components/mail/cheaps/user/UserCheap.stories.tsx",
+      "import": "import { UserCheap } from '@internxt/ui';",
+      "stories": {
+        "mail-user-cheap--default": {
+          "id": "mail-user-cheap--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <UserCheap fullName=\"John Doe\" email=\"john.doe@example.com\" />\n);",
+          "template": [
+            "const Default = () => (\n  <UserCheap",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": " fullName=\"John Doe\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": " email=\"john.doe@example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "email"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "mail-user-cheap--with-avatar": {
+          "id": "mail-user-cheap--with-avatar",
+          "name": "With Avatar",
+          "snippet": "const WithAvatar = () => (\n  <UserCheap\n    fullName=\"Jane Smith\"\n    email=\"jane.smith@example.com\"\n    avatar=\"https://i.pravatar.cc/150?img=5\"\n  />\n);",
+          "template": [
+            "const WithAvatar = () => (\n  <UserCheap",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": "\n    fullName=\"Jane Smith\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"jane.smith@example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar=\"https://i.pravatar.cc/150?img=5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "email",
+                "avatar"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-user-cheap--long-name": {
+          "id": "mail-user-cheap--long-name",
+          "name": "Long Name",
+          "snippet": "const LongName = () => (\n  <UserCheap\n    fullName=\"Alexander Maximilian Richardson III\"\n    email=\"alexander.richardson@company.com\"\n  />\n);",
+          "template": [
+            "const LongName = () => (\n  <UserCheap",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": "\n    fullName=\"Alexander Maximilian Richardson III\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"alexander.richardson@company.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "email"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "mail-user-cheap--long-email": {
+          "id": "mail-user-cheap--long-email",
+          "name": "Long Email",
+          "snippet": "const LongEmail = () => (\n  <UserCheap\n    fullName=\"John Doe\"\n    email=\"john.doe.very.long.email.address@subdomain.company.com\"\n  />\n);",
+          "template": [
+            "const LongEmail = () => (\n  <UserCheap",
+            {
+              "kind": "attr",
+              "arg": "fullName",
+              "text": "\n    fullName=\"John Doe\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"john.doe.very.long.email.address@subdomain.company.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fullName",
+                "email"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
