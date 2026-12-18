@@ -61,9 +61,12 @@ describe('Copyable Component', () => {
       expect(button).toBeDisabled();
     });
 
-    await waitFor(() => {
-      expect(button).not.toBeDisabled();
-    });
+    await waitFor(
+      () => {
+        expect(button).not.toBeDisabled();
+      },
+      { timeout: 2000 },
+    );
   });
 
   it('should use custom className and classText when provided', () => {

@@ -24,6 +24,8 @@ export default defineConfig({
     },
     globals: true,
     environment: 'jsdom',
+    // Reuses one jsdom per worker instead of creating it for every test file
+    pool: 'vmThreads',
     setupFiles: './setupTests.ts',
   },
   build: {
