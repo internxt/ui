@@ -1,7 +1,16 @@
 import { ReactNode } from '../../../../node_modules/react';
 import { HeaderProps } from './ListHeader';
 import { MenuItemsType } from '../../navigation/menu/Menu';
-export interface ListProps<T, F> {
+type ItemId = string | number;
+type GetItemId<T> = (item: T) => ItemId;
+type GetItemIdProp<T> = [T] extends [{
+    id: ItemId;
+}] ? {
+    getItemId?: GetItemId<T>;
+} : {
+    getItemId: GetItemId<T>;
+};
+interface BaseListProps<T, F> {
     header: HeaderProps<T, F>[];
     checkboxDataCy?: string;
     items: T[];
@@ -43,6 +52,7 @@ export interface ListProps<T, F> {
         onBackspaceKeyPressed?: () => void;
     };
 }
+export type ListProps<T, F> = BaseListProps<T, F> & GetItemIdProp<T>;
 /**
  * List component
  *
@@ -124,6 +134,10 @@ export interface ListProps<T, F> {
  * @property {string} [headerBackgroundColor]
  * - Optional background color for the header.
  *
+ * @property {(item: T) => string | number} [getItemId]
+ * - Function returning the unique identity of an item (used for selection, context menu and React keys).
+ *   Optional when `T` has a required `id`, in which case it defaults to `item.id`. Required otherwise.
+ *
  * @property {
  *              { onShiftFKeysPressed?: () => void; onRKeyPressed?: () => void; onBackspaceKeyPressed?: () => void }
  *           } [keyBoardShortcutActions]
@@ -132,7 +146,5 @@ export interface ListProps<T, F> {
  * @returns {JSX.Element}
  * - The rendered list component.
  */
-declare const List: <T extends {
-    id: number;
-}, F extends keyof T>({ header, checkboxDataCy, items, itemComposition, selectedItems, onClick, onDoubleClick, onEnterPressed, onSelectedItemsChanged, isLoading, forceLoading, skinSkeleton, emptyState, orderBy, onOrderByChanged, onNextPage, hasMoreItems, menu, displayMenuDiv, className, disableItemCompositionStyles, onMouseEnter, onMouseLeave, headerBackgroundColor, keyBoardShortcutActions, disableKeyboardShortcuts, }: ListProps<T, F>) => JSX.Element;
+declare const List: <T, F extends keyof T>({ header, checkboxDataCy, items, itemComposition, selectedItems, onClick, onDoubleClick, onEnterPressed, onSelectedItemsChanged, isLoading, forceLoading, skinSkeleton, emptyState, orderBy, onOrderByChanged, onNextPage, hasMoreItems, menu, displayMenuDiv, className, disableItemCompositionStyles, onMouseEnter, onMouseLeave, headerBackgroundColor, keyBoardShortcutActions, disableKeyboardShortcuts, getItemId, }: ListProps<T, F>) => JSX.Element;
 export default List;
