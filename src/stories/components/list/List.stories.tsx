@@ -168,5 +168,5 @@ export const LargeList: Story = {
     onEnterPressed: fn(),
     keyBoardShortcutActions: { onRKeyPressed: fn(), onBackspaceKeyPressed: fn() },
   },
-  render: (args: any) => <ListWrapper {...args} className="max-h-[500px] overflow-y-auto" />,
+  render: (args: any) => <ListWrapper {...args} className="h-screen overflow-y-auto" />,
 };
