@@ -26,12 +26,10 @@ const meta: Meta<typeof RangeSlider> = {
     min: {
       description: 'The minimum value of the slider',
       control: { type: 'number' },
-      defaultValue: 0,
     },
     max: {
       description: 'The maximum value of the slider',
       control: { type: 'number' },
-      defaultValue: 100,
     },
     value: {
       description: 'The current value of the slider',
