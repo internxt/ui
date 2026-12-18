@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useArgs } from 'storybook/preview-api';
-import { Sidenav, SidenavProps } from '@/components/sidenav';
+import { Sidenav, SidenavOption, SidenavProps } from '@/components/sidenav';
 import { Button } from '@/components/button';
 import {
   TrayIcon,
@@ -16,29 +16,30 @@ import {
   ShieldCheckIcon,
   LockKeyIcon,
 } from '@phosphor-icons/react';
+import { action } from 'storybook/actions';
 
 const SUITE_ARRAY = [
   {
     icon: <HardDrivesIcon />,
     title: 'Drive',
-    onClick: () => console.log('Drive clicked'),
+    onClick: action('Drive clicked'),
   },
   {
     icon: <EnvelopeSimpleIcon />,
     title: 'Mail',
-    onClick: () => console.log('Mail clicked'),
+    onClick: action('Mail clicked'),
     isMain: true,
   },
   {
     icon: <ShieldCheckIcon />,
     title: 'VPN',
-    onClick: () => console.log('VPN clicked'),
+    onClick: action('VPN clicked'),
     availableSoon: true,
   },
   {
     icon: <LockKeyIcon />,
     title: 'Pass',
-    onClick: () => console.log('Pass clicked'),
+    onClick: action('Pass clicked'),
     isLocked: true,
   },
 ];
@@ -125,7 +126,7 @@ const InteractiveSidenav = (args: SidenavProps) => {
   const [{ showSubsections, isCollapsed, options }, setArgs] = useArgs();
 
   const handleOptionClick = (optionIndex: number, isSubsection: boolean) => {
-    const updatedOptions = options.map((opt: any, idx: number) => ({
+    const updatedOptions = options.map((opt: SidenavOption, idx: number) => ({
       ...opt,
       isActive: idx === optionIndex,
     }));
@@ -150,7 +151,7 @@ const InteractiveSidenav = (args: SidenavProps) => {
       }
     : undefined;
 
-  const optionsWithHandlers = options.map((option: any, index: number) => ({
+  const optionsWithHandlers = options.map((option: SidenavOption, index: number) => ({
     ...option,
     onClick: () => handleOptionClick(index, !!option.subsection),
   }));
@@ -172,16 +173,16 @@ export const Default: Story = {
     header: {
       logo: 'https://internxt.com/favicon.ico',
       title: 'Mail',
-      onClick: () => console.log('Header clicked'),
+      onClick: action('Header clicked'),
     },
     primaryAction: (
-      <Button className="flex flex-row items-center w-full gap-2" onClick={() => console.log('New message clicked')}>
+      <Button className="flex flex-row items-center w-full gap-2" onClick={action('New message clicked')}>
         <NotePencilIcon size={24} />
         <p>New message</p>
       </Button>
     ),
     collapsedPrimaryAction: (
-      <Button onClick={() => console.log('New message clicked')}>
+      <Button onClick={action('New message clicked')}>
         <NotePencilIcon size={20} />
       </Button>
     ),
@@ -197,7 +198,7 @@ export const Default: Story = {
       limit: '4 GB',
       percentage: 70,
       upgradeLabel: 'Upgrade',
-      onUpgradeClick: () => console.log('Upgrade clicked'),
+      onUpgradeClick: action('Upgrade clicked'),
       isLoading: false,
     },
     onToggleCollapse: () => {},
@@ -247,7 +248,7 @@ export const HighStorageUsage: Story = {
       limit: '10 GB',
       percentage: 95,
       upgradeLabel: 'Upgrade now',
-      onUpgradeClick: () => console.log('Upgrade clicked'),
+      onUpgradeClick: action('Upgrade clicked'),
       isLoading: false,
     },
   },
@@ -259,7 +260,7 @@ export const Minimal: Story = {
     header: {
       logo: 'https://internxt.com/favicon.ico',
       title: 'Drive',
-      onClick: () => console.log('Header clicked'),
+      onClick: action('Header clicked'),
     },
     options: [
       {
@@ -300,7 +301,7 @@ export const LoadingStorage: Story = {
       limit: '0 GB',
       percentage: 0,
       upgradeLabel: 'Upgrade',
-      onUpgradeClick: () => console.log('Upgrade clicked'),
+      onUpgradeClick: action('Upgrade clicked'),
       isLoading: true,
     },
   },

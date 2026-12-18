@@ -65,12 +65,12 @@ export const Default: Story = {
   args: {
     hasMoreItems: true,
   },
-  render: (args: any) => <InfiniteScrollWrapper {...args} />,
+  render: (args) => <InfiniteScrollWrapper {...args} />,
 };
 
 export const NoMoreItems: Story = {
   args: {
     hasMoreItems: false,
   },
-  render: (args: any) => <InfiniteScrollWrapper {...args} />,
+  render: (args) => <InfiniteScrollWrapper {...args} />,
 };

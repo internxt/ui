@@ -95,7 +95,7 @@ const header: ListWrapperProps['header'] = [
 ];
 
 const itemComposition: ListWrapperProps['itemComposition'] = [
-  (props: any) => (
+  (props) => (
     <div
       style={{
         textAlign: 'left',
@@ -105,7 +105,7 @@ const itemComposition: ListWrapperProps['itemComposition'] = [
       {props.name}
     </div>
   ),
-  (props: any) => (
+  (props) => (
     <div
       style={{
         color: 'darkblue',
@@ -114,7 +114,7 @@ const itemComposition: ListWrapperProps['itemComposition'] = [
       {props.power}
     </div>
   ),
-  (props: any) => <div style={{}}>{props.type}</div>,
+  (props) => <div style={{}}>{props.type}</div>,
 ];
 
 const meta: Meta<typeof List<DriveItemData, 'name' | 'power' | 'type'>> = {
@@ -151,7 +151,7 @@ export const ListLayout: Story = {
     ],
     itemComposition,
   },
-  render: (args: any) => <ListWrapper {...args} className="max-h-[500px] overflow-y-auto" />,
+  render: (args) => <ListWrapper {...args} className="max-h-[500px] overflow-y-auto" />,
 };
 
 export const LargeList: Story = {
@@ -168,5 +168,5 @@ export const LargeList: Story = {
     onEnterPressed: fn(),
     keyBoardShortcutActions: { onRKeyPressed: fn(), onBackspaceKeyPressed: fn() },
   },
-  render: (args: any) => <ListWrapper {...args} className="h-screen overflow-y-auto" />,
+  render: (args) => <ListWrapper {...args} className="h-screen overflow-y-auto" />,
 };

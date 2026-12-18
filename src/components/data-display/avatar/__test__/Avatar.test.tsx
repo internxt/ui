@@ -12,7 +12,7 @@ describe('Avatar component', () => {
   });
 
   it('Avatar with fullname as null should render correctly with empty letters', () => {
-    const avatarComponent = render(<Avatar diameter={80} fullName={null as any} />);
+    const avatarComponent = render(<Avatar diameter={80} fullName={null as unknown as string} />);
     expect(avatarComponent).toMatchSnapshot();
   });
 

@@ -29,5 +29,5 @@ export const ListLayout: Story = {
   args: {
     skeleton: skeletonData,
   },
-  render: (args: any) => <SkeletonLoader {...args} />,
+  render: (args) => <SkeletonLoader {...args} />,
 };
