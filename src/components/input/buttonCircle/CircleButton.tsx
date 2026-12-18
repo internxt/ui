@@ -54,7 +54,11 @@ const CircleButton = ({
     e.stopPropagation();
     if (dropdown) {
       onClickToggleButton?.();
-      isOpen ? handleClose() : handleOpen();
+      if (isOpen) {
+        handleClose();
+      } else {
+        handleOpen();
+      }
     }
   };
 

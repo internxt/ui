@@ -118,7 +118,7 @@ const Dialog = ({
           >
             <div
               className={
-                `absolute inset-0 bg-gray-100/50 transition-opacity duration-150 ` +
+                'absolute inset-0 bg-gray-100/50 transition-opacity duration-150 ' +
                 `dark:bg-black/75 ${transitionOpacity}`
               }
               onClick={onClose}

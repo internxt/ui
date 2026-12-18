@@ -89,8 +89,7 @@ const Menu = <T,>({
     menuItem?.separator || (item && menuItem?.disabled?.(item)) || (item && menuItem?.isTitle?.(item));
 
   const handleArrowDown = () => {
-    menu &&
-      isOpen &&
+    if (menu && isOpen) {
       setSelectedIndex((prevIndex) => {
         const getNextEnabledIndex = (startIndex: number): number => {
           let newIndex = startIndex;
@@ -108,11 +107,11 @@ const Menu = <T,>({
         const menuItem = menu[newIndex];
         return isUnClickableItem(menuItem) ? null : newIndex;
       });
+    }
   };
 
   const handleArrowUp = () => {
-    menu &&
-      isOpen &&
+    if (menu && isOpen) {
       setSelectedIndex((prevIndex) => {
         const getPreviousEnabledIndex = (startIndex: number): number => {
           let newIndex = startIndex;
@@ -130,23 +129,24 @@ const Menu = <T,>({
         const menuItem = menu[newIndex];
         return isUnClickableItem(menuItem) ? null : newIndex;
       });
+    }
   };
 
   const handleEnterKey = () => {
-    menu &&
-      isOpen &&
+    if (menu && isOpen) {
       setSelectedIndex((prevIndex) => {
         if (prevIndex !== null) {
           const menuItem = menu ? menu[prevIndex] : undefined;
           if (item && menuItem && 'action' in menuItem && menuItem.action) menuItem.action(item);
           if (item && menuItem && 'node' in menuItem && menuItem.node && isValidElement(menuItem.node)) {
             const onClick = menuItem.node.props.onClick;
-            onClick && onClick();
+            if (onClick) onClick();
           }
         } else if (genericEnterKey) genericEnterKey();
         setEnterPressed(true);
         return null;
       });
+    }
   };
 
   useEffect(() => {
@@ -180,8 +180,8 @@ const Menu = <T,>({
                 onClick={(e) => {
                   if (!isUnClickableItem(option)) {
                     e.stopPropagation();
-                    item && option.action?.(item);
-                    option.onClick && option.onClick();
+                    if (item) option.action?.(item);
+                    if (option.onClick) option.onClick();
                     handleMenuClose();
                   }
                 }}
