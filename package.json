@@ -58,7 +58,7 @@
     "sass": "^1.94.2",
     "storybook": "^11.0.7",
     "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vite": "^8.4.4",
     "vite-plugin-css-injected-by-js": "^5.0.3",
     "vite-plugin-dts": "^5.1.2",
