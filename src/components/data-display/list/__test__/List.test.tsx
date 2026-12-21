@@ -463,6 +463,45 @@ describe('List component with another modal dialog open', () => {
     expect(mockOnEnterPressed).toHaveBeenCalledWith(items[0]);
     expect(mockKeyBoardShortcutActions.onBackspaceKeyPressed).toHaveBeenCalled();
   });
+
+  it('does not run list shortcuts nor prevent default when the list is in a modal covered by another modal', () => {
+    render(
+      <>
+        <div role="dialog" aria-modal="true">
+          <List {...defaultProps} />
+        </div>
+        <div role="dialog" aria-modal="true" />
+      </>,
+    );
+
+    const enterEvent = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
+    const backspaceEvent = new KeyboardEvent('keydown', { key: 'Backspace', bubbles: true, cancelable: true });
+    window.dispatchEvent(enterEvent);
+    window.dispatchEvent(backspaceEvent);
+
+    expect(enterEvent.defaultPrevented).toBe(false);
+    expect(backspaceEvent.defaultPrevented).toBe(false);
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+    expect(mockKeyBoardShortcutActions.onBackspaceKeyPressed).not.toHaveBeenCalled();
+  });
+
+  it('keeps list shortcuts working when the list is in the top modal and another modal is open below', () => {
+    render(
+      <>
+        <div role="dialog" aria-modal="true" />
+        <div role="dialog" aria-modal="true">
+          <List {...defaultProps} />
+        </div>
+      </>,
+    );
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+    fireEvent.keyDown(window, { key: 'Backspace' });
+
+    expect(mockOnEnterPressed).toHaveBeenCalledTimes(1);
+    expect(mockOnEnterPressed).toHaveBeenCalledWith(items[0]);
+    expect(mockKeyBoardShortcutActions.onBackspaceKeyPressed).toHaveBeenCalled();
+  });
 });
 
 describe('List component with getItemId', () => {

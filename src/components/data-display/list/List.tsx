@@ -291,8 +291,9 @@ const List = <T, F extends keyof T>({
   };
 
   const isBlockedByOtherModal = () => {
-    const openModal = document.querySelector('[role="dialog"][aria-modal="true"]');
-    return !!openModal && !openModal.contains(containerRef.current);
+    const modals = document.querySelectorAll('[role="dialog"][aria-modal="true"]');
+    const topModal = modals[modals.length - 1];
+    return !!topModal && !topModal.contains(containerRef.current);
   };
 
   const handleKeyPress = (action: () => void) => {
