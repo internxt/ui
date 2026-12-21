@@ -126,4 +126,25 @@ describe('Menu Component', () => {
 
     expect(option1).toHaveClass('bg-gray-5');
   });
+
+  it('does not prevent default on Enter, ArrowUp and ArrowDown when the menu is closed', () => {
+    render(<Menu {...defaultProps} isOpen={false} />);
+
+    ['Enter', 'ArrowUp', 'ArrowDown'].forEach((key) => {
+      const event = new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true });
+      window.dispatchEvent(event);
+
+      expect(event.defaultPrevented).toBe(false);
+    });
+    expect(genericEnterKey).not.toHaveBeenCalled();
+  });
+
+  it('prevents default on Enter when the menu is open', () => {
+    renderMenu();
+
+    const event = new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
+    window.dispatchEvent(event);
+
+    expect(event.defaultPrevented).toBe(true);
+  });
 });

@@ -422,6 +422,49 @@ describe('List component', () => {
   });
 });
 
+describe('List component with another modal dialog open', () => {
+  afterEach(() => {
+    vi.clearAllMocks();
+    document.body.innerHTML = '';
+  });
+
+  const openModalOutsideList = () => {
+    const dialog = document.createElement('div');
+    dialog.setAttribute('role', 'dialog');
+    dialog.setAttribute('aria-modal', 'true');
+    document.body.appendChild(dialog);
+  };
+
+  it('does not run list shortcuts nor prevent default when a modal that does not contain the list is open', () => {
+    renderList();
+    openModalOutsideList();
+
+    ['Enter', 'Backspace', 'Delete', 'r'].forEach((key) => {
+      const event = new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true });
+      window.dispatchEvent(event);
+
+      expect(event.defaultPrevented).toBe(false);
+    });
+    expect(mockOnEnterPressed).not.toHaveBeenCalled();
+    expect(mockKeyBoardShortcutActions.onBackspaceKeyPressed).not.toHaveBeenCalled();
+    expect(mockKeyBoardShortcutActions.onRKeyPressed).not.toHaveBeenCalled();
+  });
+
+  it('keeps list shortcuts working when the list is rendered inside the open modal', () => {
+    render(
+      <div role="dialog" aria-modal="true">
+        <List {...defaultProps} />
+      </div>,
+    );
+
+    fireEvent.keyDown(window, { key: 'Enter' });
+    fireEvent.keyDown(window, { key: 'Backspace' });
+
+    expect(mockOnEnterPressed).toHaveBeenCalledWith(items[0]);
+    expect(mockKeyBoardShortcutActions.onBackspaceKeyPressed).toHaveBeenCalled();
+  });
+});
+
 describe('List component with getItemId', () => {
   type UuidItem = { uuid: string; name: string; age: number };
 
