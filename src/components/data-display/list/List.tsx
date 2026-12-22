@@ -290,7 +290,16 @@ const List = <T, F extends keyof T>({
     }
   };
 
+  const isBlockedByOtherModal = () => {
+    const modals = document.querySelectorAll('[role="dialog"][aria-modal="true"]');
+    const topModal = modals[modals.length - 1];
+    return !!topModal && !topModal.contains(containerRef.current);
+  };
+
   const handleKeyPress = (action: () => void) => {
+    if (isBlockedByOtherModal()) {
+      return false;
+    }
     if (!disableKeyboardShortcuts) action();
   };
 
@@ -308,14 +317,23 @@ const List = <T, F extends keyof T>({
       'meta+a': () => handleKeyPress(selectAllItems),
       esc: () => handleKeyPress(unselectAllItems),
       r: () => {
+        if (isBlockedByOtherModal()) {
+          return false;
+        }
         onCloseContextMenu();
         handleKeyPress(handleRKeyPressed);
       },
       backspace: () => {
+        if (isBlockedByOtherModal()) {
+          return false;
+        }
         onCloseContextMenu();
         handleKeyPress(handleBackspaceKeyPressed);
       },
       delete: () => {
+        if (isBlockedByOtherModal()) {
+          return false;
+        }
         onCloseContextMenu();
         handleKeyPress(handleBackspaceKeyPressed);
       },
@@ -323,7 +341,7 @@ const List = <T, F extends keyof T>({
         const focused = document.activeElement;
         if (focused?.closest('button, a, [role="button"]')) return false;
         if (idItemContextMenuOpen === null) {
-          handleKeyPress(executeClickOnSelectedItem);
+          return handleKeyPress(executeClickOnSelectedItem);
         }
       },
     },

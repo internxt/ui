@@ -89,64 +89,67 @@ const Menu = <T,>({
     menuItem?.separator || (item && menuItem?.disabled?.(item)) || (item && menuItem?.isTitle?.(item));
 
   const handleArrowDown = () => {
-    if (menu && isOpen) {
-      setSelectedIndex((prevIndex) => {
-        const getNextEnabledIndex = (startIndex: number): number => {
-          let newIndex = startIndex;
-          let menuItem = menu[newIndex];
-          while (isUnClickableItem(menuItem)) {
-            newIndex = (newIndex + 1) % menu.length;
-            menuItem = menu[newIndex];
-            if (startIndex === newIndex) break;
-          }
-          return newIndex;
-        };
-
-        const newCurrentIndex = prevIndex === null ? 0 : (prevIndex + 1) % menu.length;
-        const newIndex = getNextEnabledIndex(newCurrentIndex);
-        const menuItem = menu[newIndex];
-        return isUnClickableItem(menuItem) ? null : newIndex;
-      });
+    if (!menu || !isOpen) {
+      return false;
     }
+    setSelectedIndex((prevIndex) => {
+      const getNextEnabledIndex = (startIndex: number): number => {
+        let newIndex = startIndex;
+        let menuItem = menu[newIndex];
+        while (isUnClickableItem(menuItem)) {
+          newIndex = (newIndex + 1) % menu.length;
+          menuItem = menu[newIndex];
+          if (startIndex === newIndex) break;
+        }
+        return newIndex;
+      };
+
+      const newCurrentIndex = prevIndex === null ? 0 : (prevIndex + 1) % menu.length;
+      const newIndex = getNextEnabledIndex(newCurrentIndex);
+      const menuItem = menu[newIndex];
+      return isUnClickableItem(menuItem) ? null : newIndex;
+    });
   };
 
   const handleArrowUp = () => {
-    if (menu && isOpen) {
-      setSelectedIndex((prevIndex) => {
-        const getPreviousEnabledIndex = (startIndex: number): number => {
-          let newIndex = startIndex;
-          let menuItem = menu[newIndex];
-          while (isUnClickableItem(menuItem)) {
-            newIndex = (newIndex - 1 + menu.length) % menu.length;
-            menuItem = menu[newIndex];
-            if (startIndex === newIndex) break;
-          }
-          return newIndex;
-        };
-
-        const newCurrentIndex = prevIndex === null ? menu.length - 1 : (prevIndex - 1 + menu.length) % menu.length;
-        const newIndex = getPreviousEnabledIndex(newCurrentIndex);
-        const menuItem = menu[newIndex];
-        return isUnClickableItem(menuItem) ? null : newIndex;
-      });
+    if (!menu || !isOpen) {
+      return false;
     }
+    setSelectedIndex((prevIndex) => {
+      const getPreviousEnabledIndex = (startIndex: number): number => {
+        let newIndex = startIndex;
+        let menuItem = menu[newIndex];
+        while (isUnClickableItem(menuItem)) {
+          newIndex = (newIndex - 1 + menu.length) % menu.length;
+          menuItem = menu[newIndex];
+          if (startIndex === newIndex) break;
+        }
+        return newIndex;
+      };
+
+      const newCurrentIndex = prevIndex === null ? menu.length - 1 : (prevIndex - 1 + menu.length) % menu.length;
+      const newIndex = getPreviousEnabledIndex(newCurrentIndex);
+      const menuItem = menu[newIndex];
+      return isUnClickableItem(menuItem) ? null : newIndex;
+    });
   };
 
   const handleEnterKey = () => {
-    if (menu && isOpen) {
-      setSelectedIndex((prevIndex) => {
-        if (prevIndex !== null) {
-          const menuItem = menu ? menu[prevIndex] : undefined;
-          if (item && menuItem && 'action' in menuItem && menuItem.action) menuItem.action(item);
-          if (item && menuItem && 'node' in menuItem && menuItem.node && isValidElement(menuItem.node)) {
-            const onClick = menuItem.node.props.onClick;
-            if (onClick) onClick();
-          }
-        } else if (genericEnterKey) genericEnterKey();
-        setEnterPressed(true);
-        return null;
-      });
+    if (!menu || !isOpen) {
+      return false;
     }
+    setSelectedIndex((prevIndex) => {
+      if (prevIndex !== null) {
+        const menuItem = menu ? menu[prevIndex] : undefined;
+        if (item && menuItem && 'action' in menuItem && menuItem.action) menuItem.action(item);
+        if (item && menuItem && 'node' in menuItem && menuItem.node && isValidElement(menuItem.node)) {
+          const onClick = menuItem.node.props.onClick;
+          if (onClick) onClick();
+        }
+      } else if (genericEnterKey) genericEnterKey();
+      setEnterPressed(true);
+      return null;
+    });
   };
 
   useEffect(() => {
