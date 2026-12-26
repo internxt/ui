@@ -84,7 +84,7 @@
     "storybook:build": "storybook build"
   },
   "dependencies": {
-    "@internxt/css-config": "^1.2.0",
+    "@internxt/css-config": "^1.2.1",
     "@phosphor-icons/react": "^2.1.10",
     "@radix-ui/react-switch": "^1.4.6",
     "@radix-ui/themes": "^3.3.0"
